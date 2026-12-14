@@ -230,25 +230,46 @@ function renderPage() {
 
 function addPassenger() {
     getElement("passengerForm")?.reset();
-    if (getElement("editingId")) getElement("editingId").value = "";
-    if (getElement("balance")) getElement("balance").value = "0.00";
+
+    if (getElement("editingId")) {
+        getElement("editingId").value = "";
+    }
+
+    if (getElement("balance")) {
+        getElement("balance").value = "0.00";
+    }
+
+    // Allow identifier entry when adding a passenger.
+    getElement("qrCode").readOnly = false;
+    getElement("cardNumber").readOnly = false;
 
     toggleStudentFields();
     openModal("Add New Passenger");
 }
 
 function editPassenger(id) {
-    const passenger = passengers.find(item => item.passenger_id === id);
+    const passenger = passengers.find(
+        item => String(item.passenger_id) === String(id)
+    );
+
     if (!passenger) return;
 
     getElement("editingId").value = passenger.passenger_id;
     getElement("fullName").value = passenger.full_name;
     getElement("contactNo").value = passenger.contact_no;
     getElement("passengerType").value = passenger.passenger_type;
+
     getElement("qrCode").value = passenger.qr_code;
     getElement("cardNumber").value = passenger.card_number;
+
+    // Identifiers cannot be modified when editing.
+    getElement("qrCode").readOnly = true;
+    getElement("cardNumber").readOnly = true;
+
     getElement("studentId").value = passenger.student_id || "";
-    getElement("enrollmentStatus").value = passenger.enrollment_status || "";
+    getElement("enrollmentStatus").value =
+        passenger.enrollment_status || "";
+
     getElement("balance").value = passenger.balance;
     getElement("passengerStatus").value = passenger.status;
 
@@ -288,19 +309,11 @@ async function savePassenger(event) {
     const type = getElement("passengerType").value;
     const editingId = getElement("editingId").value;
 
-    // Editing will be connected to PATCH in the next step.
-    if (editingId) {
-        formMessage.textContent =
-            "Passenger editing will be connected in the next step.";
-        return;
-    }
-
+    // Build the passenger information.
     const record = {
         full_name: getElement("fullName").value.trim(),
         contact_no: getElement("contactNo").value.trim(),
         passenger_type: type,
-        qr_code: getElement("qrCode").value.trim(),
-        card_number: getElement("cardNumber").value.trim(),
 
         student_id: type === "STUDENT"
             ? getElement("studentId").value.trim()
@@ -314,16 +327,20 @@ async function savePassenger(event) {
         status: getElement("passengerStatus").value
     };
 
+    // Validate required fields.
     if (
         !record.full_name ||
         !record.contact_no ||
-        !record.qr_code ||
-        !record.card_number ||
         !Number.isFinite(record.balance) ||
         record.balance < 0
     ) {
         formMessage.textContent =
             "Please complete all required fields and enter a non-negative balance.";
+        return;
+    }
+
+    if (!["REGULAR", "STUDENT"].includes(type)) {
+        formMessage.textContent = "Invalid passenger type.";
         return;
     }
 
@@ -336,42 +353,86 @@ async function savePassenger(event) {
         return;
     }
 
-    // Prevent duplicate values among the records currently loaded.
-    const duplicate = passengers.some(passenger =>
-        passenger.qr_code === record.qr_code ||
-        passenger.card_number === record.card_number ||
-        (record.student_id &&
-            passenger.student_id === record.student_id)
-    );
-
-    if (duplicate) {
-        formMessage.textContent =
-            "QR code, card number, or student ID already exists.";
-        return;
-    }
-
     if (submitButton) submitButton.disabled = true;
+
     formMessage.textContent = "";
 
     try {
+
+        // =====================================
+        // UPDATE EXISTING PASSENGER (PATCH)
+        // =====================================
+
+        if (editingId) {
+
+            await apiRequest(`/passengers/${editingId}`, {
+                method: "PATCH",
+                body: JSON.stringify(record)
+            });
+
+            closeModal();
+
+            await loadPassengers();
+
+            showToast("Passenger successfully updated.");
+
+            return;
+        }
+
+        // =====================================
+        // ADD NEW PASSENGER (POST)
+        // =====================================
+
+        const newRecord = {
+            ...record,
+            qr_code: getElement("qrCode").value.trim(),
+            card_number: getElement("cardNumber").value.trim()
+        };
+
+        if (!newRecord.qr_code || !newRecord.card_number) {
+            formMessage.textContent =
+                "QR code and card number are required.";
+            return;
+        }
+
+        // Prevent duplicate values among loaded records.
+        const duplicate = passengers.some(passenger =>
+            passenger.qr_code === newRecord.qr_code ||
+            passenger.card_number === newRecord.card_number ||
+            (
+                newRecord.student_id &&
+                passenger.student_id === newRecord.student_id
+            )
+        );
+
+        if (duplicate) {
+            formMessage.textContent =
+                "QR code, card number, or student ID already exists.";
+            return;
+        }
+
         await apiRequest("/passengers", {
             method: "POST",
-            body: JSON.stringify(record)
+            body: JSON.stringify(newRecord)
         });
 
         closeModal();
+
         await loadPassengers();
 
         showToast("Passenger successfully added.");
 
     } catch (error) {
-        console.error("Failed to add passenger:", error);
+
+        console.error("Failed to save passenger:", error);
 
         formMessage.textContent =
             error.message || "Unable to save passenger.";
 
     } finally {
+
         if (submitButton) submitButton.disabled = false;
+
     }
 }
 
