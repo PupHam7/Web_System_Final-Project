@@ -774,3 +774,5 @@ tbody tr:hover {
     .is-loading,
     .skeleton-bar {
         animation: none;
+    }
+}
