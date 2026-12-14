@@ -708,3 +708,61 @@ tbody tr:hover {
         flex-direction: column;
     }
 }
+
+/* ==========================================
+   LOADING SKELETONS
+   ========================================== */
+
+@keyframes skeleton-shimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.is-loading,
+.skeleton-bar {
+    background: linear-gradient(90deg, #14203a 25%, #22335a 50%, #14203a 75%);
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.4s ease-in-out infinite;
+    border-radius: 6px;
+    color: transparent;
+    user-select: none;
+    pointer-events: none;
+}
+
+.stat-value.is-loading {
+    width: 72px;
+    height: 30px;
+}
+
+.record-count.is-loading,
+.table-footer .is-loading {
+    display: inline-block;
+    height: 12px;
+    vertical-align: middle;
+}
+
+.record-count.is-loading { width: 100px; }
+.table-footer .is-loading { width: 240px; }
+
+.skeleton-bar {
+    display: inline-block;
+    height: 12px;
+    vertical-align: middle;
+}
+
+.skeleton-row:hover { background: transparent; }
+
+/* Column widths so the skeleton resembles the real row */
+.skeleton-row td:nth-child(1) .skeleton-bar { width: 70px; }
+.skeleton-row td:nth-child(2) .skeleton-bar { width: 56px; height: 20px; border-radius: 999px; }
+.skeleton-row td:nth-child(3) .skeleton-bar { width: 140px; }
+.skeleton-row td:nth-child(4) .skeleton-bar { width: 60px; }
+.skeleton-row td:nth-child(5) .skeleton-bar { width: 60px; height: 20px; border-radius: 999px; }
+.skeleton-row td:nth-child(6) .skeleton-bar { width: 130px; height: 24px; }
+
+@media (prefers-reduced-motion: reduce) {
+    .is-loading,
+    .skeleton-bar {
+        animation: none;
+    }
+}

@@ -63,25 +63,25 @@
 
             <article class="stat-card panel">
                 <div class="stat-label">TOTAL PASSENGERS</div>
-                <div class="stat-value" id="totalCount">---</div>
+                <div class="stat-value is-loading" id="totalCount"></div>
                 <div class="stat-note">Registered passenger accounts</div>
             </article>
 
             <article class="stat-card panel">
                 <div class="stat-label">ACTIVE PASSENGERS</div>
-                <div class="stat-value green" id="activeCount">---</div>
+                <div class="stat-value green is-loading" id="activeCount"></div>
                 <div class="stat-note">Currently active accounts</div>
             </article>
 
             <article class="stat-card panel">
                 <div class="stat-label">STUDENT PASSENGERS</div>
-                <div class="stat-value" id="studentCount">---</div>
+                <div class="stat-value is-loading" id="studentCount"></div>
                 <div class="stat-note">PSU student accounts</div>
             </article>
 
             <article class="stat-card panel">
                 <div class="stat-label">REGULAR PASSENGERS</div>
-                <div class="stat-value purple" id="regularCount">---</div>
+                <div class="stat-value purple is-loading" id="regularCount"></div>
                 <div class="stat-note">General Bus Link accounts</div>
             </article>
 
@@ -100,9 +100,7 @@
                         </p>
                     </div>
 
-                    <span class="record-count" id="recordCount">
-                        Showing --- records
-                    </span>
+                    <span class="record-count is-loading" id="recordCount"></span>
                 </div>
 
                 <!-- SEARCH AND FILTERS -->
@@ -126,7 +124,7 @@
                 </div>
 
                 <!-- PASSENGER TABLE -->
-                <div class="table-wrap">
+                <div class="table-wrap" aria-busy="true">
 
                     <table>
                         <thead>
@@ -150,7 +148,7 @@
                 </div>
 
                 <div class="table-footer">
-                    <span id="tableSummary">To God be the Glory</span>
+                    <span class="is-loading" id="tableSummary"></span>
                 </div>
 
             </section>

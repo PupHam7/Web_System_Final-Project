@@ -16,6 +16,11 @@ const TOKEN_KEY = "buslink_admin_token";
 let passengers = [];
 let searchTerm = "";
 let initialized = false;
+let hasLoaded = false;
+
+const STAT_IDS = ["totalCount", "activeCount", "studentCount", "regularCount"];
+const SKELETON_ROW_COUNT = 6;
+const TABLE_COLUMN_COUNT = 6;
 
 
 async function apiRequest(endpoint, options = {}) {
@@ -62,6 +67,8 @@ async function loadPassengers() {
 
     if (refreshButton) refreshButton.disabled = true;
 
+    setLoading(true);
+
     try {
         const limit = 200;
         let offset = 0;
@@ -88,6 +95,7 @@ async function loadPassengers() {
         } while (offset < totalCount);
 
         passengers = allPassengers;
+        hasLoaded = true;
 
         renderPage();
 
@@ -95,7 +103,15 @@ async function loadPassengers() {
         console.error("Failed to load passengers:", error);
         showToast(error.message || "Unable to load passenger records.");
 
+        // Keep the last good data if we have it; otherwise show a failure state.
+        if (hasLoaded) {
+            renderPage();
+        } else {
+            renderLoadFailure();
+        }
+
     } finally {
+        setLoading(false);
         if (refreshButton) refreshButton.disabled = false;
     }
 }
@@ -116,6 +132,69 @@ function toggleStudentFields() {
 
     if (studentId) studentId.required = isStudent;
     if (enrollmentStatus) enrollmentStatus.required = isStudent;
+}
+
+// ==========================================
+// LOADING / FAILURE STATES
+// ==========================================
+
+function renderTableSkeleton() {
+    const tableBody = getElement("passengerTableBody");
+    if (!tableBody) return;
+
+    tableBody.replaceChildren();
+
+    for (let i = 0; i < SKELETON_ROW_COUNT; i++) {
+        const row = document.createElement("tr");
+        row.className = "skeleton-row";
+
+        for (let j = 0; j < TABLE_COLUMN_COUNT; j++) {
+            const cell = document.createElement("td");
+            const bar = document.createElement("span");
+            bar.className = "skeleton-bar";
+            cell.append(bar);
+            row.append(cell);
+        }
+
+        tableBody.append(row);
+    }
+}
+
+function setLoading(isLoading) {
+    [...STAT_IDS, "recordCount", "tableSummary"].forEach(id => {
+        const element = getElement(id);
+        if (!element) return;
+
+        element.classList.toggle("is-loading", isLoading);
+        if (isLoading) element.textContent = "";
+    });
+
+    getElement("passengerTableBody")
+        ?.closest(".table-wrap")
+        ?.setAttribute("aria-busy", String(isLoading));
+
+    if (isLoading) {
+        getElement("emptyState")?.classList.add("hidden");
+        renderTableSkeleton();
+    }
+}
+
+function renderLoadFailure() {
+    STAT_IDS.forEach(id => {
+        const element = getElement(id);
+        if (element) element.textContent = "—";
+    });
+
+    getElement("passengerTableBody")?.replaceChildren();
+
+    if (getElement("recordCount")) {
+        getElement("recordCount").textContent = "Unavailable";
+    }
+
+    if (getElement("tableSummary")) {
+        getElement("tableSummary").textContent =
+            "Could not load passenger records. Use Refresh to try again.";
+    }
 }
 
 function renderStats() {
