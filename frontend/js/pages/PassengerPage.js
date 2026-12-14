@@ -10,7 +10,7 @@ import { openModal, openDetailsModal, closeModal } from "../components/Modal.js"
 import { formatPeso } from "../utils/format.js";
 
 
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "https://buslinkapi.vercel.app/api";
 const TOKEN_KEY = "buslink_admin_token";
 
 let passengers = [];
