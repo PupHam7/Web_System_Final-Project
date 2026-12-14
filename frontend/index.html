@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bus Link Passenger Management System">
+    <title>BUS LINK | Passenger Management</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-icon">▣</div>
+            <div>
+                <div class="brand-name">
+                    BUS LINK <span>PSU Ecosystem</span>
+                </div>
+                <small>Offline-First Smart Bus Management System</small>
+            </div>
+        </div>
+
+        <div class="system-status">
+            <span class="online-dot"></span>
+            Server Online
+            <span class="muted">|</span>
+            Passenger Registry
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro panel">
+            <div>
+                <p class="eyebrow">YOU ARE VIEWING AS</p>
+                <strong>Bus Operator Admin</strong>
+                <span class="muted"> · Bus Link operator</span>
+                <p class="subtext">
+                    Manage passenger cards, account status, and passenger information.
+                </p>
+            </div>
+
+            <button class="button button-secondary" id="refreshBtn" type="button">
+                ↻ Refresh
+            </button>
+        </section>
+
+        <section class="page-heading panel">
+            <div>
+                <h1>♧ Passenger Registry & Management</h1>
+                <p class="subtext">
+                    Manage passenger records, student IDs, balances, and card status.
+                </p>
+            </div>
+
+            <button class="button button-primary" id="addPassengerBtn" type="button">
+                ＋ Add New Passenger
+            </button>
+        </section>
+
+        <!-- DASHBOARD STATISTICS -->
+        <section class="stats-grid" aria-label="Passenger statistics">
+
+            <article class="stat-card panel">
+                <div class="stat-label">TOTAL PASSENGERS</div>
+                <div class="stat-value" id="totalCount">800</div>
+                <div class="stat-note">Registered passenger accounts</div>
+            </article>
+
+            <article class="stat-card panel">
+                <div class="stat-label">ACTIVE PASSENGERS</div>
+                <div class="stat-value green" id="activeCount">702</div>
+                <div class="stat-note">Currently active accounts</div>
+            </article>
+
+            <article class="stat-card panel">
+                <div class="stat-label">STUDENT PASSENGERS</div>
+                <div class="stat-value" id="studentCount">520</div>
+                <div class="stat-note">PSU student accounts</div>
+            </article>
+
+            <article class="stat-card panel">
+                <div class="stat-label">REGULAR PASSENGERS</div>
+                <div class="stat-value purple" id="regularCount">280</div>
+                <div class="stat-note">General Bus Link accounts</div>
+            </article>
+
+        </section>
+
+        <!-- MAIN CONTENT -->
+        <section class="content-grid">
+
+            <section class="panel registry-panel">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Passenger Action Center</h2>
+                        <p class="subtext">
+                            Search, filter, view, and manage passenger records.
+                        </p>
+                    </div>
+
+                    <span class="record-count" id="recordCount">
+                        Showing 4 records
+                    </span>
+                </div>
+
+                <!-- SEARCH AND FILTERS -->
+                <div class="toolbar">
+
+                    <div id="searchMount" class="search-mount"></div>
+
+                    <select id="typeFilter" class="control" aria-label="Filter by passenger type">
+                        <option value="ALL">All types</option>
+                        <option value="STUDENT">Student</option>
+                        <option value="REGULAR">Regular</option>
+                    </select>
+
+                    <select id="statusFilter" class="control" aria-label="Filter by status">
+                        <option value="ALL">All statuses</option>
+                        <option value="ACTIVE">Active</option>
+                        <option value="INACTIVE">Inactive</option>
+                        <option value="BLOCKED">Blocked</option>
+                    </select>
+
+                </div>
+
+                <!-- PASSENGER TABLE -->
+                <div class="table-wrap">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Card UID</th>
+                                <th>Type</th>
+                                <th>Cardholder</th>
+                                <th>Balance</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="passengerTableBody"></tbody>
+                    </table>
+
+                    <div class="empty-state hidden" id="emptyState">
+                        No passenger records match your search.
+                    </div>
+
+                </div>
+
+                <div class="table-footer">
+                    <span id="tableSummary">To God be the Glory</span>
+                </div>
+
+            </section>
+
+            <!-- RIGHT SIDEBAR -->
+            <aside class="side-column">
+
+                <section class="panel quick-panel">
+                    <h2>Passenger Record Guide</h2>
+
+                    <p class="subtext">
+                        The passenger form follows the fields in your existing PostgreSQL table.
+                    </p>
+
+                    <div class="guide-row">
+                        <span class="guide-icon blue">01</span>
+                        <div>
+                            <strong>Passenger identity</strong>
+                            <small>Name, contact number, QR code, card number</small>
+                        </div>
+                    </div>
+
+                    <div class="guide-row">
+                        <span class="guide-icon yellow">02</span>
+                        <div>
+                            <strong>Passenger classification</strong>
+                            <small>Student or regular passenger</small>
+                        </div>
+                    </div>
+
+                    <div class="guide-row">
+                        <span class="guide-icon green">03</span>
+                        <div>
+                            <strong>Account information</strong>
+                            <small>Balance, enrollment, and account status</small>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel note-panel">
+                    <h2>Database fields</h2>
+
+                    <p class="subtext">
+                        Passenger ID is generated by the database.
+                        Created date is automatically recorded.
+                    </p>
+
+                    <div class="field-tags">
+                        <span>full_name</span>
+                        <span>contact_no</span>
+                        <span>qr_code</span>
+                        <span>passenger_type</span>
+                        <span>student_id</span>
+                        <span>card_number</span>
+                        <span>enrollment_status</span>
+                        <span>balance</span>
+                        <span>status</span>
+                        <span>created_at</span>
+                    </div>
+                </section>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <!-- ADD / EDIT PASSENGER MODAL -->
+    <div class="modal-backdrop hidden"
+         id="passengerModal"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="modalTitle">
+
+        <div class="modal panel">
+
+            <div class="modal-header">
+                <div>
+                    <p class="eyebrow">PASSENGER REGISTRY</p>
+                    <h2 id="modalTitle">Add New Passenger</h2>
+                    <p class="subtext" id="modalDescription">Enter the passenger information below.</p>
+                </div>
+
+                <button class="icon-button"
+                        id="closeModalBtn"
+                        aria-label="Close dialog">
+                    ×
+                </button>
+            </div>
+
+            <div id="passengerDetails" class="passenger-details hidden"></div>
+
+            <form id="passengerForm">
+
+                <input type="hidden" id="editingId">
+
+                <div class="form-grid">
+
+                    <label class="form-field full">
+                        Full name *
+                        <input class="control"
+                               id="fullName"
+                               maxlength="120"
+                               required
+                               placeholder="e.g. Juan Dela Cruz">
+                    </label>
+
+                    <label class="form-field">
+                        Contact number *
+                        <input class="control"
+                               id="contactNo"
+                               maxlength="20"
+                               required
+                               placeholder="09XXXXXXXXX">
+                    </label>
+
+                    <label class="form-field">
+                        Passenger type *
+                        <select class="control" id="passengerType" required>
+                            <option value="REGULAR">Regular</option>
+                            <option value="STUDENT">Student</option>
+                        </select>
+                    </label>
+
+                    <label class="form-field">
+                        QR code *
+                        <input class="control"
+                               id="qrCode"
+                               maxlength="50"
+                               required
+                               placeholder="QR-0001">
+                    </label>
+
+                    <label class="form-field">
+                        Card number *
+                        <input class="control"
+                               id="cardNumber"
+                               maxlength="30"
+                               required
+                               placeholder="BL-1001">
+                    </label>
+
+                    <label class="form-field student-field hidden">
+                        Student ID
+                        <input class="control"
+                               id="studentId"
+                               maxlength="20"
+                               placeholder="PSU-2026-0001">
+                    </label>
+
+                    <label class="form-field student-field hidden">
+                        Enrollment status
+                        <select class="control" id="enrollmentStatus">
+                            <option value="">Select status</option>
+                            <option>ENROLLED</option>
+                            <option>NOT_ENROLLED</option>
+                            <option>GRADUATED</option>
+                        </select>
+                    </label>
+
+                    <label class="form-field">
+                        Balance (₱) *
+                        <input class="control"
+                               id="balance"
+                               type="number"
+                               min="0"
+                               step="0.01"
+                               required
+                               value="0.00">
+                    </label>
+
+                    <label class="form-field">
+                        Account status *
+                        <select class="control" id="passengerStatus">
+                            <option>ACTIVE</option>
+                            <option>INACTIVE</option>
+                            <option>BLOCKED</option>
+                        </select>
+                    </label>
+
+                </div>
+
+                <p class="form-message" id="formMessage" role="alert"></p>
+
+                <div class="modal-actions">
+                    <button class="button button-secondary"
+                            type="button"
+                            id="cancelBtn">
+                        Cancel
+                    </button>
+
+                    <button class="button button-primary" type="submit">
+                        Save Passenger
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+
+    <div class="toast hidden" id="toast" role="status"></div>
+
+    <script type="module" src="./js/app.js"></script>
+
+</body>
+</html>

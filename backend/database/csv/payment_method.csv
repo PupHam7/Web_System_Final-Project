@@ -1,0 +1,6 @@
+payment_method_id,method_name,provider,status
+1,WALLET,Bus-Link Card Balance,ACTIVE
+2,GCash,GCash,ACTIVE
+3,Maya,Maya,ACTIVE
+4,CASH,Cash,ACTIVE
+5,UNIVERSITY,University Accountant,ACTIVE

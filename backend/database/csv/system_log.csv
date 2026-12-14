@@ -1,0 +1,1501 @@
+log_id,admin_id,action,log_time,details
+1,6,LOGIN,2026-07-01 13:43:14,Admin signed in from 192.168.1.244
+2,1,LOGIN,2026-07-01 16:36:41,Admin signed in from 10.0.1.35
+3,5,LOGIN,2026-07-01 17:40:30,Admin signed in from 10.0.1.110
+4,1,LOGIN,2026-07-02 07:36:20,Admin signed in from 10.0.1.90
+5,4,LOGIN,2026-07-02 07:46:55,Admin signed in from 10.0.1.219
+6,6,LOGIN,2026-07-02 08:29:46,Admin signed in from 10.0.2.84
+7,6,LOGIN,2026-07-02 09:01:39,Admin signed in from 192.168.1.229
+8,1,LOGIN,2026-07-02 16:34:49,Admin signed in from 10.0.2.146
+9,6,LOGIN,2026-07-02 17:02:30,Admin signed in from 10.0.1.211
+10,6,LOGIN,2026-07-02 17:12:18,Admin signed in from 192.168.1.57
+11,1,LOGIN,2026-07-02 20:48:47,Admin signed in from 10.0.2.197
+12,2,LOGIN,2026-07-03 06:19:30,Admin signed in from 10.0.1.182
+13,3,LOGIN,2026-07-03 06:41:34,Admin signed in from 10.0.2.111
+14,1,LOGIN,2026-07-03 07:08:20,Admin signed in from 10.0.1.60
+15,4,LOGIN,2026-07-03 08:05:02,Admin signed in from 192.168.1.236
+16,4,LOGIN,2026-07-03 08:47:21,Admin signed in from 10.0.2.103
+17,3,LOGIN,2026-07-03 11:54:50,Admin signed in from 10.0.2.55
+18,2,LOGIN,2026-07-03 13:11:30,Admin signed in from 10.0.1.93
+19,4,LOGIN,2026-07-03 15:39:47,Admin signed in from 192.168.1.97
+20,5,LOGIN,2026-07-03 16:06:28,Admin signed in from 10.0.2.30
+21,5,LOGIN,2026-07-03 16:13:12,Admin signed in from 192.168.1.119
+22,5,LOGIN,2026-07-03 17:40:34,Admin signed in from 10.0.1.142
+23,5,LOGIN,2026-07-03 17:55:52,Admin signed in from 10.0.1.189
+24,1,LOGIN,2026-07-03 18:47:18,Admin signed in from 192.168.1.224
+25,5,LOGIN,2026-07-05 11:27:03,Admin signed in from 192.168.1.67
+26,1,LOGIN,2026-07-05 12:10:26,Admin signed in from 10.0.2.18
+27,5,LOGIN,2026-07-05 16:13:02,Admin signed in from 10.0.1.183
+28,3,EXPORT_STUDENT_FEED,2026-07-06 08:22:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+29,3,REVIEW_SYNC,2026-07-06 10:29:00,"Reviewed sync queue: 2 pending, 4 failed offline payments"
+30,1,LOGIN,2026-07-06 12:14:51,Admin signed in from 192.168.1.250
+31,6,LOGIN,2026-07-06 16:19:08,Admin signed in from 10.0.2.83
+32,5,LOGIN,2026-07-06 16:54:08,Admin signed in from 192.168.1.107
+33,4,LOGIN,2026-07-06 17:55:03,Admin signed in from 10.0.2.111
+34,4,LOGIN,2026-07-07 06:09:29,Admin signed in from 10.0.2.140
+35,3,LOGIN,2026-07-07 06:33:32,Admin signed in from 10.0.1.207
+36,4,LOGIN,2026-07-07 08:16:12,Admin signed in from 192.168.1.152
+37,3,LOGIN,2026-07-07 08:59:43,Admin signed in from 10.0.1.74
+38,6,LOGIN,2026-07-07 09:26:01,Admin signed in from 10.0.2.145
+39,6,LOGIN,2026-07-07 10:28:00,Admin signed in from 192.168.1.134
+40,6,LOGIN,2026-07-07 11:18:13,Admin signed in from 192.168.1.161
+41,3,LOGIN,2026-07-07 16:12:09,Admin signed in from 10.0.2.42
+42,3,LOGIN,2026-07-07 18:39:24,Admin signed in from 10.0.1.154
+43,4,LOGIN,2026-07-07 18:44:35,Admin signed in from 192.168.1.183
+44,4,LOGIN,2026-07-07 19:18:47,Admin signed in from 10.0.2.122
+45,3,LOGIN,2026-07-07 19:48:29,Admin signed in from 10.0.1.205
+46,5,LOGIN,2026-07-07 19:50:22,Admin signed in from 10.0.2.95
+47,5,LOGIN,2026-07-08 07:08:59,Admin signed in from 192.168.1.113
+48,3,LOGIN,2026-07-08 07:21:20,Admin signed in from 192.168.1.70
+49,1,LOGIN,2026-07-08 07:58:04,Admin signed in from 192.168.1.20
+50,3,LOGIN,2026-07-08 14:53:27,Admin signed in from 10.0.1.115
+51,2,LOGIN,2026-07-08 16:49:44,Admin signed in from 10.0.2.45
+52,2,LOGIN,2026-07-08 17:15:18,Admin signed in from 10.0.1.187
+53,5,LOGIN,2026-07-08 18:15:10,Admin signed in from 10.0.1.63
+54,3,LOGIN,2026-07-09 05:31:12,Admin signed in from 10.0.2.105
+55,2,LOGIN,2026-07-09 13:11:49,Admin signed in from 10.0.1.214
+56,4,LOGIN,2026-07-09 13:20:10,Admin signed in from 192.168.1.94
+57,5,LOGIN,2026-07-09 16:39:40,Admin signed in from 10.0.1.76
+58,2,LOGIN,2026-07-09 17:31:36,Admin signed in from 192.168.1.203
+59,3,LOGIN,2026-07-09 18:41:12,Admin signed in from 192.168.1.34
+60,5,LOGIN,2026-07-09 18:45:56,Admin signed in from 192.168.1.201
+61,2,LOGIN,2026-07-09 19:09:37,Admin signed in from 10.0.1.188
+62,5,LOGIN,2026-07-09 19:36:13,Admin signed in from 192.168.1.6
+63,1,LOGIN,2026-07-09 19:53:39,Admin signed in from 192.168.1.173
+64,4,LOGIN,2026-07-10 06:53:29,Admin signed in from 192.168.1.234
+65,4,LOGIN,2026-07-10 07:18:13,Admin signed in from 10.0.1.223
+66,4,LOGIN,2026-07-10 11:05:05,Admin signed in from 10.0.1.229
+67,6,LOGIN,2026-07-10 19:28:00,Admin signed in from 192.168.1.47
+68,5,LOGIN,2026-07-11 16:36:36,Admin signed in from 10.0.1.183
+69,1,LOGIN,2026-07-11 17:53:21,Admin signed in from 192.168.1.68
+70,5,LOGIN,2026-07-12 07:29:51,Admin signed in from 10.0.1.194
+71,6,LOGIN,2026-07-12 08:11:03,Admin signed in from 192.168.1.246
+72,4,LOGIN,2026-07-12 08:20:42,Admin signed in from 192.168.1.231
+73,4,LOGIN,2026-07-12 17:39:42,Admin signed in from 192.168.1.84
+74,2,LOGIN,2026-07-12 17:43:54,Admin signed in from 192.168.1.120
+75,1,LOGIN,2026-07-13 06:05:02,Admin signed in from 10.0.1.115
+76,5,LOGIN,2026-07-13 06:34:21,Admin signed in from 192.168.1.223
+77,5,EXPORT_STUDENT_FEED,2026-07-13 08:03:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+78,3,LOGIN,2026-07-13 08:52:39,Admin signed in from 10.0.1.118
+79,6,LOGIN,2026-07-13 09:12:57,Admin signed in from 10.0.2.45
+80,5,REVIEW_SYNC,2026-07-13 10:48:00,"Reviewed sync queue: 22 pending, 3 failed offline payments"
+81,1,LOGIN,2026-07-13 15:29:03,Admin signed in from 192.168.1.97
+82,1,LOGIN,2026-07-13 17:18:03,Admin signed in from 192.168.1.63
+83,1,LOGIN,2026-07-13 17:54:25,Admin signed in from 10.0.2.79
+84,2,LOGIN,2026-07-13 18:05:19,Admin signed in from 10.0.1.110
+85,5,LOGIN,2026-07-13 18:18:28,Admin signed in from 10.0.2.34
+86,3,LOGIN,2026-07-13 18:25:58,Admin signed in from 10.0.2.81
+87,2,LOGIN,2026-07-14 05:10:26,Admin signed in from 192.168.1.31
+88,1,LOGIN,2026-07-14 07:25:10,Admin signed in from 10.0.2.71
+89,3,LOGIN,2026-07-14 08:00:59,Admin signed in from 192.168.1.141
+90,1,LOGIN,2026-07-14 10:01:33,Admin signed in from 10.0.1.132
+91,5,ASSIGN_BUS,2026-07-14 13:03:00,Assigned bus BL-022 to route #2 (Naga-Iriga Local)
+92,2,ASSIGN_CONDUCTOR,2026-07-14 13:04:00,Assigned conductor #32 to bus BL-028
+93,2,ASSIGN_CONDUCTOR,2026-07-14 13:14:00,Assigned conductor #15 to bus BL-049
+94,3,ASSIGN_CONDUCTOR,2026-07-14 13:14:00,Assigned conductor #1 to bus BL-042
+95,2,LOGIN,2026-07-14 13:17:47,Admin signed in from 192.168.1.76
+96,5,ASSIGN_BUS,2026-07-14 13:18:00,Assigned bus BL-049 to route #1 (Naga-Legazpi Express)
+97,5,ASSIGN_BUS,2026-07-14 13:19:00,Assigned bus BL-006 to route #4 (Legazpi-Tabaco)
+98,4,ASSIGN_BUS,2026-07-14 13:19:00,Assigned bus BL-055 to route #9 (University Shuttle A)
+99,3,ASSIGN_BUS,2026-07-14 13:20:00,Assigned bus BL-050 to route #12 (Pili-Sipocot Feeder)
+100,3,ASSIGN_BUS,2026-07-14 13:22:00,Assigned bus BL-030 to route #3 (Naga-Daet Line)
+101,5,ASSIGN_CONDUCTOR,2026-07-14 13:22:00,Assigned conductor #33 to bus BL-060
+102,3,ASSIGN_BUS,2026-07-14 13:23:00,Assigned bus BL-026 to route #8 (Iriga-Rinconada Loop)
+103,1,ASSIGN_CONDUCTOR,2026-07-14 13:29:00,Assigned conductor #31 to bus BL-009
+104,1,ASSIGN_BUS,2026-07-14 13:31:00,Assigned bus BL-060 to route #8 (Iriga-Rinconada Loop)
+105,4,ASSIGN_CONDUCTOR,2026-07-14 13:32:00,Assigned conductor #10 to bus BL-047
+106,3,ASSIGN_CONDUCTOR,2026-07-14 13:39:00,Assigned conductor #17 to bus BL-036
+107,2,ASSIGN_BUS,2026-07-14 13:43:00,Assigned bus BL-003 to route #2 (Naga-Iriga Local)
+108,1,ASSIGN_CONDUCTOR,2026-07-14 13:45:00,Assigned conductor #23 to bus BL-045
+109,3,ASSIGN_BUS,2026-07-14 13:50:00,Assigned bus BL-029 to route #10 (University Shuttle B)
+110,2,ASSIGN_BUS,2026-07-14 13:51:00,Assigned bus BL-028 to route #2 (Naga-Iriga Local)
+111,1,ASSIGN_CONDUCTOR,2026-07-14 13:53:00,Assigned conductor #41 to bus BL-040
+112,1,ASSIGN_BUS,2026-07-14 13:54:00,Assigned bus BL-042 to route #2 (Naga-Iriga Local)
+113,1,ASSIGN_BUS,2026-07-14 14:01:00,Assigned bus BL-016 to route #4 (Legazpi-Tabaco)
+114,5,ASSIGN_CONDUCTOR,2026-07-14 14:01:00,Assigned conductor #16 to bus BL-020
+115,1,ASSIGN_CONDUCTOR,2026-07-14 14:08:00,Assigned conductor #8 to bus BL-043
+116,2,ASSIGN_BUS,2026-07-14 14:11:00,Assigned bus BL-002 to route #2 (Naga-Iriga Local)
+117,5,ASSIGN_CONDUCTOR,2026-07-14 14:11:00,Assigned conductor #28 to bus BL-014
+118,2,ASSIGN_CONDUCTOR,2026-07-14 14:14:00,Assigned conductor #34 to bus BL-004
+119,4,ASSIGN_CONDUCTOR,2026-07-14 14:15:00,Assigned conductor #14 to bus BL-027
+120,1,ASSIGN_BUS,2026-07-14 14:16:00,Assigned bus BL-027 to route #10 (University Shuttle B)
+121,4,ASSIGN_CONDUCTOR,2026-07-14 14:29:00,Assigned conductor #38 to bus BL-021
+122,3,ASSIGN_CONDUCTOR,2026-07-14 14:41:00,Assigned conductor #12 to bus BL-018
+123,2,ASSIGN_CONDUCTOR,2026-07-14 14:43:00,Assigned conductor #24 to bus BL-032
+124,3,ASSIGN_CONDUCTOR,2026-07-14 14:44:00,Assigned conductor #7 to bus BL-011
+125,3,ASSIGN_CONDUCTOR,2026-07-14 14:50:00,Assigned conductor #37 to bus BL-054
+126,3,ASSIGN_CONDUCTOR,2026-07-14 14:54:00,Assigned conductor #22 to bus BL-007
+127,3,ASSIGN_CONDUCTOR,2026-07-14 14:55:00,Assigned conductor #30 to bus BL-044
+128,1,ASSIGN_CONDUCTOR,2026-07-14 14:58:00,Assigned conductor #3 to bus BL-003
+129,2,ASSIGN_BUS,2026-07-14 14:58:00,Assigned bus BL-032 to route #4 (Legazpi-Tabaco)
+130,3,ASSIGN_BUS,2026-07-14 14:59:00,Assigned bus BL-036 to route #11 (Legazpi City Loop)
+131,4,ASSIGN_CONDUCTOR,2026-07-14 15:02:00,Assigned conductor #39 to bus BL-029
+132,3,ASSIGN_BUS,2026-07-14 15:02:00,Assigned bus BL-018 to route #12 (Pili-Sipocot Feeder)
+133,5,ASSIGN_CONDUCTOR,2026-07-14 15:03:00,Assigned conductor #49 to bus BL-016
+134,4,ASSIGN_CONDUCTOR,2026-07-14 15:08:00,Assigned conductor #13 to bus BL-006
+135,5,ASSIGN_CONDUCTOR,2026-07-14 15:11:00,Assigned conductor #40 to bus BL-031
+136,2,ASSIGN_BUS,2026-07-14 15:12:00,Assigned bus BL-043 to route #1 (Naga-Legazpi Express)
+137,1,ASSIGN_BUS,2026-07-14 15:12:00,Assigned bus BL-024 to route #4 (Legazpi-Tabaco)
+138,1,ASSIGN_CONDUCTOR,2026-07-14 15:13:00,Assigned conductor #18 to bus BL-008
+139,5,ASSIGN_CONDUCTOR,2026-07-14 15:16:00,Assigned conductor #11 to bus BL-024
+140,1,ASSIGN_BUS,2026-07-14 15:20:00,Assigned bus BL-019 to route #1 (Naga-Legazpi Express)
+141,2,ASSIGN_BUS,2026-07-14 15:20:00,Assigned bus BL-007 to route #5 (Legazpi-Sorsogon)
+142,4,ASSIGN_BUS,2026-07-14 15:24:00,Assigned bus BL-040 to route #10 (University Shuttle B)
+143,4,ASSIGN_CONDUCTOR,2026-07-14 15:25:00,Assigned conductor #4 to bus BL-019
+144,5,ASSIGN_BUS,2026-07-14 15:27:00,Assigned bus BL-053 to route #10 (University Shuttle B)
+145,1,ASSIGN_CONDUCTOR,2026-07-14 15:30:00,Assigned conductor #50 to bus BL-051
+146,5,ASSIGN_BUS,2026-07-14 15:31:00,Assigned bus BL-056 to route #1 (Naga-Legazpi Express)
+147,3,ASSIGN_CONDUCTOR,2026-07-14 15:33:00,Assigned conductor #20 to bus BL-002
+148,1,ASSIGN_BUS,2026-07-14 15:35:00,Assigned bus BL-044 to route #9 (University Shuttle A)
+149,4,ASSIGN_BUS,2026-07-14 15:40:00,Assigned bus BL-020 to route #9 (University Shuttle A)
+150,5,ASSIGN_BUS,2026-07-14 15:48:00,Assigned bus BL-013 to route #3 (Naga-Daet Line)
+151,4,ASSIGN_CONDUCTOR,2026-07-14 15:53:00,Assigned conductor #21 to bus BL-012
+152,3,ASSIGN_CONDUCTOR,2026-07-14 15:55:00,Assigned conductor #2 to bus BL-055
+153,2,ASSIGN_BUS,2026-07-14 15:56:00,Assigned bus BL-025 to route #9 (University Shuttle A)
+154,5,ASSIGN_CONDUCTOR,2026-07-14 15:57:00,Assigned conductor #47 to bus BL-017
+155,1,ASSIGN_BUS,2026-07-14 16:01:00,Assigned bus BL-004 to route #11 (Legazpi City Loop)
+156,3,ASSIGN_BUS,2026-07-14 16:03:00,Assigned bus BL-045 to route #6 (Naga-Tigaon)
+157,1,ASSIGN_CONDUCTOR,2026-07-14 16:04:00,Assigned conductor #43 to bus BL-013
+158,2,ASSIGN_BUS,2026-07-14 16:05:00,Assigned bus BL-001 to route #3 (Naga-Daet Line)
+159,5,LOGIN,2026-07-14 16:08:12,Admin signed in from 10.0.2.69
+160,1,ASSIGN_BUS,2026-07-14 16:09:00,Assigned bus BL-011 to route #10 (University Shuttle B)
+161,5,ASSIGN_BUS,2026-07-14 16:18:00,Assigned bus BL-012 to route #2 (Naga-Iriga Local)
+162,2,LOGIN,2026-07-14 16:20:02,Admin signed in from 192.168.1.154
+163,5,ASSIGN_CONDUCTOR,2026-07-14 16:22:00,Assigned conductor #29 to bus BL-058
+164,3,ASSIGN_BUS,2026-07-14 16:29:00,Assigned bus BL-047 to route #3 (Naga-Daet Line)
+165,5,ASSIGN_CONDUCTOR,2026-07-14 16:29:00,Assigned conductor #26 to bus BL-046
+166,2,ASSIGN_BUS,2026-07-14 16:34:00,Assigned bus BL-008 to route #5 (Legazpi-Sorsogon)
+167,2,ASSIGN_BUS,2026-07-14 16:42:00,Assigned bus BL-031 to route #1 (Naga-Legazpi Express)
+168,5,ASSIGN_CONDUCTOR,2026-07-14 16:42:00,Assigned conductor #9 to bus BL-034
+169,5,ASSIGN_CONDUCTOR,2026-07-14 16:47:00,Assigned conductor #19 to bus BL-001
+170,2,ASSIGN_BUS,2026-07-14 16:49:00,Assigned bus BL-046 to route #7 (Naga-Lagonoy)
+171,1,ASSIGN_BUS,2026-07-14 16:50:00,Assigned bus BL-034 to route #8 (Iriga-Rinconada Loop)
+172,5,ASSIGN_CONDUCTOR,2026-07-14 16:50:00,Assigned conductor #44 to bus BL-025
+173,4,ASSIGN_CONDUCTOR,2026-07-14 16:51:00,Assigned conductor #27 to bus BL-022
+174,4,LOGIN,2026-07-14 16:54:19,Admin signed in from 10.0.2.41
+175,2,ASSIGN_BUS,2026-07-14 17:06:00,Assigned bus BL-054 to route #7 (Naga-Lagonoy)
+176,5,ASSIGN_CONDUCTOR,2026-07-14 17:19:00,Assigned conductor #6 to bus BL-056
+177,2,ASSIGN_BUS,2026-07-14 17:21:00,Assigned bus BL-010 to route #1 (Naga-Legazpi Express)
+178,3,ASSIGN_BUS,2026-07-14 17:24:00,Assigned bus BL-021 to route #5 (Legazpi-Sorsogon)
+179,3,ASSIGN_CONDUCTOR,2026-07-14 17:24:00,Assigned conductor #46 to bus BL-026
+180,1,ASSIGN_CONDUCTOR,2026-07-14 17:28:00,Assigned conductor #25 to bus BL-053
+181,2,ASSIGN_CONDUCTOR,2026-07-14 17:29:00,Assigned conductor #36 to bus BL-050
+182,4,ASSIGN_BUS,2026-07-14 17:32:00,Assigned bus BL-038 to route #6 (Naga-Tigaon)
+183,5,ASSIGN_CONDUCTOR,2026-07-14 17:34:00,Assigned conductor #5 to bus BL-052
+184,5,ASSIGN_BUS,2026-07-14 17:36:00,Assigned bus BL-051 to route #7 (Naga-Lagonoy)
+185,2,ASSIGN_BUS,2026-07-14 17:37:00,Assigned bus BL-014 to route #9 (University Shuttle A)
+186,2,ASSIGN_BUS,2026-07-14 17:41:00,Assigned bus BL-058 to route #3 (Naga-Daet Line)
+187,5,ASSIGN_BUS,2026-07-14 17:43:00,Assigned bus BL-009 to route #1 (Naga-Legazpi Express)
+188,2,ASSIGN_CONDUCTOR,2026-07-14 17:43:00,Assigned conductor #35 to bus BL-059
+189,1,ASSIGN_BUS,2026-07-14 17:43:00,Assigned bus BL-017 to route #11 (Legazpi City Loop)
+190,4,ASSIGN_BUS,2026-07-14 17:44:00,Assigned bus BL-052 to route #5 (Legazpi-Sorsogon)
+191,5,ASSIGN_BUS,2026-07-14 17:47:00,Assigned bus BL-059 to route #6 (Naga-Tigaon)
+192,2,ASSIGN_CONDUCTOR,2026-07-14 17:49:00,Assigned conductor #48 to bus BL-010
+193,4,ASSIGN_CONDUCTOR,2026-07-14 17:50:00,Assigned conductor #42 to bus BL-030
+194,3,ASSIGN_CONDUCTOR,2026-07-14 17:54:00,Assigned conductor #45 to bus BL-038
+195,5,LOGIN,2026-07-14 19:37:56,Admin signed in from 10.0.1.102
+196,3,LOGIN,2026-07-14 21:57:45,Admin signed in from 192.168.1.189
+197,1,LOGIN,2026-07-15 05:09:14,Admin signed in from 192.168.1.156
+198,6,LOGIN,2026-07-15 08:45:55,Admin signed in from 10.0.1.220
+199,5,LOGIN,2026-07-15 12:20:30,Admin signed in from 192.168.1.187
+200,2,LOGIN,2026-07-15 15:54:24,Admin signed in from 192.168.1.193
+201,2,LOGIN,2026-07-15 16:01:06,Admin signed in from 10.0.1.81
+202,3,LOGIN,2026-07-15 17:10:20,Admin signed in from 10.0.2.84
+203,1,LOGIN,2026-07-15 17:39:48,Admin signed in from 10.0.1.227
+204,5,LOGIN,2026-07-15 17:48:49,Admin signed in from 10.0.2.63
+205,1,LOGIN,2026-07-15 18:34:08,Admin signed in from 10.0.1.238
+206,6,LOGIN,2026-07-15 18:59:12,Admin signed in from 192.168.1.184
+207,4,LOGIN,2026-07-15 19:16:06,Admin signed in from 192.168.1.197
+208,4,LOGIN,2026-07-15 21:01:47,Admin signed in from 10.0.2.149
+209,3,LOGIN,2026-07-16 06:11:47,Admin signed in from 10.0.2.195
+210,6,LOGIN,2026-07-16 07:51:18,Admin signed in from 10.0.1.36
+211,3,LOGIN,2026-07-16 08:34:35,Admin signed in from 192.168.1.191
+212,4,LOGIN,2026-07-16 08:46:54,Admin signed in from 192.168.1.18
+213,3,LOGIN,2026-07-16 13:35:55,Admin signed in from 10.0.1.180
+214,6,LOGIN,2026-07-16 13:37:05,Admin signed in from 10.0.1.218
+215,2,LOGIN,2026-07-16 14:21:32,Admin signed in from 192.168.1.148
+216,1,LOGIN,2026-07-16 15:00:25,Admin signed in from 10.0.1.125
+217,1,LOGIN,2026-07-16 16:33:50,Admin signed in from 192.168.1.32
+218,6,LOGIN,2026-07-16 17:00:47,Admin signed in from 10.0.2.249
+219,1,LOGIN,2026-07-16 17:28:31,Admin signed in from 10.0.2.156
+220,6,LOGIN,2026-07-16 17:30:13,Admin signed in from 10.0.2.13
+221,3,LOGIN,2026-07-16 18:00:52,Admin signed in from 10.0.2.211
+222,2,LOGIN,2026-07-16 18:09:31,Admin signed in from 192.168.1.68
+223,4,LOGIN,2026-07-16 18:37:26,Admin signed in from 192.168.1.93
+224,3,LOGIN,2026-07-16 20:57:22,Admin signed in from 10.0.2.227
+225,5,LOGIN,2026-07-17 07:24:43,Admin signed in from 10.0.2.248
+226,5,LOGIN,2026-07-17 07:35:17,Admin signed in from 10.0.2.164
+227,1,LOGIN,2026-07-17 08:11:45,Admin signed in from 192.168.1.250
+228,5,LOGIN,2026-07-17 12:16:06,Admin signed in from 192.168.1.119
+229,5,LOGIN,2026-07-17 13:30:14,Admin signed in from 10.0.1.103
+230,5,LOGIN,2026-07-17 14:16:36,Admin signed in from 10.0.1.72
+231,4,LOGIN,2026-07-17 15:18:25,Admin signed in from 10.0.2.30
+232,3,LOGIN,2026-07-17 16:16:33,Admin signed in from 192.168.1.80
+233,1,LOGIN,2026-07-17 17:49:20,Admin signed in from 10.0.1.62
+234,2,LOGIN,2026-07-17 18:46:57,Admin signed in from 192.168.1.28
+235,6,LOGIN,2026-07-17 19:03:28,Admin signed in from 10.0.1.91
+236,3,LOGIN,2026-07-17 19:07:13,Admin signed in from 10.0.1.118
+237,4,LOGIN,2026-07-17 20:15:38,Admin signed in from 10.0.1.213
+238,3,LOGIN,2026-07-18 13:40:09,Admin signed in from 192.168.1.119
+239,5,LOGIN,2026-07-18 13:41:48,Admin signed in from 192.168.1.146
+240,2,LOGIN,2026-07-19 07:57:52,Admin signed in from 10.0.2.95
+241,6,LOGIN,2026-07-19 08:30:23,Admin signed in from 192.168.1.69
+242,5,LOGIN,2026-07-19 17:06:09,Admin signed in from 10.0.2.94
+243,1,LOGIN,2026-07-20 05:11:26,Admin signed in from 10.0.2.234
+244,6,LOGIN,2026-07-20 07:25:19,Admin signed in from 10.0.2.130
+245,4,LOGIN,2026-07-20 08:20:04,Admin signed in from 192.168.1.173
+246,3,EXPORT_STUDENT_FEED,2026-07-20 08:27:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+247,5,REVIEW_SYNC,2026-07-20 10:02:00,"Reviewed sync queue: 9 pending, 2 failed offline payments"
+248,5,LOGIN,2026-07-20 13:36:54,Admin signed in from 10.0.1.14
+249,6,LOGIN,2026-07-20 16:02:55,Admin signed in from 10.0.2.61
+250,1,LOGIN,2026-07-20 18:42:23,Admin signed in from 192.168.1.115
+251,6,LOGIN,2026-07-20 18:44:36,Admin signed in from 10.0.2.136
+252,1,LOGIN,2026-07-20 20:27:21,Admin signed in from 10.0.1.26
+253,5,LOGIN,2026-07-21 06:00:27,Admin signed in from 192.168.1.29
+254,3,LOGIN,2026-07-21 06:15:04,Admin signed in from 10.0.1.4
+255,1,LOGIN,2026-07-21 06:30:59,Admin signed in from 10.0.1.146
+256,4,LOGIN,2026-07-21 06:56:15,Admin signed in from 10.0.1.159
+257,3,LOGIN,2026-07-21 07:53:04,Admin signed in from 192.168.1.230
+258,6,LOGIN,2026-07-21 08:11:28,Admin signed in from 192.168.1.199
+259,6,LOGIN,2026-07-21 12:03:43,Admin signed in from 10.0.2.129
+260,6,LOGIN,2026-07-21 15:32:41,Admin signed in from 10.0.2.235
+261,5,LOGIN,2026-07-21 18:17:11,Admin signed in from 192.168.1.42
+262,4,LOGIN,2026-07-22 06:26:13,Admin signed in from 192.168.1.32
+263,2,LOGIN,2026-07-22 06:39:25,Admin signed in from 10.0.1.238
+264,1,LOGIN,2026-07-22 09:09:34,Admin signed in from 192.168.1.87
+265,5,LOGIN,2026-07-22 09:42:07,Admin signed in from 10.0.1.238
+266,5,LOGIN,2026-07-22 10:01:20,Admin signed in from 10.0.1.30
+267,6,LOGIN,2026-07-22 10:46:10,Admin signed in from 192.168.1.13
+268,2,LOGIN,2026-07-22 13:08:34,Admin signed in from 10.0.2.99
+269,5,LOGIN,2026-07-22 13:16:03,Admin signed in from 192.168.1.235
+270,5,LOGIN,2026-07-22 18:19:52,Admin signed in from 192.168.1.71
+271,4,LOGIN,2026-07-22 18:53:44,Admin signed in from 10.0.1.8
+272,2,LOGIN,2026-07-23 06:06:41,Admin signed in from 10.0.2.236
+273,4,LOGIN,2026-07-23 06:21:26,Admin signed in from 192.168.1.166
+274,5,LOGIN,2026-07-23 07:49:18,Admin signed in from 10.0.1.157
+275,6,LOGIN,2026-07-23 08:26:30,Admin signed in from 10.0.1.59
+276,1,LOGIN,2026-07-23 09:23:16,Admin signed in from 10.0.1.19
+277,4,LOGIN,2026-07-23 09:55:17,Admin signed in from 192.168.1.13
+278,4,LOGIN,2026-07-23 12:24:34,Admin signed in from 192.168.1.14
+279,2,LOGIN,2026-07-23 14:02:27,Admin signed in from 192.168.1.78
+280,5,LOGIN,2026-07-23 15:31:45,Admin signed in from 10.0.2.56
+281,4,LOGIN,2026-07-23 15:52:40,Admin signed in from 192.168.1.125
+282,6,LOGIN,2026-07-23 16:28:07,Admin signed in from 192.168.1.99
+283,3,LOGIN,2026-07-23 16:40:52,Admin signed in from 192.168.1.38
+284,1,LOGIN,2026-07-24 05:06:08,Admin signed in from 10.0.2.239
+285,4,LOGIN,2026-07-24 05:10:07,Admin signed in from 192.168.1.99
+286,4,LOGIN,2026-07-26 08:04:34,Admin signed in from 192.168.1.109
+287,4,LOGIN,2026-07-26 09:18:58,Admin signed in from 10.0.1.83
+288,3,LOGIN,2026-07-26 18:47:19,Admin signed in from 192.168.1.80
+289,1,LOGIN,2026-07-27 07:15:40,Admin signed in from 10.0.1.65
+290,5,LOGIN,2026-07-27 07:57:40,Admin signed in from 192.168.1.78
+291,2,EXPORT_STUDENT_FEED,2026-07-27 08:07:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+292,2,LOGIN,2026-07-27 08:15:25,Admin signed in from 10.0.1.137
+293,2,LOGIN,2026-07-27 08:40:52,Admin signed in from 192.168.1.32
+294,4,REVIEW_SYNC,2026-07-27 10:05:00,"Reviewed sync queue: 19 pending, 1 failed offline payments"
+295,6,LOGIN,2026-07-27 10:17:53,Admin signed in from 10.0.1.102
+296,4,LOGIN,2026-07-27 10:29:29,Admin signed in from 192.168.1.102
+297,6,LOGIN,2026-07-27 12:08:11,Admin signed in from 10.0.1.196
+298,5,LOGIN,2026-07-27 17:34:15,Admin signed in from 10.0.1.21
+299,4,LOGIN,2026-07-27 18:36:10,Admin signed in from 10.0.1.52
+300,5,LOGIN,2026-07-27 20:06:04,Admin signed in from 192.168.1.130
+301,3,LOGIN,2026-07-27 21:54:38,Admin signed in from 10.0.2.84
+302,3,LOGIN,2026-07-28 07:53:33,Admin signed in from 10.0.2.77
+303,6,LOGIN,2026-07-28 07:55:43,Admin signed in from 10.0.2.143
+304,5,LOGIN,2026-07-28 08:39:40,Admin signed in from 192.168.1.111
+305,1,LOGIN,2026-07-28 10:53:08,Admin signed in from 10.0.2.143
+306,1,LOGIN,2026-07-28 11:34:09,Admin signed in from 10.0.2.150
+307,6,LOGIN,2026-07-28 13:25:47,Admin signed in from 192.168.1.76
+308,4,LOGIN,2026-07-28 17:23:35,Admin signed in from 10.0.1.63
+309,3,LOGIN,2026-07-28 17:43:47,Admin signed in from 10.0.1.36
+310,6,LOGIN,2026-07-28 18:21:21,Admin signed in from 192.168.1.171
+311,3,LOGIN,2026-07-29 07:11:21,Admin signed in from 10.0.2.103
+312,4,LOGIN,2026-07-29 09:59:33,Admin signed in from 10.0.2.248
+313,5,LOGIN,2026-07-29 11:04:00,Admin signed in from 10.0.1.174
+314,5,LOGIN,2026-07-29 15:06:20,Admin signed in from 192.168.1.151
+315,6,LOGIN,2026-07-29 16:42:05,Admin signed in from 192.168.1.238
+316,3,LOGIN,2026-07-29 17:06:30,Admin signed in from 10.0.1.222
+317,5,LOGIN,2026-07-29 18:07:55,Admin signed in from 192.168.1.6
+318,2,LOGIN,2026-07-29 18:28:41,Admin signed in from 10.0.2.74
+319,1,LOGIN,2026-07-29 18:58:49,Admin signed in from 10.0.2.249
+320,5,LOGIN,2026-07-29 19:02:38,Admin signed in from 10.0.1.121
+321,2,LOGIN,2026-07-30 08:23:55,Admin signed in from 10.0.1.75
+322,2,LOGIN,2026-07-30 08:29:15,Admin signed in from 192.168.1.146
+323,4,LOGIN,2026-07-30 10:06:37,Admin signed in from 10.0.1.6
+324,6,LOGIN,2026-07-30 16:11:44,Admin signed in from 10.0.2.161
+325,4,LOGIN,2026-07-30 18:54:47,Admin signed in from 10.0.2.83
+326,2,LOGIN,2026-07-30 19:00:59,Admin signed in from 10.0.1.68
+327,2,LOGIN,2026-07-30 20:07:35,Admin signed in from 192.168.1.221
+328,4,LOGIN,2026-07-31 05:03:48,Admin signed in from 10.0.2.199
+329,6,LOGIN,2026-07-31 09:35:31,Admin signed in from 10.0.2.32
+330,4,LOGIN,2026-07-31 10:45:27,Admin signed in from 10.0.2.33
+331,1,LOGIN,2026-07-31 11:34:09,Admin signed in from 192.168.1.42
+332,4,LOGIN,2026-07-31 13:16:16,Admin signed in from 10.0.1.213
+333,5,LOGIN,2026-07-31 14:16:09,Admin signed in from 10.0.1.175
+334,5,LOGIN,2026-07-31 16:12:45,Admin signed in from 10.0.2.112
+335,3,LOGIN,2026-07-31 16:43:10,Admin signed in from 10.0.1.8
+336,4,LOGIN,2026-07-31 18:39:56,Admin signed in from 10.0.2.216
+337,1,LOGIN,2026-07-31 19:45:09,Admin signed in from 10.0.1.143
+338,5,LOGIN,2026-07-31 20:51:21,Admin signed in from 10.0.1.157
+339,6,LOGIN,2026-08-01 13:24:25,Admin signed in from 10.0.2.62
+340,3,LOGIN,2026-08-02 07:00:26,Admin signed in from 192.168.1.171
+341,1,LOGIN,2026-08-03 05:40:47,Admin signed in from 192.168.1.28
+342,2,LOGIN,2026-08-03 06:44:41,Admin signed in from 10.0.2.137
+343,5,LOGIN,2026-08-03 08:20:39,Admin signed in from 192.168.1.175
+344,1,EXPORT_STUDENT_FEED,2026-08-03 08:23:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+345,5,LOGIN,2026-08-03 08:40:52,Admin signed in from 192.168.1.39
+346,2,LOGIN,2026-08-03 08:46:42,Admin signed in from 10.0.1.92
+347,1,REGISTER_CARD,2026-08-03 10:00:00,Registered card BLC-9856304907 for Ramon Hidalgo (REGULAR)
+348,4,REVIEW_SYNC,2026-08-03 10:00:00,"Reviewed sync queue: 11 pending, 3 failed offline payments"
+349,5,REGISTER_CARD,2026-08-03 10:07:00,Registered card BLC-2052043540 for Joanna Flores (STUDENT)
+350,1,LOGIN,2026-08-03 10:39:47,Admin signed in from 10.0.2.62
+351,2,LOGIN,2026-08-03 10:53:37,Admin signed in from 192.168.1.162
+352,2,LOGIN,2026-08-03 13:16:13,Admin signed in from 192.168.1.163
+353,5,LOGIN,2026-08-03 13:37:37,Admin signed in from 192.168.1.129
+354,4,REGISTER_CARD,2026-08-03 13:45:00,Registered card BLC-6769510852 for Edgar Guerrero (REGULAR)
+355,3,REGISTER_CARD,2026-08-03 14:37:00,Registered card BLC-7499692861 for Mary-Anne Estrella (STUDENT)
+356,1,LOGIN,2026-08-03 16:49:09,Admin signed in from 10.0.1.25
+357,6,LOGIN,2026-08-03 17:59:09,Admin signed in from 192.168.1.116
+358,6,LOGIN,2026-08-03 18:14:42,Admin signed in from 10.0.1.159
+359,6,LOGIN,2026-08-03 18:29:09,Admin signed in from 10.0.2.57
+360,6,LOGIN,2026-08-03 19:48:30,Admin signed in from 192.168.1.4
+361,1,BLOCK_CARD,2026-08-04 02:00:00,Blocked card BLC-1720649397 (Mico Dizon): reported lost or stolen
+362,1,LOGIN,2026-08-04 06:47:59,Admin signed in from 192.168.1.185
+363,6,LOGIN,2026-08-04 06:50:33,Admin signed in from 10.0.1.41
+364,5,LOGIN,2026-08-04 07:10:04,Admin signed in from 10.0.2.147
+365,2,REGISTER_CARD,2026-08-04 07:28:00,Registered card BLC-6066514095 for Jericho Macaraeg (STUDENT)
+366,1,REGISTER_CARD,2026-08-04 07:29:00,Registered card BLC-5084975093 for Faith Hidalgo (REGULAR)
+367,2,LOGIN,2026-08-04 07:58:29,Admin signed in from 192.168.1.49
+368,5,LOGIN,2026-08-04 08:18:27,Admin signed in from 10.0.2.60
+369,3,LOGIN,2026-08-04 14:01:09,Admin signed in from 192.168.1.105
+370,5,LOGIN,2026-08-04 15:23:33,Admin signed in from 192.168.1.193
+371,3,LOGIN,2026-08-04 17:25:29,Admin signed in from 10.0.1.22
+372,1,LOGIN,2026-08-04 17:41:22,Admin signed in from 10.0.1.208
+373,6,LOGIN,2026-08-04 18:32:03,Admin signed in from 10.0.2.27
+374,5,LOGIN,2026-08-04 18:59:24,Admin signed in from 10.0.2.176
+375,3,LOGIN,2026-08-04 19:44:41,Admin signed in from 10.0.1.48
+376,3,LOGIN,2026-08-05 07:01:27,Admin signed in from 10.0.2.53
+377,2,REGISTER_CARD,2026-08-05 07:44:00,Registered card BLC-9884166781 for Danica Gamboa (REGULAR)
+378,1,LOGIN,2026-08-05 08:10:32,Admin signed in from 10.0.1.133
+379,2,REGISTER_CARD,2026-08-05 10:21:00,Registered card BLC-5296705311 for Vincent Torres (STUDENT)
+380,4,REGISTER_CARD,2026-08-05 15:05:00,Registered card BLC-5861105470 for Daniel Gamboa (STUDENT)
+381,1,LOGIN,2026-08-05 16:15:16,Admin signed in from 192.168.1.115
+382,6,LOGIN,2026-08-05 16:49:16,Admin signed in from 10.0.1.133
+383,4,LOGIN,2026-08-05 18:32:04,Admin signed in from 10.0.2.101
+384,4,DEACTIVATE_CARD,2026-08-06 03:00:00,Deactivated card BLC-3381699869 (Noreen Francisco): no longer enrolled
+385,3,DEACTIVATE_CARD,2026-08-06 03:00:00,Deactivated card BLC-4517048274 (Glenn Buenaventura): no longer enrolled
+386,4,LOGIN,2026-08-06 06:22:24,Admin signed in from 10.0.1.158
+387,1,LOGIN,2026-08-06 06:36:41,Admin signed in from 192.168.1.41
+388,2,LOGIN,2026-08-06 06:54:45,Admin signed in from 10.0.2.130
+389,1,LOGIN,2026-08-06 07:30:47,Admin signed in from 192.168.1.100
+390,3,LOGIN,2026-08-06 08:00:13,Admin signed in from 192.168.1.228
+391,5,LOGIN,2026-08-06 08:34:21,Admin signed in from 10.0.2.165
+392,2,LOGIN,2026-08-06 08:42:30,Admin signed in from 192.168.1.208
+393,3,LOGIN,2026-08-06 08:44:22,Admin signed in from 10.0.2.115
+394,3,LOGIN,2026-08-06 13:35:55,Admin signed in from 192.168.1.186
+395,3,LOGIN,2026-08-06 15:16:24,Admin signed in from 10.0.1.161
+396,1,LOGIN,2026-08-06 17:00:49,Admin signed in from 10.0.2.26
+397,3,REGISTER_CARD,2026-08-06 18:53:00,Registered card BLC-5705453496 for Rose Villanueva (STUDENT)
+398,3,LOGIN,2026-08-07 09:32:44,Admin signed in from 10.0.1.196
+399,5,REGISTER_CARD,2026-08-07 12:22:00,Registered card BLC-7702096613 for Glenn Marasigan (REGULAR)
+400,3,LOGIN,2026-08-07 12:25:40,Admin signed in from 192.168.1.244
+401,4,REGISTER_CARD,2026-08-07 14:12:00,Registered card BLC-8885738584 for Bea Quiambao (STUDENT)
+402,5,REGISTER_CARD,2026-08-07 14:44:00,Registered card BLC-1617450969 for Mikaela Rosales (STUDENT)
+403,3,LOGIN,2026-08-07 16:28:49,Admin signed in from 10.0.2.16
+404,5,REGISTER_CARD,2026-08-07 17:05:00,Registered card BLC-2850061625 for Maricar Pascual (STUDENT)
+405,4,LOGIN,2026-08-08 08:16:40,Admin signed in from 10.0.2.212
+406,3,REGISTER_CARD,2026-08-08 10:13:00,Registered card BLC-8848519481 for Juan Beltran (REGULAR)
+407,3,REGISTER_CARD,2026-08-08 11:17:00,Registered card BLC-3958674726 for Edgar Ilagan (REGULAR)
+408,3,REGISTER_CARD,2026-08-08 12:27:00,Registered card BLC-7565533548 for Jomar Cruz (STUDENT)
+409,3,BLOCK_CARD,2026-08-09 02:00:00,Blocked card BLC-2910972212 (Katrina Ramos): reported lost or stolen
+410,4,DEACTIVATE_CARD,2026-08-09 03:00:00,Deactivated card BLC-5106921358 (Erika Sarmiento): inactive account
+411,3,LOGIN,2026-08-09 10:07:10,Admin signed in from 10.0.1.95
+412,5,LOGIN,2026-08-09 13:37:19,Admin signed in from 192.168.1.172
+413,3,REGISTER_CARD,2026-08-09 16:44:00,Registered card BLC-6775598047 for Tristan Espinosa (STUDENT)
+414,2,LOGIN,2026-08-10 06:05:28,Admin signed in from 10.0.2.152
+415,3,LOGIN,2026-08-10 06:35:33,Admin signed in from 10.0.2.58
+416,4,LOGIN,2026-08-10 08:00:30,Admin signed in from 10.0.2.58
+417,4,EXPORT_STUDENT_FEED,2026-08-10 08:09:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+418,1,LOGIN,2026-08-10 08:11:01,Admin signed in from 192.168.1.82
+419,5,LOGIN,2026-08-10 08:16:56,Admin signed in from 192.168.1.246
+420,3,LOGIN,2026-08-10 08:25:53,Admin signed in from 10.0.2.228
+421,4,REGISTER_CARD,2026-08-10 09:39:00,Registered card BLC-9628609734 for Christian Ocampo (REGULAR)
+422,1,LOGIN,2026-08-10 10:30:01,Admin signed in from 192.168.1.188
+423,5,REVIEW_SYNC,2026-08-10 10:52:00,"Reviewed sync queue: 15 pending, 1 failed offline payments"
+424,6,LOGIN,2026-08-10 15:16:04,Admin signed in from 192.168.1.195
+425,6,LOGIN,2026-08-10 15:38:40,Admin signed in from 10.0.2.140
+426,5,LOGIN,2026-08-10 16:41:10,Admin signed in from 10.0.2.205
+427,2,LOGIN,2026-08-10 17:56:13,Admin signed in from 192.168.1.247
+428,2,LOGIN,2026-08-10 18:05:39,Admin signed in from 10.0.1.18
+429,3,LOGIN,2026-08-10 18:52:39,Admin signed in from 10.0.1.66
+430,2,REGISTER_CARD,2026-08-10 19:39:00,Registered card BLC-1421570650 for Kenneth Jimenez (STUDENT)
+431,5,LOGIN,2026-08-11 06:18:43,Admin signed in from 10.0.1.62
+432,4,LOGIN,2026-08-11 07:11:03,Admin signed in from 10.0.2.103
+433,4,LOGIN,2026-08-11 07:20:53,Admin signed in from 10.0.2.10
+434,1,LOGIN,2026-08-11 08:33:50,Admin signed in from 10.0.1.7
+435,3,REGISTER_CARD,2026-08-11 10:48:00,Registered card BLC-7481547040 for Katrina Soriano (STUDENT)
+436,4,LOGIN,2026-08-11 15:57:18,Admin signed in from 10.0.1.123
+437,5,REGISTER_CARD,2026-08-11 15:59:00,Registered card BLC-7012468508 for Grace Imperial (STUDENT)
+438,6,LOGIN,2026-08-11 18:12:20,Admin signed in from 10.0.2.236
+439,3,LOGIN,2026-08-11 19:28:39,Admin signed in from 10.0.2.216
+440,4,LOGIN,2026-08-11 20:24:39,Admin signed in from 10.0.1.190
+441,4,DEACTIVATE_CARD,2026-08-12 03:00:00,Deactivated card BLC-8925992776 (Kristine Francisco): inactive account
+442,6,LOGIN,2026-08-12 05:39:48,Admin signed in from 10.0.1.109
+443,6,LOGIN,2026-08-12 06:36:08,Admin signed in from 10.0.2.42
+444,3,LOGIN,2026-08-12 08:09:03,Admin signed in from 10.0.2.88
+445,6,LOGIN,2026-08-12 08:33:48,Admin signed in from 10.0.2.40
+446,5,LOGIN,2026-08-12 08:44:27,Admin signed in from 10.0.1.113
+447,4,REGISTER_CARD,2026-08-12 08:45:00,Registered card BLC-1740759004 for Ella Rivera (STUDENT)
+448,2,LOGIN,2026-08-12 08:53:45,Admin signed in from 192.168.1.241
+449,2,REGISTER_CARD,2026-08-12 11:53:00,Registered card BLC-8393443090 for Kenneth Ramos (REGULAR)
+450,5,LOGIN,2026-08-12 12:12:01,Admin signed in from 192.168.1.227
+451,2,LOGIN,2026-08-12 13:10:23,Admin signed in from 10.0.1.28
+452,2,REGISTER_CARD,2026-08-12 14:53:00,Registered card BLC-9283912344 for Kyla Vergara (STUDENT)
+453,1,LOGIN,2026-08-12 16:59:39,Admin signed in from 10.0.2.130
+454,4,LOGIN,2026-08-12 17:11:17,Admin signed in from 192.168.1.129
+455,5,REGISTER_CARD,2026-08-12 18:55:00,Registered card BLC-5482248323 for Mary-Anne Guerrero (STUDENT)
+456,6,LOGIN,2026-08-12 19:38:06,Admin signed in from 10.0.2.133
+457,6,LOGIN,2026-08-12 21:54:32,Admin signed in from 10.0.2.182
+458,3,DEACTIVATE_CARD,2026-08-13 03:00:00,Deactivated card BLC-4126553791 (Jericho Lacson): no longer enrolled
+459,2,LOGIN,2026-08-13 07:24:05,Admin signed in from 10.0.1.13
+460,3,LOGIN,2026-08-13 08:01:54,Admin signed in from 10.0.1.177
+461,3,LOGIN,2026-08-13 08:09:01,Admin signed in from 10.0.1.162
+462,1,LOGIN,2026-08-13 08:35:30,Admin signed in from 192.168.1.100
+463,1,LOGIN,2026-08-13 08:54:18,Admin signed in from 192.168.1.164
+464,3,LOGIN,2026-08-13 09:07:23,Admin signed in from 10.0.1.242
+465,1,LOGIN,2026-08-13 09:21:43,Admin signed in from 10.0.1.174
+466,4,LOGIN,2026-08-13 11:53:11,Admin signed in from 10.0.2.78
+467,4,LOGIN,2026-08-13 16:24:33,Admin signed in from 10.0.1.247
+468,5,LOGIN,2026-08-13 17:50:30,Admin signed in from 10.0.1.230
+469,1,LOGIN,2026-08-13 18:09:11,Admin signed in from 10.0.1.211
+470,1,LOGIN,2026-08-13 18:50:26,Admin signed in from 192.168.1.77
+471,6,LOGIN,2026-08-13 20:28:15,Admin signed in from 10.0.2.33
+472,4,LOGIN,2026-08-14 08:05:53,Admin signed in from 192.168.1.147
+473,1,LOGIN,2026-08-14 09:38:28,Admin signed in from 10.0.1.23
+474,5,LOGIN,2026-08-14 16:42:54,Admin signed in from 192.168.1.232
+475,1,REGISTER_CARD,2026-08-14 17:17:00,Registered card BLC-9263413063 for Nicole Pascual (REGULAR)
+476,4,LOGIN,2026-08-14 17:54:00,Admin signed in from 10.0.1.168
+477,3,DEACTIVATE_CARD,2026-08-15 03:00:00,Deactivated card BLC-2934028217 (Samuel Fajardo): no longer enrolled
+478,1,LOGIN,2026-08-15 06:40:28,Admin signed in from 10.0.2.148
+479,3,REGISTER_CARD,2026-08-15 08:00:00,Registered card BLC-3633067709 for Samuel Orbase (STUDENT)
+480,4,LOGIN,2026-08-15 18:08:15,Admin signed in from 10.0.2.55
+481,4,LOGIN,2026-08-16 07:23:49,Admin signed in from 10.0.2.198
+482,3,LOGIN,2026-08-16 07:42:25,Admin signed in from 10.0.1.147
+483,2,LOGIN,2026-08-16 08:03:35,Admin signed in from 10.0.1.220
+484,5,REGISTER_CARD,2026-08-16 09:18:00,Registered card BLC-3854042477 for Dennis Belen (STUDENT)
+485,6,LOGIN,2026-08-16 09:24:27,Admin signed in from 10.0.2.91
+486,4,REGISTER_CARD,2026-08-16 13:15:00,Registered card BLC-3730534743 for Francis Dizon (REGULAR)
+487,3,LOGIN,2026-08-16 19:32:33,Admin signed in from 192.168.1.249
+488,4,REGISTER_CARD,2026-08-16 19:49:00,Registered card BLC-1135125170 for Kristine Zamora (STUDENT)
+489,6,LOGIN,2026-08-17 06:15:26,Admin signed in from 10.0.2.122
+490,4,LOGIN,2026-08-17 06:59:19,Admin signed in from 10.0.1.69
+491,4,EXPORT_STUDENT_FEED,2026-08-17 08:20:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+492,3,LOGIN,2026-08-17 08:46:01,Admin signed in from 10.0.2.184
+493,1,REGISTER_CARD,2026-08-17 08:49:00,Registered card BLC-1284418070 for Erika Jacinto (STUDENT)
+494,3,REVIEW_SYNC,2026-08-17 10:52:00,"Reviewed sync queue: 22 pending, 4 failed offline payments"
+495,3,LOGIN,2026-08-17 11:42:07,Admin signed in from 10.0.1.119
+496,3,LOGIN,2026-08-17 12:49:51,Admin signed in from 192.168.1.71
+497,5,REGISTER_CARD,2026-08-17 12:50:00,Registered card BLC-9641871620 for Gwen Sarmiento (STUDENT)
+498,5,LOGIN,2026-08-17 16:43:54,Admin signed in from 10.0.2.236
+499,2,LOGIN,2026-08-17 17:51:52,Admin signed in from 192.168.1.161
+500,6,LOGIN,2026-08-17 18:20:46,Admin signed in from 192.168.1.28
+501,6,LOGIN,2026-08-17 18:41:36,Admin signed in from 10.0.2.156
+502,1,LOGIN,2026-08-18 06:10:23,Admin signed in from 10.0.2.203
+503,4,LOGIN,2026-08-18 07:38:47,Admin signed in from 10.0.2.19
+504,3,REGISTER_CARD,2026-08-18 08:24:00,Registered card BLC-5302949607 for Isabel Candelaria (STUDENT)
+505,2,LOGIN,2026-08-18 11:39:08,Admin signed in from 10.0.2.140
+506,1,REGISTER_CARD,2026-08-18 14:46:00,Registered card BLC-9426735152 for Nathaniel Dacillo (STUDENT)
+507,4,REGISTER_CARD,2026-08-18 16:01:00,Registered card BLC-3831424120 for Paolo Gamboa (STUDENT)
+508,5,LOGIN,2026-08-18 16:47:26,Admin signed in from 10.0.1.205
+509,6,LOGIN,2026-08-18 17:01:11,Admin signed in from 10.0.2.244
+510,3,LOGIN,2026-08-18 18:56:39,Admin signed in from 10.0.1.119
+511,6,LOGIN,2026-08-18 19:23:12,Admin signed in from 10.0.1.158
+512,2,LOGIN,2026-08-19 06:22:02,Admin signed in from 10.0.2.143
+513,1,LOGIN,2026-08-19 07:36:52,Admin signed in from 192.168.1.142
+514,6,LOGIN,2026-08-19 08:20:46,Admin signed in from 10.0.2.134
+515,2,LOGIN,2026-08-19 08:38:17,Admin signed in from 10.0.2.95
+516,1,DEACTIVATE_CARD,2026-08-19 10:08:00,Deactivated card BLC-1245747222 (Ryan Candelaria): inactive account
+517,4,LOGIN,2026-08-19 16:09:50,Admin signed in from 10.0.2.232
+518,5,LOGIN,2026-08-19 16:18:54,Admin signed in from 10.0.1.104
+519,6,LOGIN,2026-08-19 17:15:52,Admin signed in from 192.168.1.220
+520,3,DEACTIVATE_CARD,2026-08-20 03:00:00,Deactivated card BLC-3760360583 (Samuel Aquino): no longer enrolled
+521,6,LOGIN,2026-08-20 07:50:29,Admin signed in from 10.0.2.185
+522,5,LOGIN,2026-08-20 07:57:40,Admin signed in from 10.0.2.87
+523,4,REGISTER_CARD,2026-08-20 08:23:00,Registered card BLC-7243722512 for Leandro Delos Reyes (REGULAR)
+524,2,REGISTER_CARD,2026-08-20 08:26:00,Registered card BLC-9127025062 for Miguel Lopez (STUDENT)
+525,4,REGISTER_CARD,2026-08-20 10:38:00,Registered card BLC-8359879473 for Camille Marasigan (STUDENT)
+526,3,REGISTER_CARD,2026-08-20 12:05:00,Registered card BLC-4536849757 for Wilfredo Ubaldo (STUDENT)
+527,4,REGISTER_CARD,2026-08-20 12:12:00,Registered card BLC-1062796671 for Vincent Ubaldo (STUDENT)
+528,2,LOGIN,2026-08-20 16:49:44,Admin signed in from 10.0.1.32
+529,5,DEACTIVATE_CARD,2026-08-21 03:00:00,Deactivated card BLC-3273023927 (Bea Guerrero): no longer enrolled
+530,1,LOGIN,2026-08-21 05:30:40,Admin signed in from 192.168.1.114
+531,1,LOGIN,2026-08-21 05:30:55,Admin signed in from 192.168.1.33
+532,4,LOGIN,2026-08-21 07:32:06,Admin signed in from 10.0.2.28
+533,3,REGISTER_CARD,2026-08-21 07:36:00,Registered card BLC-1076100239 for Mico Salazar (REGULAR)
+534,6,LOGIN,2026-08-21 07:42:08,Admin signed in from 192.168.1.136
+535,2,LOGIN,2026-08-21 07:47:23,Admin signed in from 10.0.1.176
+536,2,LOGIN,2026-08-21 08:25:38,Admin signed in from 10.0.1.172
+537,6,LOGIN,2026-08-21 08:46:44,Admin signed in from 192.168.1.85
+538,4,LOGIN,2026-08-21 08:56:49,Admin signed in from 192.168.1.15
+539,1,UPDATE_BUS,2026-08-21 09:00:00,Set bus BL-005 (DXW 2999) to MAINTENANCE
+540,4,REGISTER_CARD,2026-08-21 09:12:00,Registered card BLC-7248633332 for Dessa Obias (STUDENT)
+541,1,REGISTER_CARD,2026-08-21 09:25:00,Registered card BLC-6967043124 for Gwen Lacson (REGULAR)
+542,3,REGISTER_CARD,2026-08-21 11:39:00,Registered card BLC-1002558599 for Rose Cruz (STUDENT)
+543,2,REGISTER_CARD,2026-08-21 11:58:00,Registered card BLC-4769848075 for Liza Marasigan (REGULAR)
+544,5,LOGIN,2026-08-21 12:50:12,Admin signed in from 192.168.1.191
+545,5,REGISTER_CARD,2026-08-21 13:06:00,Registered card BLC-2002131675 for Gerald Lopez (STUDENT)
+546,4,REGISTER_CARD,2026-08-21 14:35:00,Registered card BLC-1777699118 for Rafael Lacson (STUDENT)
+547,6,LOGIN,2026-08-21 16:00:07,Admin signed in from 10.0.2.186
+548,5,LOGIN,2026-08-21 16:05:43,Admin signed in from 10.0.1.109
+549,6,LOGIN,2026-08-21 17:22:02,Admin signed in from 10.0.1.195
+550,3,LOGIN,2026-08-21 18:26:04,Admin signed in from 10.0.2.83
+551,3,LOGIN,2026-08-21 18:35:24,Admin signed in from 10.0.1.235
+552,3,REGISTER_CARD,2026-08-21 20:02:00,Registered card BLC-2545774253 for Marvin Lagman (REGULAR)
+553,2,DEACTIVATE_CARD,2026-08-22 03:00:00,Deactivated card BLC-7779557730 (Dennis Alcantara): no longer enrolled
+554,1,REGISTER_CARD,2026-08-22 08:00:00,Registered card BLC-7214397050 for Patrick Magistrado (REGULAR)
+555,1,LOGIN,2026-08-22 17:32:17,Admin signed in from 10.0.2.61
+556,3,LOGIN,2026-08-22 17:37:29,Admin signed in from 192.168.1.176
+557,5,LOGIN,2026-08-22 18:04:04,Admin signed in from 10.0.1.134
+558,2,LOGIN,2026-08-23 07:45:35,Admin signed in from 192.168.1.220
+559,4,REGISTER_CARD,2026-08-23 15:51:00,Registered card BLC-3031774778 for Dessa Balane (STUDENT)
+560,4,LOGIN,2026-08-23 16:01:20,Admin signed in from 192.168.1.136
+561,4,REGISTER_CARD,2026-08-23 17:27:00,Registered card BLC-1298260113 for Kenneth Jimenez (STUDENT)
+562,4,REGISTER_CARD,2026-08-23 17:59:00,Registered card BLC-8844772709 for Felix Alcantara (REGULAR)
+563,6,LOGIN,2026-08-23 18:25:44,Admin signed in from 192.168.1.21
+564,2,REGISTER_CARD,2026-08-23 18:46:00,Registered card BLC-4248630230 for Jomar Andrada (STUDENT)
+565,3,LOGIN,2026-08-24 06:51:24,Admin signed in from 10.0.1.129
+566,3,LOGIN,2026-08-24 07:08:19,Admin signed in from 192.168.1.18
+567,6,LOGIN,2026-08-24 07:25:32,Admin signed in from 192.168.1.241
+568,2,EXPORT_STUDENT_FEED,2026-08-24 08:06:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+569,3,REGISTER_CARD,2026-08-24 08:19:00,Registered card BLC-3997686451 for Rafael Aquino (STUDENT)
+570,4,LOGIN,2026-08-24 10:02:53,Admin signed in from 192.168.1.15
+571,3,REVIEW_SYNC,2026-08-24 10:08:00,"Reviewed sync queue: 1 pending, 2 failed offline payments"
+572,2,LOGIN,2026-08-24 11:55:11,Admin signed in from 192.168.1.69
+573,2,LOGIN,2026-08-24 17:20:39,Admin signed in from 10.0.1.217
+574,4,LOGIN,2026-08-24 17:58:43,Admin signed in from 192.168.1.241
+575,1,LOGIN,2026-08-24 18:24:57,Admin signed in from 192.168.1.211
+576,4,LOGIN,2026-08-24 19:10:27,Admin signed in from 192.168.1.112
+577,5,LOGIN,2026-08-24 19:42:25,Admin signed in from 10.0.2.199
+578,4,LOGIN,2026-08-25 08:30:54,Admin signed in from 192.168.1.42
+579,1,LOGIN,2026-08-25 08:53:38,Admin signed in from 192.168.1.228
+580,4,REGISTER_CARD,2026-08-25 10:18:00,Registered card BLC-9748425077 for Henry Domingo (REGULAR)
+581,5,REGISTER_CARD,2026-08-25 10:53:00,Registered card BLC-4784415104 for Angelo Rosales (STUDENT)
+582,5,LOGIN,2026-08-25 12:29:25,Admin signed in from 10.0.2.101
+583,6,LOGIN,2026-08-25 13:00:42,Admin signed in from 192.168.1.121
+584,4,LOGIN,2026-08-25 16:20:03,Admin signed in from 10.0.1.213
+585,2,LOGIN,2026-08-25 16:47:11,Admin signed in from 10.0.1.7
+586,5,LOGIN,2026-08-25 16:50:46,Admin signed in from 10.0.2.211
+587,6,LOGIN,2026-08-25 17:20:56,Admin signed in from 192.168.1.242
+588,3,LOGIN,2026-08-25 18:08:14,Admin signed in from 10.0.1.188
+589,5,LOGIN,2026-08-25 18:40:57,Admin signed in from 10.0.2.195
+590,1,LOGIN,2026-08-25 18:52:38,Admin signed in from 10.0.1.177
+591,3,REGISTER_CARD,2026-08-25 19:06:00,Registered card BLC-5174386843 for Danica Tabuena (REGULAR)
+592,5,REGISTER_CARD,2026-08-25 20:08:00,Registered card BLC-1008921789 for Bryan Detera (REGULAR)
+593,2,LOGIN,2026-08-26 05:10:36,Admin signed in from 10.0.2.78
+594,3,LOGIN,2026-08-26 07:43:21,Admin signed in from 192.168.1.37
+595,2,LOGIN,2026-08-26 08:46:45,Admin signed in from 192.168.1.246
+596,4,REGISTER_CARD,2026-08-26 09:18:00,Registered card BLC-5778848642 for Emmanuel Imperial (STUDENT)
+597,1,LOGIN,2026-08-26 12:38:40,Admin signed in from 192.168.1.2
+598,1,LOGIN,2026-08-26 13:27:41,Admin signed in from 10.0.1.210
+599,3,LOGIN,2026-08-26 15:29:09,Admin signed in from 10.0.2.10
+600,5,LOGIN,2026-08-26 15:35:49,Admin signed in from 192.168.1.212
+601,5,LOGIN,2026-08-26 16:51:56,Admin signed in from 192.168.1.120
+602,3,LOGIN,2026-08-26 17:14:17,Admin signed in from 192.168.1.148
+603,4,LOGIN,2026-08-26 18:39:58,Admin signed in from 10.0.1.118
+604,4,LOGIN,2026-08-26 19:23:13,Admin signed in from 10.0.1.24
+605,4,REGISTER_CARD,2026-08-26 19:33:00,Registered card BLC-7526328718 for Jasmine Nario (REGULAR)
+606,1,LOGIN,2026-08-27 06:37:57,Admin signed in from 10.0.1.247
+607,2,LOGIN,2026-08-27 06:48:40,Admin signed in from 10.0.2.195
+608,2,LOGIN,2026-08-27 07:21:11,Admin signed in from 192.168.1.116
+609,4,REGISTER_CARD,2026-08-27 07:35:00,Registered card BLC-9824352800 for Miguel Estrella (STUDENT)
+610,4,REGISTER_CARD,2026-08-27 11:05:00,Registered card BLC-9435818532 for Mark Ocampo (STUDENT)
+611,4,REGISTER_CARD,2026-08-27 14:47:00,Registered card BLC-2267472211 for Ana Gamboa (STUDENT)
+612,2,REGISTER_CARD,2026-08-27 14:49:00,Registered card BLC-7798756363 for Kenneth Villanueva (REGULAR)
+613,4,REGISTER_CARD,2026-08-27 16:18:00,Registered card BLC-6972233718 for Zyra Vergara (REGULAR)
+614,1,REGISTER_CARD,2026-08-27 16:43:00,Registered card BLC-4192707410 for Rhea Villanueva (STUDENT)
+615,4,LOGIN,2026-08-27 16:59:58,Admin signed in from 10.0.2.31
+616,3,LOGIN,2026-08-27 17:41:54,Admin signed in from 10.0.1.105
+617,6,LOGIN,2026-08-27 18:13:39,Admin signed in from 192.168.1.168
+618,6,LOGIN,2026-08-27 18:16:58,Admin signed in from 192.168.1.152
+619,5,LOGIN,2026-08-27 19:23:32,Admin signed in from 10.0.1.56
+620,1,LOGIN,2026-08-28 06:53:58,Admin signed in from 10.0.2.110
+621,4,LOGIN,2026-08-28 07:31:56,Admin signed in from 10.0.2.71
+622,1,LOGIN,2026-08-28 08:02:06,Admin signed in from 10.0.2.116
+623,3,LOGIN,2026-08-28 09:36:31,Admin signed in from 10.0.1.207
+624,3,REGISTER_CARD,2026-08-28 10:59:00,Registered card BLC-2844757732 for Noreen Torres (STUDENT)
+625,1,LOGIN,2026-08-28 11:04:35,Admin signed in from 10.0.2.242
+626,1,LOGIN,2026-08-28 12:49:27,Admin signed in from 10.0.2.91
+627,5,LOGIN,2026-08-28 13:55:29,Admin signed in from 10.0.1.8
+628,1,LOGIN,2026-08-28 14:23:28,Admin signed in from 10.0.2.224
+629,6,LOGIN,2026-08-28 14:34:57,Admin signed in from 192.168.1.170
+630,4,REGISTER_CARD,2026-08-28 14:57:00,Registered card BLC-9714927644 for Kenneth Obias (STUDENT)
+631,6,LOGIN,2026-08-28 16:06:23,Admin signed in from 10.0.1.186
+632,1,LOGIN,2026-08-28 16:45:09,Admin signed in from 10.0.1.77
+633,1,LOGIN,2026-08-28 17:11:04,Admin signed in from 10.0.1.30
+634,3,LOGIN,2026-08-28 18:26:32,Admin signed in from 10.0.1.80
+635,4,LOGIN,2026-08-28 18:54:27,Admin signed in from 10.0.2.70
+636,3,LOGIN,2026-08-29 07:29:26,Admin signed in from 10.0.2.108
+637,2,REGISTER_CARD,2026-08-29 07:34:00,Registered card BLC-2319956107 for Erika Ubaldo (REGULAR)
+638,4,REGISTER_CARD,2026-08-29 08:22:00,Registered card BLC-5981396821 for Faith Candelaria (STUDENT)
+639,5,REGISTER_CARD,2026-08-29 11:27:00,Registered card BLC-8660582029 for Erika Bolivar (STUDENT)
+640,1,REGISTER_CARD,2026-08-29 11:44:00,Registered card BLC-9328998003 for Harold Miranda (STUDENT)
+641,4,LOGIN,2026-08-29 16:04:07,Admin signed in from 10.0.2.212
+642,1,REGISTER_CARD,2026-08-29 16:16:00,Registered card BLC-1272257299 for Dennis Dela Cruz (STUDENT)
+643,5,LOGIN,2026-08-29 18:07:37,Admin signed in from 10.0.2.101
+644,2,DEACTIVATE_CARD,2026-08-29 19:06:59,Deactivated card BLC-2463784805 (Dessa Fernandez): inactive account
+645,5,LOGIN,2026-08-30 08:26:25,Admin signed in from 192.168.1.101
+646,3,REGISTER_CARD,2026-08-30 15:06:00,Registered card BLC-3493920809 for Jasmine Alcantara (STUDENT)
+647,6,LOGIN,2026-08-30 16:18:17,Admin signed in from 10.0.1.183
+648,4,REGISTER_CARD,2026-08-30 17:04:00,Registered card BLC-7421780650 for Carla Imperial (STUDENT)
+649,1,LOGIN,2026-08-31 06:42:49,Admin signed in from 10.0.2.100
+650,3,LOGIN,2026-08-31 06:51:36,Admin signed in from 10.0.2.235
+651,3,LOGIN,2026-08-31 07:44:25,Admin signed in from 10.0.1.139
+652,2,EXPORT_STUDENT_FEED,2026-08-31 08:10:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+653,2,LOGIN,2026-08-31 08:15:35,Admin signed in from 192.168.1.57
+654,4,LOGIN,2026-08-31 08:17:01,Admin signed in from 10.0.1.106
+655,6,LOGIN,2026-08-31 08:22:05,Admin signed in from 10.0.2.97
+656,5,LOGIN,2026-08-31 08:45:35,Admin signed in from 10.0.2.53
+657,5,LOGIN,2026-08-31 10:46:35,Admin signed in from 10.0.2.166
+658,5,REVIEW_SYNC,2026-08-31 10:49:00,"Reviewed sync queue: 15 pending, 0 failed offline payments"
+659,4,LOGIN,2026-08-31 12:23:58,Admin signed in from 10.0.1.149
+660,5,LOGIN,2026-08-31 13:24:28,Admin signed in from 10.0.1.98
+661,5,DEACTIVATE_CARD,2026-08-31 13:34:13,Deactivated card BLC-1322978673 (Quennie Salazar): inactive account
+662,1,REGISTER_CARD,2026-08-31 13:45:00,Registered card BLC-3105442887 for Mark Marasigan (REGULAR)
+663,1,LOGIN,2026-08-31 17:18:27,Admin signed in from 10.0.1.106
+664,5,LOGIN,2026-08-31 18:25:37,Admin signed in from 192.168.1.250
+665,5,REGISTER_CARD,2026-08-31 18:26:00,Registered card BLC-7680393041 for Ella Tabuena (STUDENT)
+666,4,LOGIN,2026-08-31 18:30:34,Admin signed in from 10.0.1.128
+667,4,LOGIN,2026-08-31 19:10:54,Admin signed in from 10.0.1.160
+668,4,LOGIN,2026-08-31 19:48:14,Admin signed in from 10.0.2.168
+669,5,LOGIN,2026-08-31 20:08:46,Admin signed in from 192.168.1.230
+670,4,LOGIN,2026-09-01 06:49:38,Admin signed in from 10.0.1.182
+671,3,LOGIN,2026-09-01 07:40:59,Admin signed in from 10.0.2.87
+672,5,LOGIN,2026-09-01 08:29:14,Admin signed in from 10.0.1.199
+673,1,REGISTER_CARD,2026-09-01 08:54:00,Registered card BLC-4224440956 for Kenneth Del Rosario (STUDENT)
+674,4,REGISTER_CARD,2026-09-01 09:21:00,Registered card BLC-2733432334 for Trisha Estrella (STUDENT)
+675,6,LOGIN,2026-09-01 10:52:09,Admin signed in from 192.168.1.229
+676,5,LOGIN,2026-09-01 13:29:14,Admin signed in from 10.0.1.178
+677,4,LOGIN,2026-09-01 13:46:39,Admin signed in from 10.0.1.95
+678,6,LOGIN,2026-09-01 14:38:24,Admin signed in from 10.0.1.111
+679,2,LOGIN,2026-09-01 17:02:52,Admin signed in from 10.0.1.207
+680,3,LOGIN,2026-09-02 06:04:22,Admin signed in from 10.0.1.120
+681,2,LOGIN,2026-09-02 07:08:40,Admin signed in from 10.0.1.227
+682,2,LOGIN,2026-09-02 08:14:58,Admin signed in from 10.0.2.108
+683,2,REGISTER_CARD,2026-09-02 10:23:00,Registered card BLC-3697251633 for Ivan Balane (STUDENT)
+684,1,LOGIN,2026-09-02 17:33:18,Admin signed in from 10.0.1.87
+685,6,LOGIN,2026-09-02 17:35:30,Admin signed in from 10.0.1.105
+686,5,LOGIN,2026-09-02 18:12:09,Admin signed in from 192.168.1.145
+687,6,LOGIN,2026-09-02 19:02:27,Admin signed in from 192.168.1.235
+688,3,DEACTIVATE_CARD,2026-09-02 19:56:43,Deactivated card BLC-8885738584 (Bea Quiambao): no longer enrolled
+689,4,BLOCK_CARD,2026-09-02 19:58:36,Blocked card BLC-1962437465 (Christian Torres): reported lost or stolen
+690,1,LOGIN,2026-09-03 06:41:05,Admin signed in from 10.0.1.115
+691,2,LOGIN,2026-09-03 06:59:06,Admin signed in from 10.0.1.119
+692,6,LOGIN,2026-09-03 07:23:57,Admin signed in from 10.0.1.72
+693,3,LOGIN,2026-09-03 07:26:38,Admin signed in from 10.0.2.34
+694,2,REGISTER_CARD,2026-09-03 08:21:00,Registered card BLC-7536795220 for Lorenzo Ocampo (REGULAR)
+695,1,LOGIN,2026-09-03 08:21:35,Admin signed in from 10.0.2.107
+696,6,LOGIN,2026-09-03 09:35:56,Admin signed in from 10.0.2.141
+697,5,LOGIN,2026-09-03 09:52:37,Admin signed in from 192.168.1.181
+698,6,LOGIN,2026-09-03 09:56:38,Admin signed in from 192.168.1.47
+699,4,LOGIN,2026-09-03 11:25:23,Admin signed in from 10.0.2.124
+700,5,REGISTER_CARD,2026-09-03 12:29:00,Registered card BLC-5066496099 for Ryan Jacinto (STUDENT)
+701,2,LOGIN,2026-09-03 13:11:02,Admin signed in from 10.0.1.53
+702,5,LOGIN,2026-09-03 13:16:05,Admin signed in from 10.0.2.205
+703,3,LOGIN,2026-09-03 15:46:45,Admin signed in from 10.0.2.97
+704,4,LOGIN,2026-09-03 15:54:21,Admin signed in from 10.0.2.233
+705,1,REGISTER_CARD,2026-09-03 16:25:00,Registered card BLC-9801132953 for Oliver Alcantara (STUDENT)
+706,4,LOGIN,2026-09-03 17:03:23,Admin signed in from 10.0.2.29
+707,2,LOGIN,2026-09-03 17:54:24,Admin signed in from 192.168.1.231
+708,3,LOGIN,2026-09-03 18:10:35,Admin signed in from 10.0.1.15
+709,3,DEACTIVATE_CARD,2026-09-03 22:42:13,Deactivated card BLC-6793658737 (Carla Santos): inactive account
+710,5,LOGIN,2026-09-04 06:17:22,Admin signed in from 192.168.1.243
+711,5,UPDATE_BUS,2026-09-04 09:00:00,Set bus BL-048 (WSY 7374) to MAINTENANCE
+712,3,REGISTER_CARD,2026-09-04 10:41:00,Registered card BLC-6931846756 for Mary-Anne Israel (STUDENT)
+713,2,LOGIN,2026-09-04 11:01:44,Admin signed in from 192.168.1.101
+714,5,LOGIN,2026-09-04 11:50:35,Admin signed in from 10.0.2.130
+715,5,LOGIN,2026-09-04 12:34:01,Admin signed in from 10.0.1.203
+716,2,LOGIN,2026-09-04 12:56:08,Admin signed in from 10.0.2.126
+717,6,LOGIN,2026-09-04 17:31:46,Admin signed in from 10.0.1.134
+718,5,LOGIN,2026-09-04 17:38:02,Admin signed in from 10.0.1.246
+719,1,LOGIN,2026-09-04 17:46:57,Admin signed in from 192.168.1.38
+720,1,LOGIN,2026-09-04 19:54:41,Admin signed in from 192.168.1.148
+721,6,LOGIN,2026-09-05 05:24:44,Admin signed in from 10.0.1.244
+722,2,REGISTER_CARD,2026-09-05 09:34:00,Registered card BLC-3086811522 for Tristan Hernandez (STUDENT)
+723,5,REGISTER_CARD,2026-09-05 09:42:00,Registered card BLC-1055566437 for Rose Marasigan (REGULAR)
+724,2,REGISTER_CARD,2026-09-05 10:23:00,Registered card BLC-1733374495 for Felix Ubaldo (REGULAR)
+725,3,REGISTER_CARD,2026-09-05 11:58:00,Registered card BLC-7143232231 for Katrina Espinosa (REGULAR)
+726,3,REGISTER_CARD,2026-09-05 15:29:00,Registered card BLC-4520800070 for Camille Gamboa (STUDENT)
+727,3,LOGIN,2026-09-05 16:23:38,Admin signed in from 192.168.1.111
+728,2,LOGIN,2026-09-06 06:54:23,Admin signed in from 10.0.1.207
+729,4,LOGIN,2026-09-06 08:07:56,Admin signed in from 192.168.1.167
+730,2,LOGIN,2026-09-06 09:17:00,Admin signed in from 10.0.2.145
+731,5,REGISTER_CARD,2026-09-06 12:40:00,Registered card BLC-5868415561 for Ella Alcantara (REGULAR)
+732,1,REGISTER_CARD,2026-09-06 18:43:00,Registered card BLC-1794907009 for Patrick Miranda (REGULAR)
+733,1,REGISTER_CARD,2026-09-06 19:18:00,Registered card BLC-1509925543 for Katrina Hernandez (STUDENT)
+734,1,LOGIN,2026-09-07 06:22:51,Admin signed in from 192.168.1.121
+735,2,LOGIN,2026-09-07 06:41:44,Admin signed in from 10.0.2.3
+736,5,REGISTER_CARD,2026-09-07 08:04:00,Registered card BLC-9820944276 for Jomar Macaraeg (STUDENT)
+737,1,EXPORT_STUDENT_FEED,2026-09-07 08:17:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+738,1,REGISTER_CARD,2026-09-07 08:27:00,Registered card BLC-9435691556 for Ramon Imperial (REGULAR)
+739,5,LOGIN,2026-09-07 09:16:12,Admin signed in from 10.0.2.29
+740,1,REVIEW_SYNC,2026-09-07 10:55:00,"Reviewed sync queue: 9 pending, 0 failed offline payments"
+741,2,REGISTER_CARD,2026-09-07 11:22:00,Registered card BLC-1390849039 for Grace Pascual (STUDENT)
+742,3,REGISTER_CARD,2026-09-07 13:01:00,Registered card BLC-2915267539 for Kyla Villanueva (STUDENT)
+743,1,LOGIN,2026-09-07 16:44:33,Admin signed in from 10.0.2.128
+744,2,LOGIN,2026-09-07 20:04:00,Admin signed in from 192.168.1.64
+745,3,LOGIN,2026-09-08 06:48:22,Admin signed in from 10.0.1.62
+746,5,LOGIN,2026-09-08 07:09:39,Admin signed in from 10.0.2.120
+747,6,LOGIN,2026-09-08 07:26:02,Admin signed in from 10.0.1.131
+748,6,LOGIN,2026-09-08 07:34:13,Admin signed in from 10.0.1.170
+749,2,LOGIN,2026-09-08 08:55:50,Admin signed in from 192.168.1.30
+750,5,UPDATE_BUS,2026-09-08 09:00:00,Set bus BL-035 (FYX 6413) to MAINTENANCE
+751,1,LOGIN,2026-09-08 09:36:06,Admin signed in from 10.0.1.152
+752,5,LOGIN,2026-09-08 10:12:52,Admin signed in from 10.0.1.249
+753,6,LOGIN,2026-09-08 10:42:21,Admin signed in from 10.0.2.232
+754,5,REGISTER_CARD,2026-09-08 14:44:00,Registered card BLC-9227392385 for Jose Cruz (STUDENT)
+755,3,LOGIN,2026-09-08 17:04:13,Admin signed in from 192.168.1.212
+756,1,LOGIN,2026-09-08 18:38:42,Admin signed in from 10.0.1.149
+757,2,REGISTER_CARD,2026-09-08 20:03:00,Registered card BLC-9440520167 for Quennie Vergara (STUDENT)
+758,1,LOGIN,2026-09-09 05:06:42,Admin signed in from 10.0.1.57
+759,5,LOGIN,2026-09-09 06:15:38,Admin signed in from 10.0.1.29
+760,5,LOGIN,2026-09-09 07:15:26,Admin signed in from 10.0.2.112
+761,2,LOGIN,2026-09-09 08:41:52,Admin signed in from 192.168.1.66
+762,4,LOGIN,2026-09-09 09:18:24,Admin signed in from 10.0.1.146
+763,5,REGISTER_CARD,2026-09-09 09:24:00,Registered card BLC-8791026160 for Marvin Padilla (REGULAR)
+764,6,LOGIN,2026-09-09 09:48:21,Admin signed in from 10.0.2.33
+765,1,LOGIN,2026-09-09 10:51:51,Admin signed in from 10.0.1.115
+766,1,REGISTER_CARD,2026-09-09 14:31:00,Registered card BLC-3255500035 for Glenn Cruz (REGULAR)
+767,3,REGISTER_CARD,2026-09-09 18:01:00,Registered card BLC-8709110221 for Mico Cruz (STUDENT)
+768,3,REGISTER_CARD,2026-09-09 18:28:00,Registered card BLC-7617531058 for Vanessa Valdez (STUDENT)
+769,3,LOGIN,2026-09-09 20:38:37,Admin signed in from 192.168.1.12
+770,4,LOGIN,2026-09-10 06:05:09,Admin signed in from 192.168.1.92
+771,2,LOGIN,2026-09-10 06:10:39,Admin signed in from 10.0.1.79
+772,3,LOGIN,2026-09-10 11:10:36,Admin signed in from 192.168.1.81
+773,1,REGISTER_CARD,2026-09-10 12:22:00,Registered card BLC-9079845650 for Gerald Bolivar (STUDENT)
+774,3,LOGIN,2026-09-10 13:37:22,Admin signed in from 10.0.1.150
+775,5,LOGIN,2026-09-10 13:57:37,Admin signed in from 10.0.1.31
+776,3,LOGIN,2026-09-10 14:03:16,Admin signed in from 10.0.2.143
+777,3,LOGIN,2026-09-10 14:42:52,Admin signed in from 10.0.2.242
+778,3,LOGIN,2026-09-10 16:52:23,Admin signed in from 10.0.2.115
+779,1,LOGIN,2026-09-10 17:05:01,Admin signed in from 192.168.1.125
+780,2,REGISTER_CARD,2026-09-10 17:37:00,Registered card BLC-4919453830 for Marvin Detera (REGULAR)
+781,4,LOGIN,2026-09-10 18:00:53,Admin signed in from 192.168.1.18
+782,3,LOGIN,2026-09-10 18:07:08,Admin signed in from 10.0.2.132
+783,4,LOGIN,2026-09-11 05:09:59,Admin signed in from 192.168.1.124
+784,3,LOGIN,2026-09-11 07:41:59,Admin signed in from 192.168.1.83
+785,6,LOGIN,2026-09-11 11:08:50,Admin signed in from 192.168.1.172
+786,2,LOGIN,2026-09-11 12:32:58,Admin signed in from 10.0.2.17
+787,4,LOGIN,2026-09-11 14:12:39,Admin signed in from 192.168.1.117
+788,3,REGISTER_CARD,2026-09-11 14:27:00,Registered card BLC-9182263243 for Kevin Pascual (STUDENT)
+789,3,DEACTIVATE_CARD,2026-09-11 19:53:01,Deactivated card BLC-2588470882 (Joshua Gonzales): inactive account
+790,1,REGISTER_CARD,2026-09-11 20:14:00,Registered card BLC-2331823470 for Ana Rosales (STUDENT)
+791,3,BLOCK_CARD,2026-09-12 08:43:50,Blocked card BLC-7097312767 (Nicole Hidalgo): reported lost or stolen
+792,3,REGISTER_CARD,2026-09-12 11:03:00,Registered card BLC-3300376681 for Isabel Hernandez (STUDENT)
+793,4,LOGIN,2026-09-12 16:53:13,Admin signed in from 10.0.2.73
+794,5,REGISTER_CARD,2026-09-12 17:37:00,Registered card BLC-4573917439 for Angelo Torres (STUDENT)
+795,6,LOGIN,2026-09-12 19:20:30,Admin signed in from 10.0.2.75
+796,3,LOGIN,2026-09-13 08:03:13,Admin signed in from 10.0.1.173
+797,4,LOGIN,2026-09-13 08:20:18,Admin signed in from 10.0.1.250
+798,3,REGISTER_CARD,2026-09-13 09:08:00,Registered card BLC-8007061351 for Vanessa Francisco (STUDENT)
+799,4,REGISTER_CARD,2026-09-13 10:25:00,Registered card BLC-2428062255 for Francis Agustin (STUDENT)
+800,5,REGISTER_CARD,2026-09-13 14:10:00,Registered card BLC-6312359354 for Vanessa Palma (REGULAR)
+801,3,LOGIN,2026-09-14 07:08:17,Admin signed in from 192.168.1.15
+802,1,LOGIN,2026-09-14 07:46:45,Admin signed in from 10.0.1.104
+803,2,EXPORT_STUDENT_FEED,2026-09-14 08:16:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+804,5,LOGIN,2026-09-14 08:39:40,Admin signed in from 10.0.2.217
+805,2,LOGIN,2026-09-14 09:50:27,Admin signed in from 192.168.1.128
+806,4,REVIEW_SYNC,2026-09-14 10:41:00,"Reviewed sync queue: 15 pending, 3 failed offline payments"
+807,2,LOGIN,2026-09-14 13:46:01,Admin signed in from 10.0.2.249
+808,3,LOGIN,2026-09-14 16:33:23,Admin signed in from 10.0.1.13
+809,5,LOGIN,2026-09-14 17:07:44,Admin signed in from 10.0.1.100
+810,1,LOGIN,2026-09-14 17:10:28,Admin signed in from 10.0.2.144
+811,2,LOGIN,2026-09-14 19:00:00,Admin signed in from 10.0.2.133
+812,4,LOGIN,2026-09-14 19:05:25,Admin signed in from 192.168.1.221
+813,4,LOGIN,2026-09-15 06:33:20,Admin signed in from 10.0.1.194
+814,3,LOGIN,2026-09-15 08:00:04,Admin signed in from 10.0.1.45
+815,2,REGISTER_CARD,2026-09-15 10:20:00,Registered card BLC-6690376384 for Ryan Delos Reyes (REGULAR)
+816,4,REGISTER_CARD,2026-09-15 13:44:00,Registered card BLC-7623916945 for Kenneth Sarmiento (STUDENT)
+817,2,LOGIN,2026-09-15 14:22:38,Admin signed in from 10.0.1.55
+818,5,LOGIN,2026-09-15 16:47:23,Admin signed in from 10.0.1.196
+819,6,LOGIN,2026-09-15 17:47:45,Admin signed in from 10.0.1.246
+820,6,LOGIN,2026-09-15 18:29:34,Admin signed in from 192.168.1.16
+821,2,LOGIN,2026-09-15 19:19:45,Admin signed in from 10.0.1.219
+822,1,LOGIN,2026-09-16 07:05:08,Admin signed in from 192.168.1.28
+823,6,LOGIN,2026-09-16 09:48:29,Admin signed in from 10.0.2.233
+824,6,LOGIN,2026-09-16 14:07:29,Admin signed in from 10.0.2.245
+825,5,REGISTER_CARD,2026-09-16 16:30:00,Registered card BLC-1565833272 for Miguel Villanueva (REGULAR)
+826,4,LOGIN,2026-09-16 17:19:45,Admin signed in from 10.0.2.180
+827,4,LOGIN,2026-09-16 17:55:10,Admin signed in from 10.0.1.6
+828,5,LOGIN,2026-09-16 17:59:36,Admin signed in from 10.0.1.206
+829,2,REGISTER_CARD,2026-09-16 19:35:00,Registered card BLC-7468332405 for Emmanuel Estrella (STUDENT)
+830,1,DEACTIVATE_CARD,2026-09-16 22:56:50,Deactivated card BLC-3053498084 (Daniel Miranda): no longer enrolled
+831,4,LOGIN,2026-09-17 06:29:38,Admin signed in from 192.168.1.15
+832,6,LOGIN,2026-09-17 06:56:17,Admin signed in from 10.0.2.145
+833,3,LOGIN,2026-09-17 07:01:22,Admin signed in from 10.0.2.116
+834,4,LOGIN,2026-09-17 07:04:03,Admin signed in from 10.0.1.183
+835,5,LOGIN,2026-09-17 07:13:10,Admin signed in from 10.0.1.157
+836,5,LOGIN,2026-09-17 07:15:34,Admin signed in from 10.0.1.50
+837,1,LOGIN,2026-09-17 09:02:46,Admin signed in from 192.168.1.118
+838,5,LOGIN,2026-09-17 09:29:56,Admin signed in from 10.0.1.16
+839,1,LOGIN,2026-09-17 10:58:53,Admin signed in from 10.0.1.208
+840,4,REGISTER_CARD,2026-09-17 12:49:00,Registered card BLC-3842753036 for Paolo Gamboa (STUDENT)
+841,4,REGISTER_CARD,2026-09-17 14:03:00,Registered card BLC-2545348640 for Edgar Aquino (REGULAR)
+842,1,LOGIN,2026-09-17 15:38:18,Admin signed in from 10.0.2.185
+843,2,LOGIN,2026-09-17 16:16:12,Admin signed in from 10.0.1.160
+844,4,LOGIN,2026-09-17 16:49:42,Admin signed in from 10.0.2.73
+845,1,LOGIN,2026-09-17 16:58:28,Admin signed in from 10.0.2.235
+846,5,LOGIN,2026-09-17 17:08:12,Admin signed in from 10.0.1.63
+847,6,LOGIN,2026-09-17 18:00:20,Admin signed in from 10.0.1.218
+848,5,LOGIN,2026-09-17 18:04:44,Admin signed in from 192.168.1.135
+849,6,LOGIN,2026-09-17 18:57:32,Admin signed in from 10.0.1.49
+850,5,LOGIN,2026-09-18 07:32:26,Admin signed in from 10.0.1.150
+851,2,LOGIN,2026-09-18 09:20:18,Admin signed in from 10.0.1.180
+852,5,BLOCK_CARD,2026-09-18 09:36:45,Blocked card BLC-3755239952 (Joanna Magistrado): reported lost or stolen
+853,2,LOGIN,2026-09-18 09:41:01,Admin signed in from 10.0.2.38
+854,1,LOGIN,2026-09-18 10:55:04,Admin signed in from 10.0.1.139
+855,4,LOGIN,2026-09-18 12:25:58,Admin signed in from 192.168.1.18
+856,1,LOGIN,2026-09-18 17:00:41,Admin signed in from 10.0.2.118
+857,1,LOGIN,2026-09-18 17:41:23,Admin signed in from 10.0.1.159
+858,2,LOGIN,2026-09-18 17:53:17,Admin signed in from 10.0.2.60
+859,2,UPDATE_BUS,2026-09-19 09:00:00,Set bus BL-037 (JDN 9820) to MAINTENANCE
+860,1,DEACTIVATE_CARD,2026-09-19 10:24:21,Deactivated card BLC-4273234574 (Ivan Bautista): inactive account
+861,2,REGISTER_CARD,2026-09-19 13:13:00,Registered card BLC-4535685880 for Jose Camacho (STUDENT)
+862,5,LOGIN,2026-09-19 15:36:04,Admin signed in from 10.0.2.230
+863,5,DEACTIVATE_CARD,2026-09-19 21:59:43,Deactivated card BLC-3842753036 (Paolo Gamboa): no longer enrolled
+864,1,REGISTER_CARD,2026-09-20 09:23:00,Registered card BLC-7186476535 for Unice Fajardo (REGULAR)
+865,2,REGISTER_CARD,2026-09-20 12:07:00,Registered card BLC-7595785586 for Mikaela Magistrado (REGULAR)
+866,1,REGISTER_CARD,2026-09-20 12:21:00,Registered card BLC-7970876692 for Mark Buenaventura (STUDENT)
+867,6,LOGIN,2026-09-20 17:40:46,Admin signed in from 192.168.1.57
+868,2,LOGIN,2026-09-20 18:01:10,Admin signed in from 10.0.2.239
+869,1,LOGIN,2026-09-20 18:20:09,Admin signed in from 192.168.1.28
+870,5,LOGIN,2026-09-20 18:41:32,Admin signed in from 192.168.1.9
+871,4,LOGIN,2026-09-21 06:03:37,Admin signed in from 10.0.1.179
+872,2,EXPORT_STUDENT_FEED,2026-09-21 08:11:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+873,4,LOGIN,2026-09-21 08:16:43,Admin signed in from 192.168.1.239
+874,6,LOGIN,2026-09-21 08:37:43,Admin signed in from 10.0.1.67
+875,3,REGISTER_CARD,2026-09-21 10:18:00,Registered card BLC-3211653469 for Rose Abad (REGULAR)
+876,5,LOGIN,2026-09-21 10:27:39,Admin signed in from 10.0.1.187
+877,2,REVIEW_SYNC,2026-09-21 10:31:00,"Reviewed sync queue: 22 pending, 1 failed offline payments"
+878,2,LOGIN,2026-09-21 10:32:31,Admin signed in from 192.168.1.6
+879,1,REGISTER_CARD,2026-09-21 10:43:00,Registered card BLC-9599192294 for Kristine Jimenez (STUDENT)
+880,2,DEACTIVATE_CARD,2026-09-21 10:43:30,Deactivated card BLC-6769510852 (Edgar Guerrero): inactive account
+881,5,REGISTER_CARD,2026-09-21 11:35:00,Registered card BLC-6468320689 for Lorenzo Rosales (STUDENT)
+882,2,LOGIN,2026-09-21 11:44:49,Admin signed in from 192.168.1.233
+883,5,LOGIN,2026-09-21 16:04:50,Admin signed in from 192.168.1.77
+884,6,LOGIN,2026-09-21 17:40:11,Admin signed in from 10.0.2.56
+885,2,REGISTER_CARD,2026-09-21 18:09:00,Registered card BLC-6296307290 for Gwen Ilagan (STUDENT)
+886,2,DEACTIVATE_CARD,2026-09-21 19:01:27,Deactivated card BLC-8369156359 (Hazel Padilla): no longer enrolled
+887,5,LOGIN,2026-09-21 19:09:15,Admin signed in from 10.0.1.133
+888,6,LOGIN,2026-09-22 06:44:24,Admin signed in from 192.168.1.49
+889,3,LOGIN,2026-09-22 09:50:25,Admin signed in from 192.168.1.194
+890,2,REGISTER_CARD,2026-09-22 15:55:00,Registered card BLC-4272987574 for Jenny Ocampo (REGULAR)
+891,6,LOGIN,2026-09-22 16:32:03,Admin signed in from 192.168.1.172
+892,4,LOGIN,2026-09-22 18:09:03,Admin signed in from 10.0.1.68
+893,1,LOGIN,2026-09-22 18:29:46,Admin signed in from 192.168.1.8
+894,3,LOGIN,2026-09-22 20:18:01,Admin signed in from 10.0.1.114
+895,2,DEACTIVATE_CARD,2026-09-22 21:32:47,Deactivated card BLC-9023300099 (Unice Hernandez): no longer enrolled
+896,5,LOGIN,2026-09-23 05:29:43,Admin signed in from 10.0.2.11
+897,6,LOGIN,2026-09-23 06:35:26,Admin signed in from 10.0.2.155
+898,6,LOGIN,2026-09-23 07:13:28,Admin signed in from 10.0.1.209
+899,5,LOGIN,2026-09-23 08:33:18,Admin signed in from 10.0.1.134
+900,3,LOGIN,2026-09-23 10:00:42,Admin signed in from 192.168.1.30
+901,3,REGISTER_CARD,2026-09-23 11:46:00,Registered card BLC-9747768074 for Jasmine Detera (STUDENT)
+902,5,LOGIN,2026-09-23 11:46:14,Admin signed in from 10.0.2.141
+903,2,REGISTER_CARD,2026-09-23 15:15:00,Registered card BLC-2902605170 for Gwen Quiambao (STUDENT)
+904,5,LOGIN,2026-09-23 15:23:05,Admin signed in from 192.168.1.50
+905,2,LOGIN,2026-09-23 16:51:12,Admin signed in from 10.0.2.36
+906,5,REGISTER_CARD,2026-09-23 17:01:00,Registered card BLC-2324189787 for Carla Asuncion (STUDENT)
+907,6,LOGIN,2026-09-23 17:19:30,Admin signed in from 10.0.2.111
+908,3,LOGIN,2026-09-24 06:02:18,Admin signed in from 10.0.1.220
+909,2,LOGIN,2026-09-24 06:45:32,Admin signed in from 10.0.1.222
+910,3,LOGIN,2026-09-24 08:14:03,Admin signed in from 192.168.1.163
+911,1,BLOCK_CARD,2026-09-24 08:36:30,Blocked card BLC-1284418070 (Erika Jacinto): reported lost or stolen
+912,4,LOGIN,2026-09-24 12:57:57,Admin signed in from 10.0.1.124
+913,5,REGISTER_CARD,2026-09-24 13:09:00,Registered card BLC-5323229117 for Aileen Padilla (STUDENT)
+914,1,REGISTER_CARD,2026-09-24 13:19:00,Registered card BLC-1232594344 for Fatima Delos Reyes (STUDENT)
+915,4,REGISTER_CARD,2026-09-24 15:41:00,Registered card BLC-5226973570 for Wilfredo Soriano (STUDENT)
+916,4,LOGIN,2026-09-24 17:57:46,Admin signed in from 10.0.1.141
+917,1,LOGIN,2026-09-24 18:22:37,Admin signed in from 10.0.2.167
+918,4,REGISTER_CARD,2026-09-24 18:32:00,Registered card BLC-8379899438 for Quennie Delos Reyes (STUDENT)
+919,3,LOGIN,2026-09-24 18:50:19,Admin signed in from 10.0.1.85
+920,2,LOGIN,2026-09-24 19:38:46,Admin signed in from 10.0.1.121
+921,2,LOGIN,2026-09-25 06:33:09,Admin signed in from 192.168.1.150
+922,2,LOGIN,2026-09-25 08:05:35,Admin signed in from 10.0.2.124
+923,2,LOGIN,2026-09-25 09:41:28,Admin signed in from 10.0.2.174
+924,3,REGISTER_CARD,2026-09-25 11:20:00,Registered card BLC-2894885055 for Vincent Rivera (STUDENT)
+925,6,LOGIN,2026-09-25 11:42:13,Admin signed in from 192.168.1.151
+926,6,LOGIN,2026-09-25 12:54:30,Admin signed in from 10.0.1.6
+927,3,LOGIN,2026-09-25 14:27:34,Admin signed in from 10.0.2.91
+928,2,REGISTER_CARD,2026-09-25 17:19:00,Registered card BLC-2371269832 for Carla Flores (STUDENT)
+929,2,LOGIN,2026-09-25 17:46:05,Admin signed in from 192.168.1.158
+930,2,LOGIN,2026-09-25 18:49:34,Admin signed in from 192.168.1.221
+931,3,REGISTER_CARD,2026-09-25 18:52:00,Registered card BLC-9583577759 for Jomar Nario (REGULAR)
+932,1,REGISTER_CARD,2026-09-26 09:15:00,Registered card BLC-4624776378 for Mark Lopez (REGULAR)
+933,2,LOGIN,2026-09-27 07:01:02,Admin signed in from 10.0.1.60
+934,2,LOGIN,2026-09-27 07:07:35,Admin signed in from 192.168.1.47
+935,4,LOGIN,2026-09-27 10:36:22,Admin signed in from 10.0.2.180
+936,3,LOGIN,2026-09-27 10:38:19,Admin signed in from 192.168.1.71
+937,1,REGISTER_CARD,2026-09-27 12:06:00,Registered card BLC-2099340883 for Ivan Zamora (STUDENT)
+938,4,DEACTIVATE_CARD,2026-09-27 14:23:33,Deactivated card BLC-8022839383 (Hazel Camacho): no longer enrolled
+939,2,REGISTER_CARD,2026-09-27 14:50:00,Registered card BLC-6219220358 for Katrina Agustin (STUDENT)
+940,1,REGISTER_CARD,2026-09-27 17:26:00,Registered card BLC-5229141242 for Christian Tabuena (REGULAR)
+941,5,LOGIN,2026-09-27 17:40:28,Admin signed in from 192.168.1.182
+942,2,LOGIN,2026-09-27 17:56:47,Admin signed in from 10.0.2.53
+943,6,LOGIN,2026-09-27 19:02:37,Admin signed in from 192.168.1.56
+944,1,LOGIN,2026-09-27 19:06:08,Admin signed in from 10.0.1.99
+945,3,LOGIN,2026-09-28 06:31:26,Admin signed in from 10.0.2.49
+946,4,LOGIN,2026-09-28 07:20:26,Admin signed in from 10.0.2.94
+947,6,LOGIN,2026-09-28 07:58:23,Admin signed in from 10.0.2.89
+948,4,EXPORT_STUDENT_FEED,2026-09-28 08:07:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+949,6,LOGIN,2026-09-28 08:41:43,Admin signed in from 192.168.1.23
+950,3,BLOCK_CARD,2026-09-28 09:37:07,Blocked card BLC-8359879473 (Camille Marasigan): reported lost or stolen
+951,2,UPDATE_FARE,2026-09-28 09:39:00,"Route #2 Naga-Iriga Local: REGULAR 70.00 -> 75.00, effective 2026-10-01"
+952,2,UPDATE_FARE,2026-09-28 10:30:00,"Route #1 Naga-Legazpi Express: REGULAR 150.00 -> 160.00, effective 2026-10-01"
+953,2,DEACTIVATE_CARD,2026-09-28 10:35:30,Deactivated card BLC-2566899158 (Ira Villanueva): inactive account
+954,2,UPDATE_FARE,2026-09-28 10:47:00,"Route #5 Legazpi-Sorsogon: REGULAR 90.00 -> 95.00, effective 2026-10-01"
+955,1,LOGIN,2026-09-28 10:50:05,Admin signed in from 10.0.2.142
+956,1,REVIEW_SYNC,2026-09-28 10:52:00,"Reviewed sync queue: 1 pending, 1 failed offline payments"
+957,2,UPDATE_FARE,2026-09-28 11:21:00,"Route #3 Naga-Daet Line: REGULAR 130.00 -> 140.00, effective 2026-10-01"
+958,2,UPDATE_FARE,2026-09-28 11:40:00,"Route #7 Naga-Lagonoy: REGULAR 65.00 -> 70.00, effective 2026-10-01"
+959,5,REGISTER_CARD,2026-09-28 12:38:00,Registered card BLC-7331838455 for Ian Cruz (REGULAR)
+960,1,DEACTIVATE_CARD,2026-09-28 13:44:00,Deactivated card BLC-5164956543 (Carla Abad): no longer enrolled
+961,6,LOGIN,2026-09-28 15:10:53,Admin signed in from 10.0.2.21
+962,4,LOGIN,2026-09-28 17:01:02,Admin signed in from 192.168.1.109
+963,2,LOGIN,2026-09-28 17:17:26,Admin signed in from 192.168.1.34
+964,5,LOGIN,2026-09-28 17:55:19,Admin signed in from 10.0.2.58
+965,1,LOGIN,2026-09-28 18:21:13,Admin signed in from 10.0.2.69
+966,5,LOGIN,2026-09-28 18:22:38,Admin signed in from 192.168.1.39
+967,3,REGISTER_CARD,2026-09-28 19:28:00,Registered card BLC-8673755988 for Jose Ubaldo (REGULAR)
+968,2,LOGIN,2026-09-28 21:26:14,Admin signed in from 192.168.1.78
+969,2,LOGIN,2026-09-29 06:04:39,Admin signed in from 10.0.2.30
+970,2,LOGIN,2026-09-29 06:57:28,Admin signed in from 10.0.1.2
+971,5,REGISTER_CARD,2026-09-29 08:08:00,Registered card BLC-1217104903 for Liza Orbase (STUDENT)
+972,2,LOGIN,2026-09-29 10:18:39,Admin signed in from 192.168.1.167
+973,2,LOGIN,2026-09-29 11:25:44,Admin signed in from 10.0.2.103
+974,2,LOGIN,2026-09-29 13:13:15,Admin signed in from 10.0.2.104
+975,3,LOGIN,2026-09-29 16:54:14,Admin signed in from 10.0.1.96
+976,5,LOGIN,2026-09-29 17:11:35,Admin signed in from 10.0.1.176
+977,6,LOGIN,2026-09-29 18:58:42,Admin signed in from 10.0.2.159
+978,2,LOGIN,2026-09-29 19:40:43,Admin signed in from 10.0.2.107
+979,1,DEACTIVATE_CARD,2026-09-29 22:11:51,Deactivated card BLC-8550908620 (Ira Valdez): inactive account
+980,6,LOGIN,2026-09-30 06:12:14,Admin signed in from 192.168.1.176
+981,6,LOGIN,2026-09-30 09:45:11,Admin signed in from 10.0.2.112
+982,1,LOGIN,2026-09-30 13:54:30,Admin signed in from 10.0.2.106
+983,3,DEACTIVATE_CARD,2026-09-30 14:50:25,Deactivated card BLC-1536550795 (Felix Salazar): inactive account
+984,4,LOGIN,2026-09-30 15:01:33,Admin signed in from 10.0.1.146
+985,3,LOGIN,2026-09-30 17:24:16,Admin signed in from 192.168.1.153
+986,3,DEACTIVATE_CARD,2026-09-30 18:22:23,Deactivated card BLC-7534143933 (Paolo Salazar): no longer enrolled
+987,1,LOGIN,2026-09-30 18:23:21,Admin signed in from 10.0.1.149
+988,1,LOGIN,2026-09-30 18:52:10,Admin signed in from 192.168.1.133
+989,1,REGISTER_CARD,2026-09-30 19:16:00,Registered card BLC-9568320561 for Fatima Bobis (REGULAR)
+990,5,REGISTER_CARD,2026-09-30 19:20:00,Registered card BLC-8376693017 for Bianca Jacinto (STUDENT)
+991,6,LOGIN,2026-09-30 19:32:28,Admin signed in from 10.0.1.155
+992,2,LOGIN,2026-09-30 21:13:35,Admin signed in from 10.0.1.130
+993,4,DEACTIVATE_CARD,2026-09-30 22:56:50,Deactivated card BLC-5705453496 (Rose Villanueva): no longer enrolled
+994,5,LOGIN,2026-10-01 06:54:26,Admin signed in from 10.0.1.137
+995,5,LOGIN,2026-10-01 07:22:11,Admin signed in from 10.0.1.120
+996,2,LOGIN,2026-10-01 07:26:50,Admin signed in from 10.0.1.11
+997,5,LOGIN,2026-10-01 07:31:30,Admin signed in from 10.0.2.215
+998,3,LOGIN,2026-10-01 08:46:37,Admin signed in from 10.0.1.151
+999,4,DEACTIVATE_CARD,2026-10-01 10:05:11,Deactivated card BLC-1599072194 (Shaira Rosales): no longer enrolled
+1000,4,REGISTER_CARD,2026-10-01 10:21:00,Registered card BLC-5108727097 for Rhea Gamboa (REGULAR)
+1001,3,DEACTIVATE_CARD,2026-10-01 10:39:07,Deactivated card BLC-6943755017 (Honey Lagman): no longer enrolled
+1002,5,REGISTER_CARD,2026-10-01 10:43:00,Registered card BLC-3884810519 for Patricia Mendoza (REGULAR)
+1003,2,DEACTIVATE_CARD,2026-10-01 11:07:32,Deactivated card BLC-9849787897 (Harold Fernandez): no longer enrolled
+1004,5,REGISTER_CARD,2026-10-01 11:49:00,Registered card BLC-4235278235 for Zyra Tomas (REGULAR)
+1005,1,LOGIN,2026-10-01 15:00:34,Admin signed in from 192.168.1.14
+1006,3,LOGIN,2026-10-01 16:53:14,Admin signed in from 10.0.2.17
+1007,1,DEACTIVATE_CARD,2026-10-01 16:58:59,Deactivated card BLC-9924573736 (Henry Rosales): no longer enrolled
+1008,1,REGISTER_CARD,2026-10-01 19:06:00,Registered card BLC-6809022403 for Wilfredo Soriano (REGULAR)
+1009,3,REGISTER_CARD,2026-10-01 19:55:00,Registered card BLC-8192379407 for Nathaniel Imperial (STUDENT)
+1010,2,LOGIN,2026-10-02 06:09:09,Admin signed in from 192.168.1.113
+1011,4,LOGIN,2026-10-02 07:25:56,Admin signed in from 10.0.1.43
+1012,4,LOGIN,2026-10-02 08:19:46,Admin signed in from 10.0.1.135
+1013,2,LOGIN,2026-10-02 09:31:28,Admin signed in from 10.0.1.212
+1014,3,LOGIN,2026-10-02 11:53:10,Admin signed in from 10.0.1.216
+1015,3,LOGIN,2026-10-02 13:39:40,Admin signed in from 10.0.1.40
+1016,5,DEACTIVATE_CARD,2026-10-02 20:49:53,Deactivated card BLC-5284518591 (Bea Aquino): no longer enrolled
+1017,5,DEACTIVATE_CARD,2026-10-03 09:18:36,Deactivated card BLC-4215312875 (Xavier Guerrero): no longer enrolled
+1018,3,DEACTIVATE_CARD,2026-10-03 14:22:57,Deactivated card BLC-5435510865 (Isabel Estrella): no longer enrolled
+1019,2,LOGIN,2026-10-03 20:39:22,Admin signed in from 10.0.1.169
+1020,3,DEACTIVATE_CARD,2026-10-03 21:47:10,Deactivated card BLC-9398807412 (Katrina Bobis): no longer enrolled
+1021,5,REGISTER_CARD,2026-10-04 08:42:00,Registered card BLC-5402363505 for Dessa Estrella (STUDENT)
+1022,2,DEACTIVATE_CARD,2026-10-04 10:16:36,Deactivated card BLC-8745763784 (Ryan Ramos): inactive account
+1023,1,BLOCK_CARD,2026-10-04 12:17:34,Blocked card BLC-1083938882 (Patrick Hernandez): reported lost or stolen
+1024,1,DEACTIVATE_CARD,2026-10-04 12:51:42,Deactivated card BLC-9045744221 (Wilfredo Tomas): no longer enrolled
+1025,2,DEACTIVATE_CARD,2026-10-04 12:57:17,Deactivated card BLC-6892365836 (Erika Reyes): no longer enrolled
+1026,1,DEACTIVATE_CARD,2026-10-04 15:14:49,Deactivated card BLC-1116562865 (Nicole Nepomuceno): no longer enrolled
+1027,1,REGISTER_CARD,2026-10-04 15:26:00,Registered card BLC-1882503908 for Yna Garcia (REGULAR)
+1028,2,REGISTER_CARD,2026-10-04 16:42:00,Registered card BLC-2166798198 for Hazel Villanueva (REGULAR)
+1029,4,LOGIN,2026-10-04 17:12:00,Admin signed in from 192.168.1.202
+1030,2,BLOCK_CARD,2026-10-04 18:10:59,Blocked card BLC-4298270707 (Harold Fajardo): reported lost or stolen
+1031,2,DEACTIVATE_CARD,2026-10-04 19:47:28,Deactivated card BLC-2894885055 (Vincent Rivera): no longer enrolled
+1032,1,DEACTIVATE_CARD,2026-10-04 21:52:18,Deactivated card BLC-4769625590 (Emmanuel Jimenez): inactive account
+1033,5,LOGIN,2026-10-05 07:24:06,Admin signed in from 10.0.2.208
+1034,4,REGISTER_CARD,2026-10-05 07:47:00,Registered card BLC-1913113762 for Isabel Palma (STUDENT)
+1035,4,LOGIN,2026-10-05 07:49:19,Admin signed in from 10.0.2.58
+1036,3,REGISTER_CARD,2026-10-05 07:55:00,Registered card BLC-1497479065 for Dessa Zamora (STUDENT)
+1037,3,EXPORT_STUDENT_FEED,2026-10-05 08:01:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+1038,2,LOGIN,2026-10-05 08:16:02,Admin signed in from 192.168.1.229
+1039,2,REVIEW_SYNC,2026-10-05 10:31:00,"Reviewed sync queue: 4 pending, 3 failed offline payments"
+1040,4,DEACTIVATE_CARD,2026-10-05 11:13:22,Deactivated card BLC-6066514095 (Jericho Macaraeg): no longer enrolled
+1041,1,REGISTER_CARD,2026-10-05 11:26:00,Registered card BLC-9830456348 for Camille Balane (STUDENT)
+1042,4,REGISTER_CARD,2026-10-05 12:43:00,Registered card BLC-6186410710 for Francis Sarmiento (REGULAR)
+1043,1,LOGIN,2026-10-05 13:42:02,Admin signed in from 10.0.1.37
+1044,5,LOGIN,2026-10-05 15:46:26,Admin signed in from 10.0.2.90
+1045,1,LOGIN,2026-10-05 17:37:11,Admin signed in from 10.0.2.220
+1046,2,REGISTER_CARD,2026-10-05 17:47:00,Registered card BLC-2630125547 for Dennis Israel (STUDENT)
+1047,1,LOGIN,2026-10-05 18:27:06,Admin signed in from 10.0.1.207
+1048,2,DEACTIVATE_CARD,2026-10-05 20:17:17,Deactivated card BLC-7468332405 (Emmanuel Estrella): no longer enrolled
+1049,2,DEACTIVATE_CARD,2026-10-05 21:08:34,Deactivated card BLC-5154995083 (Faith Rivera): no longer enrolled
+1050,2,LOGIN,2026-10-06 08:38:22,Admin signed in from 192.168.1.119
+1051,4,LOGIN,2026-10-06 09:35:26,Admin signed in from 10.0.2.170
+1052,1,REGISTER_CARD,2026-10-06 09:57:00,Registered card BLC-8259525615 for Gwen Hernandez (REGULAR)
+1053,1,REGISTER_CARD,2026-10-06 10:47:00,Registered card BLC-6567854895 for Xavier Imperial (REGULAR)
+1054,1,DEACTIVATE_CARD,2026-10-06 12:44:00,Deactivated card BLC-4199444462 (Gabriel Hernandez): no longer enrolled
+1055,5,LOGIN,2026-10-06 13:16:36,Admin signed in from 10.0.2.215
+1056,1,DEACTIVATE_CARD,2026-10-06 14:03:58,Deactivated card BLC-2751458395 (Patricia Jacinto): inactive account
+1057,2,DEACTIVATE_CARD,2026-10-06 14:42:39,Deactivated card BLC-8789285214 (Tristan Sarmiento): no longer enrolled
+1058,3,LOGIN,2026-10-06 15:49:40,Admin signed in from 10.0.1.150
+1059,2,LOGIN,2026-10-06 16:41:52,Admin signed in from 192.168.1.141
+1060,5,REGISTER_CARD,2026-10-06 16:47:00,Registered card BLC-6319769406 for Rhea Magistrado (REGULAR)
+1061,3,REGISTER_CARD,2026-10-06 18:51:00,Registered card BLC-9066422668 for Ella Padilla (STUDENT)
+1062,5,DEACTIVATE_CARD,2026-10-06 19:24:49,Deactivated card BLC-1298260113 (Kenneth Jimenez): no longer enrolled
+1063,5,LOGIN,2026-10-07 07:42:25,Admin signed in from 192.168.1.215
+1064,3,REGISTER_CARD,2026-10-07 07:48:00,Registered card BLC-9535747057 for Ryan Valdez (STUDENT)
+1065,4,REGISTER_CARD,2026-10-07 13:12:00,Registered card BLC-4534223395 for Juan Obias (REGULAR)
+1066,2,DEACTIVATE_CARD,2026-10-07 14:18:17,Deactivated card BLC-6645670181 (Liza Pascual): no longer enrolled
+1067,5,LOGIN,2026-10-07 16:31:41,Admin signed in from 192.168.1.150
+1068,4,LOGIN,2026-10-07 17:45:57,Admin signed in from 10.0.2.122
+1069,5,LOGIN,2026-10-07 18:54:13,Admin signed in from 192.168.1.141
+1070,4,DEACTIVATE_CARD,2026-10-07 20:05:22,Deactivated card BLC-6219220358 (Katrina Agustin): no longer enrolled
+1071,2,LOGIN,2026-10-08 06:42:19,Admin signed in from 192.168.1.196
+1072,2,LOGIN,2026-10-08 07:03:26,Admin signed in from 10.0.2.63
+1073,5,LOGIN,2026-10-08 07:21:32,Admin signed in from 10.0.1.133
+1074,3,LOGIN,2026-10-08 07:33:27,Admin signed in from 10.0.1.76
+1075,3,LOGIN,2026-10-08 07:36:33,Admin signed in from 10.0.2.153
+1076,5,LOGIN,2026-10-08 08:14:05,Admin signed in from 10.0.2.143
+1077,4,LOGIN,2026-10-08 08:19:00,Admin signed in from 192.168.1.159
+1078,3,LOGIN,2026-10-08 08:44:00,Admin signed in from 10.0.2.21
+1079,1,DEACTIVATE_CARD,2026-10-08 12:33:00,Deactivated card BLC-1263463065 (Ira Nacion): no longer enrolled
+1080,4,LOGIN,2026-10-08 12:59:24,Admin signed in from 192.168.1.2
+1081,3,DEACTIVATE_CARD,2026-10-08 17:21:16,Deactivated card BLC-1502184435 (Samuel Andrada): no longer enrolled
+1082,1,LOGIN,2026-10-08 17:57:53,Admin signed in from 10.0.1.39
+1083,1,LOGIN,2026-10-08 18:03:51,Admin signed in from 192.168.1.135
+1084,2,LOGIN,2026-10-08 18:41:56,Admin signed in from 192.168.1.61
+1085,2,BLOCK_CARD,2026-10-08 19:05:44,Blocked card BLC-1829376306 (Tristan Reyes): reported lost or stolen
+1086,4,LOGIN,2026-10-08 19:20:28,Admin signed in from 192.168.1.237
+1087,5,LOGIN,2026-10-09 07:10:50,Admin signed in from 10.0.1.88
+1088,2,LOGIN,2026-10-09 07:21:46,Admin signed in from 10.0.2.199
+1089,2,DEACTIVATE_CARD,2026-10-09 11:35:02,Deactivated card BLC-9972921788 (Jericho Navarro): no longer enrolled
+1090,4,LOGIN,2026-10-09 12:54:52,Admin signed in from 10.0.1.188
+1091,5,LOGIN,2026-10-09 15:50:42,Admin signed in from 192.168.1.35
+1092,3,LOGIN,2026-10-09 16:01:26,Admin signed in from 10.0.1.123
+1093,2,LOGIN,2026-10-09 16:37:46,Admin signed in from 10.0.1.95
+1094,2,LOGIN,2026-10-09 16:38:13,Admin signed in from 10.0.2.111
+1095,4,LOGIN,2026-10-09 17:22:19,Admin signed in from 10.0.1.17
+1096,1,LOGIN,2026-10-09 17:52:44,Admin signed in from 192.168.1.96
+1097,4,DEACTIVATE_CARD,2026-10-09 19:45:06,Deactivated card BLC-5227496880 (Jenny Yap): inactive account
+1098,1,LOGIN,2026-10-10 08:10:49,Admin signed in from 10.0.1.50
+1099,3,LOGIN,2026-10-10 08:31:42,Admin signed in from 10.0.2.194
+1100,4,LOGIN,2026-10-10 10:45:34,Admin signed in from 10.0.2.40
+1101,2,REGISTER_CARD,2026-10-10 12:47:00,Registered card BLC-4947685355 for Rose Ramos (REGULAR)
+1102,1,REGISTER_CARD,2026-10-10 13:39:00,Registered card BLC-7348041508 for Lorenzo Bautista (STUDENT)
+1103,5,REGISTER_CARD,2026-10-10 16:35:00,Registered card BLC-2934028217 for Samuel Fajardo (STUDENT)
+1104,2,DEACTIVATE_CARD,2026-10-10 16:56:40,Deactivated card BLC-9937271779 (Oliver Flores): inactive account
+1105,1,LOGIN,2026-10-10 17:13:21,Admin signed in from 192.168.1.47
+1106,1,DEACTIVATE_CARD,2026-10-10 22:43:12,Deactivated card BLC-2844757732 (Noreen Torres): no longer enrolled
+1107,5,DEACTIVATE_CARD,2026-10-11 10:02:35,Deactivated card BLC-6641776643 (Carlo Navarro): no longer enrolled
+1108,4,DEACTIVATE_CARD,2026-10-11 11:38:25,Deactivated card BLC-4986552954 (Erika Domingo): no longer enrolled
+1109,1,REGISTER_CARD,2026-10-11 12:09:00,Registered card BLC-8762553161 for Juan Asuncion (STUDENT)
+1110,3,LOGIN,2026-10-11 13:05:40,Admin signed in from 10.0.2.48
+1111,3,REGISTER_CARD,2026-10-11 15:32:00,Registered card BLC-7154628472 for Xavier Nepomuceno (STUDENT)
+1112,4,LOGIN,2026-10-11 15:44:30,Admin signed in from 192.168.1.26
+1113,1,REGISTER_CARD,2026-10-11 17:36:00,Registered card BLC-8520525840 for Honey Tomas (REGULAR)
+1114,3,REGISTER_CARD,2026-10-11 18:22:00,Registered card BLC-4639881210 for Edgar Zamora (STUDENT)
+1115,5,DEACTIVATE_CARD,2026-10-11 19:21:43,Deactivated card BLC-4344764303 (Nicole Hernandez): no longer enrolled
+1116,2,LOGIN,2026-10-11 20:25:14,Admin signed in from 192.168.1.135
+1117,2,LOGIN,2026-10-12 06:39:47,Admin signed in from 10.0.1.190
+1118,4,LOGIN,2026-10-12 07:35:18,Admin signed in from 10.0.1.150
+1119,5,LOGIN,2026-10-12 07:50:29,Admin signed in from 192.168.1.35
+1120,4,EXPORT_STUDENT_FEED,2026-10-12 08:03:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+1121,1,UPDATE_BUS,2026-10-12 09:00:00,Set bus BL-041 (TER 9300) to MAINTENANCE
+1122,5,REVIEW_SYNC,2026-10-12 10:57:00,"Reviewed sync queue: 25 pending, 2 failed offline payments"
+1123,5,DEACTIVATE_CARD,2026-10-12 10:58:36,Deactivated card BLC-6910131748 (Angelica Palma): inactive account
+1124,2,LOGIN,2026-10-12 13:36:58,Admin signed in from 192.168.1.88
+1125,3,LOGIN,2026-10-12 15:18:07,Admin signed in from 10.0.1.236
+1126,3,LOGIN,2026-10-12 16:20:19,Admin signed in from 10.0.2.150
+1127,4,LOGIN,2026-10-12 18:01:49,Admin signed in from 192.168.1.152
+1128,1,LOGIN,2026-10-12 19:23:41,Admin signed in from 10.0.2.210
+1129,3,DEACTIVATE_CARD,2026-10-12 19:43:50,Deactivated card BLC-8008478134 (Katrina Alcantara): no longer enrolled
+1130,4,DEACTIVATE_CARD,2026-10-12 20:55:43,Deactivated card BLC-3854042477 (Dennis Belen): no longer enrolled
+1131,4,DEACTIVATE_CARD,2026-10-13 00:07:51,Deactivated card BLC-7929257438 (Angelica Castillo): no longer enrolled
+1132,4,REGISTER_CARD,2026-10-13 07:40:00,Registered card BLC-9107670214 for Vincent Zamora (STUDENT)
+1133,3,LOGIN,2026-10-13 08:15:15,Admin signed in from 10.0.2.15
+1134,2,DEACTIVATE_CARD,2026-10-13 10:05:41,Deactivated card BLC-8683280560 (Paolo Salazar): no longer enrolled
+1135,3,DEACTIVATE_CARD,2026-10-13 11:49:42,Deactivated card BLC-8789061900 (Faith Aquino): no longer enrolled
+1136,2,LOGIN,2026-10-13 12:11:55,Admin signed in from 10.0.2.248
+1137,1,REGISTER_CARD,2026-10-13 14:04:00,Registered card BLC-2255654473 for Kevin Flores (REGULAR)
+1138,2,DEACTIVATE_CARD,2026-10-13 15:33:07,Deactivated card BLC-5160911001 (Jasmine Padilla): no longer enrolled
+1139,2,LOGIN,2026-10-13 16:22:56,Admin signed in from 10.0.2.138
+1140,4,LOGIN,2026-10-13 16:50:59,Admin signed in from 10.0.2.189
+1141,3,LOGIN,2026-10-13 17:09:34,Admin signed in from 10.0.1.43
+1142,2,LOGIN,2026-10-13 17:57:34,Admin signed in from 10.0.1.128
+1143,4,LOGIN,2026-10-13 18:21:44,Admin signed in from 10.0.1.233
+1144,3,DEACTIVATE_CARD,2026-10-13 23:13:59,Deactivated card BLC-7214288572 (Ian Dacillo): no longer enrolled
+1145,4,DEACTIVATE_CARD,2026-10-14 00:47:58,Deactivated card BLC-8273985954 (Rose Candelaria): no longer enrolled
+1146,4,LOGIN,2026-10-14 06:11:15,Admin signed in from 10.0.2.64
+1147,3,LOGIN,2026-10-14 06:25:34,Admin signed in from 10.0.1.207
+1148,3,LOGIN,2026-10-14 07:30:57,Admin signed in from 192.168.1.107
+1149,3,LOGIN,2026-10-14 08:22:38,Admin signed in from 10.0.2.228
+1150,2,LOGIN,2026-10-14 14:49:27,Admin signed in from 192.168.1.54
+1151,3,REGISTER_CARD,2026-10-14 14:55:00,Registered card BLC-6506521225 for Trisha Alcantara (REGULAR)
+1152,1,LOGIN,2026-10-14 16:15:41,Admin signed in from 192.168.1.123
+1153,2,LOGIN,2026-10-14 17:29:50,Admin signed in from 10.0.2.208
+1154,5,REGISTER_CARD,2026-10-14 17:42:00,Registered card BLC-8913665902 for Hazel Aquino (STUDENT)
+1155,3,LOGIN,2026-10-14 19:58:20,Admin signed in from 192.168.1.95
+1156,3,DEACTIVATE_CARD,2026-10-14 20:12:13,Deactivated card BLC-4657978947 (Carlo Belen): no longer enrolled
+1157,2,LOGIN,2026-10-15 06:08:57,Admin signed in from 10.0.1.15
+1158,1,LOGIN,2026-10-15 06:24:30,Admin signed in from 192.168.1.179
+1159,2,LOGIN,2026-10-15 06:32:28,Admin signed in from 10.0.2.183
+1160,2,LOGIN,2026-10-15 07:33:28,Admin signed in from 10.0.2.59
+1161,5,DEACTIVATE_CARD,2026-10-15 09:01:01,Deactivated card BLC-9761451497 (Katrina Villanueva): no longer enrolled
+1162,3,BLOCK_CARD,2026-10-15 09:52:14,Blocked card BLC-1303741939 (Bryan Quiambao): reported lost or stolen
+1163,1,DEACTIVATE_CARD,2026-10-15 09:56:10,Deactivated card BLC-6900965345 (Joanna Asuncion): inactive account
+1164,5,REGISTER_CARD,2026-10-15 10:21:00,Registered card BLC-3760360583 for Samuel Aquino (STUDENT)
+1165,1,REGISTER_CARD,2026-10-15 12:01:00,Registered card BLC-8451634341 for Mikaela Jimenez (STUDENT)
+1166,2,LOGIN,2026-10-15 12:18:24,Admin signed in from 10.0.2.28
+1167,5,LOGIN,2026-10-15 14:34:51,Admin signed in from 10.0.1.209
+1168,5,REGISTER_CARD,2026-10-15 15:40:00,Registered card BLC-6733994032 for Noel Guerrero (STUDENT)
+1169,5,LOGIN,2026-10-15 17:59:32,Admin signed in from 192.168.1.195
+1170,2,DEACTIVATE_CARD,2026-10-15 20:37:45,Deactivated card BLC-1135125170 (Kristine Zamora): no longer enrolled
+1171,5,LOGIN,2026-10-16 05:59:05,Admin signed in from 10.0.2.64
+1172,5,LOGIN,2026-10-16 08:24:50,Admin signed in from 10.0.2.174
+1173,1,LOGIN,2026-10-16 09:50:14,Admin signed in from 192.168.1.109
+1174,5,REGISTER_CARD,2026-10-16 12:04:00,Registered card BLC-5680582586 for Danica Nacion (REGULAR)
+1175,4,LOGIN,2026-10-16 13:47:34,Admin signed in from 192.168.1.185
+1176,2,LOGIN,2026-10-16 14:11:04,Admin signed in from 10.0.2.240
+1177,1,DEACTIVATE_CARD,2026-10-16 16:20:04,Deactivated card BLC-7669781235 (Unice Belen): no longer enrolled
+1178,5,LOGIN,2026-10-16 17:34:25,Admin signed in from 10.0.2.39
+1179,4,LOGIN,2026-10-16 19:31:22,Admin signed in from 192.168.1.22
+1180,3,LOGIN,2026-10-16 19:41:51,Admin signed in from 192.168.1.156
+1181,2,DEACTIVATE_CARD,2026-10-16 21:44:52,Deactivated card BLC-3646396975 (Carlo Magistrado): no longer enrolled
+1182,5,LOGIN,2026-10-17 11:21:24,Admin signed in from 192.168.1.203
+1183,5,DEACTIVATE_CARD,2026-10-17 11:42:43,Deactivated card BLC-9824352800 (Miguel Estrella): no longer enrolled
+1184,2,REGISTER_CARD,2026-10-17 14:09:00,Registered card BLC-8107893883 for Katrina Asuncion (REGULAR)
+1185,3,BLOCK_CARD,2026-10-17 19:09:56,Blocked card BLC-9063262028 (Christian Soriano): reported lost or stolen
+1186,3,LOGIN,2026-10-18 09:47:48,Admin signed in from 10.0.2.169
+1187,2,DEACTIVATE_CARD,2026-10-18 09:48:12,Deactivated card BLC-3669764609 (Gerald Ramos): no longer enrolled
+1188,5,REGISTER_CARD,2026-10-18 10:56:00,Registered card BLC-3341623833 for Jasmine Belen (REGULAR)
+1189,2,BLOCK_CARD,2026-10-18 19:34:58,Blocked card BLC-6439118246 (Joshua Bobis): reported lost or stolen
+1190,3,BLOCK_CARD,2026-10-18 22:16:38,Blocked card BLC-2869422866 (Dessa Israel): reported lost or stolen
+1191,5,DEACTIVATE_CARD,2026-10-19 00:20:18,Deactivated card BLC-9182263243 (Kevin Pascual): no longer enrolled
+1192,1,LOGIN,2026-10-19 06:52:54,Admin signed in from 192.168.1.33
+1193,4,LOGIN,2026-10-19 07:09:32,Admin signed in from 192.168.1.148
+1194,4,LOGIN,2026-10-19 07:51:06,Admin signed in from 10.0.2.120
+1195,1,EXPORT_STUDENT_FEED,2026-10-19 08:06:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+1196,1,REVIEW_SYNC,2026-10-19 10:39:00,"Reviewed sync queue: 6 pending, 0 failed offline payments"
+1197,2,REGISTER_CARD,2026-10-19 12:29:00,Registered card BLC-8045070213 for Marvin Vergara (STUDENT)
+1198,1,LOGIN,2026-10-19 12:55:32,Admin signed in from 192.168.1.232
+1199,1,DEACTIVATE_CARD,2026-10-19 15:17:32,Deactivated card BLC-7222635486 (Camille Miranda): inactive account
+1200,2,REGISTER_CARD,2026-10-19 15:33:00,Registered card BLC-1284388752 for Maria Jacinto (STUDENT)
+1201,4,LOGIN,2026-10-19 15:50:41,Admin signed in from 192.168.1.28
+1202,2,LOGIN,2026-10-19 16:01:19,Admin signed in from 10.0.1.182
+1203,4,REGISTER_CARD,2026-10-19 16:59:00,Registered card BLC-1725358491 for Yna Gamboa (STUDENT)
+1204,2,LOGIN,2026-10-19 17:33:29,Admin signed in from 192.168.1.100
+1205,1,LOGIN,2026-10-19 18:02:00,Admin signed in from 10.0.2.165
+1206,5,LOGIN,2026-10-19 18:23:09,Admin signed in from 10.0.1.223
+1207,4,LOGIN,2026-10-19 18:51:06,Admin signed in from 10.0.2.174
+1208,3,REGISTER_CARD,2026-10-19 19:04:00,Registered card BLC-8299331835 for Mikaela Vergara (REGULAR)
+1209,5,DEACTIVATE_CARD,2026-10-19 20:29:46,Deactivated card BLC-6775598047 (Tristan Espinosa): inactive account
+1210,5,LOGIN,2026-10-20 06:02:57,Admin signed in from 10.0.2.3
+1211,4,LOGIN,2026-10-20 07:08:16,Admin signed in from 10.0.2.33
+1212,1,LOGIN,2026-10-20 07:40:38,Admin signed in from 10.0.1.105
+1213,4,LOGIN,2026-10-20 07:43:29,Admin signed in from 10.0.2.34
+1214,4,BLOCK_CARD,2026-10-20 08:50:34,Blocked card BLC-7436952177 (Nicole Navarro): reported lost or stolen
+1215,5,REGISTER_CARD,2026-10-20 09:06:00,Registered card BLC-5973058675 for Oliver Hernandez (REGULAR)
+1216,3,BLOCK_CARD,2026-10-20 11:37:11,Blocked card BLC-5449214376 (Gabriel Gonzales): reported lost or stolen
+1217,2,LOGIN,2026-10-20 13:30:01,Admin signed in from 192.168.1.74
+1218,2,LOGIN,2026-10-20 19:04:21,Admin signed in from 192.168.1.79
+1219,4,LOGIN,2026-10-20 19:18:27,Admin signed in from 10.0.1.227
+1220,1,LOGIN,2026-10-21 07:36:14,Admin signed in from 192.168.1.65
+1221,3,LOGIN,2026-10-21 07:39:57,Admin signed in from 10.0.2.179
+1222,5,LOGIN,2026-10-21 07:54:16,Admin signed in from 10.0.1.214
+1223,2,REGISTER_CARD,2026-10-21 10:59:00,Registered card BLC-9539428446 for Wendy Belen (STUDENT)
+1224,4,LOGIN,2026-10-21 11:27:45,Admin signed in from 192.168.1.241
+1225,4,REGISTER_CARD,2026-10-21 13:37:00,Registered card BLC-4323192848 for Honey Tomas (STUDENT)
+1226,3,LOGIN,2026-10-21 16:42:08,Admin signed in from 10.0.2.61
+1227,2,LOGIN,2026-10-21 17:27:43,Admin signed in from 10.0.2.170
+1228,4,LOGIN,2026-10-21 18:38:48,Admin signed in from 10.0.1.148
+1229,4,LOGIN,2026-10-21 18:57:58,Admin signed in from 192.168.1.90
+1230,1,LOGIN,2026-10-21 20:29:12,Admin signed in from 10.0.2.88
+1231,3,LOGIN,2026-10-22 08:41:45,Admin signed in from 192.168.1.142
+1232,5,REGISTER_CARD,2026-10-22 10:48:00,Registered card BLC-1825838436 for Gerald Lacson (STUDENT)
+1233,1,REGISTER_CARD,2026-10-22 11:23:00,Registered card BLC-5106921358 for Erika Sarmiento (REGULAR)
+1234,5,REGISTER_CARD,2026-10-22 11:49:00,Registered card BLC-5474725921 for Nathaniel Abad (REGULAR)
+1235,5,LOGIN,2026-10-22 15:22:49,Admin signed in from 10.0.2.200
+1236,5,LOGIN,2026-10-22 16:10:56,Admin signed in from 10.0.2.59
+1237,4,LOGIN,2026-10-22 16:15:40,Admin signed in from 192.168.1.223
+1238,4,LOGIN,2026-10-22 17:53:48,Admin signed in from 10.0.2.63
+1239,4,LOGIN,2026-10-22 21:10:11,Admin signed in from 10.0.2.219
+1240,2,LOGIN,2026-10-22 21:46:48,Admin signed in from 192.168.1.191
+1241,3,LOGIN,2026-10-23 07:08:21,Admin signed in from 10.0.2.162
+1242,3,LOGIN,2026-10-23 07:09:36,Admin signed in from 192.168.1.211
+1243,1,LOGIN,2026-10-23 08:12:04,Admin signed in from 192.168.1.234
+1244,3,LOGIN,2026-10-23 08:54:24,Admin signed in from 10.0.2.53
+1245,5,REGISTER_CARD,2026-10-23 15:07:00,Registered card BLC-5831992312 for Edgar Candelaria (STUDENT)
+1246,1,LOGIN,2026-10-23 16:30:06,Admin signed in from 192.168.1.85
+1247,2,REGISTER_CARD,2026-10-23 16:48:00,Registered card BLC-3219480337 for Ivan Dacillo (STUDENT)
+1248,1,LOGIN,2026-10-23 18:11:22,Admin signed in from 10.0.2.23
+1249,3,LOGIN,2026-10-24 06:55:40,Admin signed in from 192.168.1.225
+1250,2,REGISTER_CARD,2026-10-24 09:00:00,Registered card BLC-1802343573 for Zyra Hidalgo (STUDENT)
+1251,3,LOGIN,2026-10-24 10:54:04,Admin signed in from 10.0.2.127
+1252,2,LOGIN,2026-10-25 05:32:47,Admin signed in from 10.0.2.109
+1253,3,LOGIN,2026-10-25 06:56:21,Admin signed in from 10.0.2.23
+1254,5,LOGIN,2026-10-25 08:48:13,Admin signed in from 192.168.1.242
+1255,1,BLOCK_CARD,2026-10-25 10:33:54,Blocked card BLC-2031794033 (Noel Rosales): reported lost or stolen
+1256,5,LOGIN,2026-10-25 14:29:50,Admin signed in from 192.168.1.188
+1257,1,LOGIN,2026-10-25 18:27:50,Admin signed in from 192.168.1.219
+1258,2,LOGIN,2026-10-25 20:17:37,Admin signed in from 10.0.2.202
+1259,5,LOGIN,2026-10-26 06:21:37,Admin signed in from 10.0.2.155
+1260,1,LOGIN,2026-10-26 06:53:23,Admin signed in from 10.0.1.93
+1261,3,EXPORT_STUDENT_FEED,2026-10-26 08:10:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+1262,2,LOGIN,2026-10-26 10:11:11,Admin signed in from 192.168.1.119
+1263,4,REGISTER_CARD,2026-10-26 10:12:00,Registered card BLC-8925992776 for Kristine Francisco (STUDENT)
+1264,1,REVIEW_SYNC,2026-10-26 10:53:00,"Reviewed sync queue: 4 pending, 4 failed offline payments"
+1265,3,LOGIN,2026-10-26 13:47:31,Admin signed in from 192.168.1.195
+1266,4,REGISTER_CARD,2026-10-26 14:32:00,Registered card BLC-3381699869 for Noreen Francisco (STUDENT)
+1267,5,LOGIN,2026-10-26 16:18:00,Admin signed in from 10.0.2.234
+1268,3,LOGIN,2026-10-26 17:12:58,Admin signed in from 10.0.1.40
+1269,5,LOGIN,2026-10-26 19:38:25,Admin signed in from 10.0.2.107
+1270,2,LOGIN,2026-10-27 08:00:02,Admin signed in from 192.168.1.155
+1271,4,LOGIN,2026-10-27 08:01:26,Admin signed in from 192.168.1.79
+1272,4,LOGIN,2026-10-27 14:41:51,Admin signed in from 192.168.1.220
+1273,4,REGISTER_CARD,2026-10-27 17:16:00,Registered card BLC-4666601056 for Kevin Marasigan (REGULAR)
+1274,2,LOGIN,2026-10-27 17:56:37,Admin signed in from 10.0.1.202
+1275,4,REGISTER_CARD,2026-10-27 17:57:00,Registered card BLC-7970165815 for Trisha Torres (STUDENT)
+1276,4,LOGIN,2026-10-27 18:49:11,Admin signed in from 10.0.1.212
+1277,1,LOGIN,2026-10-27 19:11:55,Admin signed in from 192.168.1.216
+1278,1,DEACTIVATE_CARD,2026-10-27 19:39:53,Deactivated card BLC-3029022094 (Shaira Salazar): inactive account
+1279,4,REGISTER_CARD,2026-10-27 19:57:00,Registered card BLC-4788395925 for Xavier Mendoza (STUDENT)
+1280,4,LOGIN,2026-10-28 07:16:23,Admin signed in from 10.0.2.89
+1281,1,LOGIN,2026-10-28 07:25:27,Admin signed in from 192.168.1.247
+1282,1,LOGIN,2026-10-28 08:39:07,Admin signed in from 10.0.2.74
+1283,3,LOGIN,2026-10-28 08:47:49,Admin signed in from 10.0.2.196
+1284,2,REGISTER_CARD,2026-10-28 08:52:00,Registered card BLC-1474350039 for Juan Espinosa (STUDENT)
+1285,4,LOGIN,2026-10-28 10:36:17,Admin signed in from 192.168.1.29
+1286,1,REGISTER_CARD,2026-10-28 10:46:00,Registered card BLC-4331703917 for Faith Dela Cruz (REGULAR)
+1287,1,LOGIN,2026-10-28 11:39:43,Admin signed in from 10.0.1.124
+1288,5,LOGIN,2026-10-28 15:19:10,Admin signed in from 192.168.1.162
+1289,5,LOGIN,2026-10-28 17:13:24,Admin signed in from 10.0.1.187
+1290,1,LOGIN,2026-10-28 17:42:06,Admin signed in from 192.168.1.174
+1291,1,LOGIN,2026-10-28 17:55:45,Admin signed in from 10.0.2.170
+1292,3,LOGIN,2026-10-28 19:10:37,Admin signed in from 192.168.1.118
+1293,4,LOGIN,2026-10-28 19:38:59,Admin signed in from 192.168.1.236
+1294,1,LOGIN,2026-10-29 07:16:26,Admin signed in from 10.0.2.80
+1295,3,LOGIN,2026-10-29 07:38:04,Admin signed in from 10.0.1.51
+1296,5,REGISTER_CARD,2026-10-29 07:41:00,Registered card BLC-7375459102 for Wendy Belen (STUDENT)
+1297,4,LOGIN,2026-10-29 08:13:58,Admin signed in from 10.0.1.47
+1298,4,LOGIN,2026-10-29 08:31:22,Admin signed in from 10.0.2.48
+1299,2,LOGIN,2026-10-29 14:24:56,Admin signed in from 10.0.2.39
+1300,1,LOGIN,2026-10-29 16:00:26,Admin signed in from 10.0.2.54
+1301,2,REGISTER_CARD,2026-10-29 16:35:00,Registered card BLC-7864414834 for Jomar Guerrero (STUDENT)
+1302,3,LOGIN,2026-10-29 17:07:43,Admin signed in from 192.168.1.48
+1303,1,LOGIN,2026-10-29 19:19:34,Admin signed in from 10.0.1.22
+1304,5,LOGIN,2026-10-29 19:39:28,Admin signed in from 192.168.1.118
+1305,3,LOGIN,2026-10-30 05:51:18,Admin signed in from 10.0.2.153
+1306,4,LOGIN,2026-10-30 06:07:01,Admin signed in from 10.0.2.113
+1307,1,LOGIN,2026-10-30 07:01:19,Admin signed in from 10.0.2.169
+1308,1,LOGIN,2026-10-30 07:19:31,Admin signed in from 192.168.1.147
+1309,1,LOGIN,2026-10-30 07:45:34,Admin signed in from 192.168.1.26
+1310,1,LOGIN,2026-10-30 10:21:55,Admin signed in from 10.0.2.97
+1311,4,REGISTER_CARD,2026-10-30 10:59:00,Registered card BLC-1720649397 for Mico Dizon (STUDENT)
+1312,3,LOGIN,2026-10-30 13:39:19,Admin signed in from 10.0.1.89
+1313,4,LOGIN,2026-10-30 16:50:24,Admin signed in from 10.0.2.70
+1314,5,LOGIN,2026-10-30 16:53:36,Admin signed in from 10.0.1.242
+1315,2,LOGIN,2026-10-30 18:09:57,Admin signed in from 10.0.2.250
+1316,2,LOGIN,2026-10-31 07:22:06,Admin signed in from 10.0.2.166
+1317,5,REGISTER_CARD,2026-10-31 13:50:00,Registered card BLC-5532047381 for Honey Sarmiento (REGULAR)
+1318,4,REGISTER_CARD,2026-10-31 15:36:00,Registered card BLC-9902721049 for Juan Marasigan (STUDENT)
+1319,1,REGISTER_CARD,2026-10-31 16:21:00,Registered card BLC-3760168115 for Gerald Ilagan (STUDENT)
+1320,1,REGISTER_CARD,2026-10-31 18:35:00,Registered card BLC-1967017407 for Mikaela Fajardo (REGULAR)
+1321,3,LOGIN,2026-11-01 11:33:53,Admin signed in from 10.0.1.65
+1322,1,LOGIN,2026-11-01 12:04:43,Admin signed in from 192.168.1.141
+1323,4,REGISTER_CARD,2026-11-01 12:26:00,Registered card BLC-7256993090 for Patrick Marasigan (STUDENT)
+1324,1,REGISTER_CARD,2026-11-01 19:22:00,Registered card BLC-5828406650 for Carla Guerrero (REGULAR)
+1325,4,REGISTER_CARD,2026-11-01 20:06:00,Registered card BLC-4126553791 for Jericho Lacson (STUDENT)
+1326,1,LOGIN,2026-11-02 06:32:30,Admin signed in from 192.168.1.95
+1327,2,LOGIN,2026-11-02 07:35:49,Admin signed in from 10.0.1.45
+1328,3,EXPORT_STUDENT_FEED,2026-11-02 08:08:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+1329,3,LOGIN,2026-11-02 08:10:21,Admin signed in from 192.168.1.175
+1330,1,REGISTER_CARD,2026-11-02 09:13:00,Registered card BLC-3582373899 for Felix Dacillo (STUDENT)
+1331,5,LOGIN,2026-11-02 09:39:13,Admin signed in from 10.0.2.81
+1332,2,REVIEW_SYNC,2026-11-02 10:15:00,"Reviewed sync queue: 23 pending, 0 failed offline payments"
+1333,5,REGISTER_CARD,2026-11-02 10:58:00,Registered card BLC-7398190633 for Faith Lopez (STUDENT)
+1334,3,REGISTER_CARD,2026-11-02 11:03:00,Registered card BLC-4540280380 for Yna Palma (STUDENT)
+1335,3,LOGIN,2026-11-02 11:12:30,Admin signed in from 10.0.1.239
+1336,4,LOGIN,2026-11-02 11:38:58,Admin signed in from 10.0.1.94
+1337,1,LOGIN,2026-11-02 11:45:03,Admin signed in from 10.0.1.39
+1338,2,LOGIN,2026-11-02 14:18:51,Admin signed in from 192.168.1.212
+1339,5,LOGIN,2026-11-02 15:32:07,Admin signed in from 192.168.1.227
+1340,3,LOGIN,2026-11-02 16:26:22,Admin signed in from 10.0.1.140
+1341,5,LOGIN,2026-11-02 16:39:07,Admin signed in from 10.0.2.31
+1342,3,LOGIN,2026-11-02 17:51:21,Admin signed in from 10.0.1.77
+1343,3,LOGIN,2026-11-02 19:17:02,Admin signed in from 192.168.1.146
+1344,2,LOGIN,2026-11-03 06:43:04,Admin signed in from 10.0.1.94
+1345,1,LOGIN,2026-11-03 07:49:37,Admin signed in from 10.0.2.86
+1346,4,LOGIN,2026-11-03 08:04:11,Admin signed in from 10.0.2.243
+1347,2,REGISTER_CARD,2026-11-03 08:55:00,Registered card BLC-6240117204 for Carlo Abad (STUDENT)
+1348,5,REGISTER_CARD,2026-11-03 16:34:00,Registered card BLC-3216445970 for Harold Imperial (STUDENT)
+1349,3,REGISTER_CARD,2026-11-03 17:48:00,Registered card BLC-3273023927 for Bea Guerrero (STUDENT)
+1350,1,REGISTER_CARD,2026-11-03 18:35:00,Registered card BLC-6973011609 for Carlo Santos (REGULAR)
+1351,1,LOGIN,2026-11-03 19:40:15,Admin signed in from 10.0.1.160
+1352,5,LOGIN,2026-11-04 06:13:54,Admin signed in from 192.168.1.173
+1353,3,REGISTER_CARD,2026-11-04 07:22:00,Registered card BLC-7779557730 for Dennis Alcantara (STUDENT)
+1354,5,LOGIN,2026-11-04 07:35:11,Admin signed in from 192.168.1.28
+1355,4,LOGIN,2026-11-04 07:35:28,Admin signed in from 10.0.2.185
+1356,2,LOGIN,2026-11-04 12:27:31,Admin signed in from 192.168.1.230
+1357,2,LOGIN,2026-11-04 12:29:19,Admin signed in from 10.0.2.49
+1358,4,LOGIN,2026-11-04 13:07:42,Admin signed in from 10.0.2.146
+1359,5,LOGIN,2026-11-04 16:23:19,Admin signed in from 10.0.2.153
+1360,1,LOGIN,2026-11-04 16:35:12,Admin signed in from 192.168.1.81
+1361,1,LOGIN,2026-11-04 16:44:46,Admin signed in from 192.168.1.63
+1362,1,LOGIN,2026-11-04 17:22:31,Admin signed in from 192.168.1.204
+1363,3,LOGIN,2026-11-04 17:22:52,Admin signed in from 10.0.2.81
+1364,4,LOGIN,2026-11-04 17:45:34,Admin signed in from 10.0.1.126
+1365,4,REGISTER_CARD,2026-11-04 17:53:00,Registered card BLC-5597052674 for Aileen Candelaria (STUDENT)
+1366,1,LOGIN,2026-11-04 18:30:33,Admin signed in from 10.0.2.245
+1367,1,LOGIN,2026-11-04 18:44:44,Admin signed in from 10.0.2.217
+1368,5,LOGIN,2026-11-05 06:45:32,Admin signed in from 192.168.1.23
+1369,3,LOGIN,2026-11-05 07:13:47,Admin signed in from 10.0.2.233
+1370,3,LOGIN,2026-11-05 07:26:50,Admin signed in from 192.168.1.101
+1371,4,LOGIN,2026-11-05 08:49:36,Admin signed in from 10.0.1.197
+1372,1,LOGIN,2026-11-05 10:53:48,Admin signed in from 10.0.1.189
+1373,4,REGISTER_CARD,2026-11-05 10:57:00,Registered card BLC-3869837697 for Maricar Alcantara (REGULAR)
+1374,4,REGISTER_CARD,2026-11-05 12:42:00,Registered card BLC-5127969362 for Patrick Jacinto (REGULAR)
+1375,1,LOGIN,2026-11-05 14:03:08,Admin signed in from 10.0.1.140
+1376,5,LOGIN,2026-11-05 15:51:40,Admin signed in from 192.168.1.125
+1377,3,LOGIN,2026-11-05 16:51:27,Admin signed in from 10.0.2.190
+1378,2,LOGIN,2026-11-05 17:06:55,Admin signed in from 10.0.1.239
+1379,5,REGISTER_CARD,2026-11-05 18:14:00,Registered card BLC-3700660901 for Maria Marasigan (REGULAR)
+1380,3,LOGIN,2026-11-05 19:11:17,Admin signed in from 192.168.1.20
+1381,5,LOGIN,2026-11-05 21:38:13,Admin signed in from 10.0.2.109
+1382,3,LOGIN,2026-11-06 07:28:10,Admin signed in from 10.0.2.66
+1383,1,LOGIN,2026-11-06 08:16:30,Admin signed in from 10.0.2.200
+1384,1,LOGIN,2026-11-06 12:25:49,Admin signed in from 192.168.1.70
+1385,4,LOGIN,2026-11-06 15:18:41,Admin signed in from 10.0.2.162
+1386,3,REGISTER_CARD,2026-11-06 16:52:00,Registered card BLC-1783683064 for Lorenzo Del Rosario (STUDENT)
+1387,4,LOGIN,2026-11-06 19:45:38,Admin signed in from 10.0.2.184
+1388,4,REGISTER_CARD,2026-11-06 20:13:00,Registered card BLC-8946110584 for Ella Buenaventura (STUDENT)
+1389,2,LOGIN,2026-11-07 08:52:43,Admin signed in from 10.0.1.149
+1390,4,REGISTER_CARD,2026-11-07 08:58:00,Registered card BLC-4512366547 for Felix Agustin (REGULAR)
+1391,2,REGISTER_CARD,2026-11-07 10:19:00,Registered card BLC-2427877170 for Lorenzo Obias (REGULAR)
+1392,2,LOGIN,2026-11-07 20:27:52,Admin signed in from 192.168.1.82
+1393,4,LOGIN,2026-11-08 10:21:37,Admin signed in from 10.0.1.226
+1394,1,LOGIN,2026-11-08 13:02:09,Admin signed in from 10.0.2.113
+1395,2,REGISTER_CARD,2026-11-08 14:04:00,Registered card BLC-8069661650 for Bea Francisco (STUDENT)
+1396,1,REGISTER_CARD,2026-11-08 16:50:00,Registered card BLC-9898468806 for Gabriel Orbase (REGULAR)
+1397,1,REGISTER_CARD,2026-11-08 17:21:00,Registered card BLC-4601226854 for Ryan Abad (STUDENT)
+1398,3,REGISTER_CARD,2026-11-08 17:58:00,Registered card BLC-5642442344 for Wendy Pascual (REGULAR)
+1399,3,LOGIN,2026-11-09 07:48:08,Admin signed in from 192.168.1.55
+1400,4,EXPORT_STUDENT_FEED,2026-11-09 08:17:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+1401,3,REVIEW_SYNC,2026-11-09 10:44:00,"Reviewed sync queue: 5 pending, 1 failed offline payments"
+1402,1,LOGIN,2026-11-09 11:55:15,Admin signed in from 10.0.1.68
+1403,3,LOGIN,2026-11-09 15:07:12,Admin signed in from 192.168.1.20
+1404,2,LOGIN,2026-11-09 15:57:26,Admin signed in from 10.0.1.207
+1405,3,LOGIN,2026-11-09 17:46:06,Admin signed in from 192.168.1.174
+1406,2,LOGIN,2026-11-09 18:16:44,Admin signed in from 10.0.1.18
+1407,5,UPDATE_BUS,2026-11-10 09:00:00,Set bus BL-015 (DYC 8392) to MAINTENANCE
+1408,1,REGISTER_CARD,2026-11-10 09:24:00,Registered card BLC-6798231391 for Camille Del Rosario (STUDENT)
+1409,2,LOGIN,2026-11-10 15:50:56,Admin signed in from 10.0.2.218
+1410,2,LOGIN,2026-11-10 17:09:52,Admin signed in from 10.0.2.208
+1411,3,LOGIN,2026-11-10 18:35:17,Admin signed in from 10.0.1.94
+1412,4,REGISTER_CARD,2026-11-11 12:35:00,Registered card BLC-2910972212 for Katrina Ramos (STUDENT)
+1413,1,REGISTER_CARD,2026-11-11 12:38:00,Registered card BLC-4517048274 for Glenn Buenaventura (STUDENT)
+1414,3,LOGIN,2026-11-11 14:53:14,Admin signed in from 10.0.2.232
+1415,3,LOGIN,2026-11-11 16:04:19,Admin signed in from 10.0.2.151
+1416,5,LOGIN,2026-11-11 17:23:42,Admin signed in from 10.0.1.162
+1417,1,LOGIN,2026-11-11 17:24:06,Admin signed in from 10.0.2.120
+1418,5,LOGIN,2026-11-11 17:25:04,Admin signed in from 10.0.2.203
+1419,5,LOGIN,2026-11-11 17:28:15,Admin signed in from 192.168.1.63
+1420,4,LOGIN,2026-11-11 17:59:23,Admin signed in from 10.0.2.186
+1421,1,LOGIN,2026-11-11 19:57:49,Admin signed in from 192.168.1.64
+1422,1,LOGIN,2026-11-12 06:45:25,Admin signed in from 10.0.1.136
+1423,4,LOGIN,2026-11-12 07:45:39,Admin signed in from 10.0.2.190
+1424,1,LOGIN,2026-11-12 11:37:34,Admin signed in from 192.168.1.99
+1425,3,LOGIN,2026-11-12 15:55:03,Admin signed in from 10.0.1.27
+1426,5,LOGIN,2026-11-12 16:25:20,Admin signed in from 192.168.1.179
+1427,2,LOGIN,2026-11-12 16:30:27,Admin signed in from 192.168.1.72
+1428,5,LOGIN,2026-11-12 17:23:02,Admin signed in from 10.0.1.99
+1429,2,LOGIN,2026-11-12 17:27:55,Admin signed in from 192.168.1.58
+1430,3,LOGIN,2026-11-12 17:52:11,Admin signed in from 10.0.1.7
+1431,1,LOGIN,2026-11-12 19:21:30,Admin signed in from 192.168.1.18
+1432,1,LOGIN,2026-11-13 07:01:51,Admin signed in from 10.0.2.157
+1433,3,LOGIN,2026-11-13 07:47:50,Admin signed in from 10.0.2.38
+1434,2,LOGIN,2026-11-13 08:19:56,Admin signed in from 10.0.2.163
+1435,1,LOGIN,2026-11-13 12:34:24,Admin signed in from 10.0.2.2
+1436,5,LOGIN,2026-11-13 13:15:13,Admin signed in from 10.0.1.209
+1437,4,LOGIN,2026-11-13 16:28:34,Admin signed in from 192.168.1.77
+1438,1,LOGIN,2026-11-13 19:56:08,Admin signed in from 10.0.1.142
+1439,3,LOGIN,2026-11-14 09:47:39,Admin signed in from 10.0.2.202
+1440,3,LOGIN,2026-11-14 12:19:28,Admin signed in from 10.0.1.162
+1441,3,LOGIN,2026-11-15 08:32:24,Admin signed in from 192.168.1.134
+1442,3,LOGIN,2026-11-15 16:25:30,Admin signed in from 10.0.1.19
+1443,4,LOGIN,2026-11-15 18:14:39,Admin signed in from 192.168.1.33
+1444,3,LOGIN,2026-11-15 20:43:45,Admin signed in from 192.168.1.219
+1445,4,LOGIN,2026-11-16 07:34:54,Admin signed in from 10.0.1.134
+1446,2,LOGIN,2026-11-16 08:02:02,Admin signed in from 10.0.2.165
+1447,1,EXPORT_STUDENT_FEED,2026-11-16 08:27:00,"Shared limited student feed (student_id, name, card_number, enrollment_status) with university: 520 records"
+1448,1,REVIEW_SYNC,2026-11-16 10:06:00,"Reviewed sync queue: 14 pending, 0 failed offline payments"
+1449,2,LOGIN,2026-11-16 12:16:03,Admin signed in from 10.0.2.34
+1450,4,LOGIN,2026-11-16 16:16:10,Admin signed in from 10.0.2.24
+1451,5,LOGIN,2026-11-16 17:23:45,Admin signed in from 10.0.1.27
+1452,3,LOGIN,2026-11-16 18:09:26,Admin signed in from 192.168.1.189
+1453,5,LOGIN,2026-11-16 18:47:23,Admin signed in from 10.0.1.83
+1454,1,LOGIN,2026-11-16 20:15:16,Admin signed in from 10.0.1.203
+1455,1,LOGIN,2026-11-16 21:22:53,Admin signed in from 10.0.1.189
+1456,4,LOGIN,2026-11-17 06:23:35,Admin signed in from 10.0.2.95
+1457,4,LOGIN,2026-11-17 06:37:27,Admin signed in from 10.0.2.51
+1458,3,LOGIN,2026-11-17 07:05:53,Admin signed in from 192.168.1.149
+1459,3,LOGIN,2026-11-17 07:08:02,Admin signed in from 192.168.1.15
+1460,1,LOGIN,2026-11-17 07:29:18,Admin signed in from 10.0.1.6
+1461,4,LOGIN,2026-11-17 07:32:38,Admin signed in from 10.0.1.217
+1462,2,LOGIN,2026-11-17 07:34:07,Admin signed in from 10.0.2.39
+1463,4,LOGIN,2026-11-17 08:58:27,Admin signed in from 10.0.1.199
+1464,4,LOGIN,2026-11-17 09:42:21,Admin signed in from 10.0.2.194
+1465,3,LOGIN,2026-11-17 10:48:36,Admin signed in from 192.168.1.203
+1466,3,LOGIN,2026-11-17 11:22:47,Admin signed in from 192.168.1.76
+1467,4,LOGIN,2026-11-17 11:56:47,Admin signed in from 192.168.1.242
+1468,5,LOGIN,2026-11-17 12:24:57,Admin signed in from 10.0.2.153
+1469,1,LOGIN,2026-11-17 16:36:23,Admin signed in from 10.0.1.29
+1470,1,LOGIN,2026-11-17 17:14:22,Admin signed in from 10.0.1.216
+1471,4,LOGIN,2026-11-17 18:15:41,Admin signed in from 10.0.1.175
+1472,3,LOGIN,2026-11-17 18:53:33,Admin signed in from 192.168.1.132
+1473,4,LOGIN,2026-11-18 07:59:38,Admin signed in from 10.0.1.67
+1474,3,LOGIN,2026-11-18 08:14:46,Admin signed in from 10.0.1.88
+1475,1,LOGIN,2026-11-18 12:28:31,Admin signed in from 10.0.1.28
+1476,2,LOGIN,2026-11-18 16:48:07,Admin signed in from 10.0.2.102
+1477,2,LOGIN,2026-11-18 16:54:27,Admin signed in from 10.0.1.14
+1478,2,LOGIN,2026-11-18 18:44:57,Admin signed in from 192.168.1.112
+1479,2,LOGIN,2026-11-19 06:35:48,Admin signed in from 10.0.1.236
+1480,4,LOGIN,2026-11-19 07:50:17,Admin signed in from 10.0.2.130
+1481,4,LOGIN,2026-11-19 08:39:18,Admin signed in from 10.0.1.192
+1482,4,LOGIN,2026-11-19 10:52:43,Admin signed in from 192.168.1.80
+1483,5,LOGIN,2026-11-19 13:46:07,Admin signed in from 192.168.1.180
+1484,1,LOGIN,2026-11-19 17:01:52,Admin signed in from 10.0.2.178
+1485,1,LOGIN,2026-11-19 17:18:22,Admin signed in from 192.168.1.227
+1486,3,LOGIN,2026-11-19 18:27:10,Admin signed in from 10.0.2.102
+1487,5,LOGIN,2026-11-20 06:41:01,Admin signed in from 10.0.2.81
+1488,5,LOGIN,2026-11-20 06:41:35,Admin signed in from 10.0.1.149
+1489,5,LOGIN,2026-11-20 07:25:03,Admin signed in from 10.0.2.220
+1490,1,LOGIN,2026-11-20 13:04:21,Admin signed in from 192.168.1.73
+1491,1,LOGIN,2026-11-20 13:18:16,Admin signed in from 10.0.2.60
+1492,4,LOGIN,2026-11-20 17:00:18,Admin signed in from 10.0.1.10
+1493,2,LOGIN,2026-11-20 17:36:54,Admin signed in from 192.168.1.55
+1494,1,LOGIN,2026-11-20 18:30:17,Admin signed in from 192.168.1.181
+1495,4,LOGIN,2026-11-20 18:58:59,Admin signed in from 192.168.1.205
+1496,3,LOGIN,2026-11-20 19:25:40,Admin signed in from 10.0.1.26
+1497,5,LOGIN,2026-11-21 14:18:30,Admin signed in from 10.0.2.153
+1498,5,LOGIN,2026-11-21 16:11:17,Admin signed in from 10.0.1.5
+1499,2,LOGIN,2026-11-22 08:17:40,Admin signed in from 192.168.1.221
+1500,1,LOGIN,2026-11-22 11:20:05,Admin signed in from 192.168.1.109

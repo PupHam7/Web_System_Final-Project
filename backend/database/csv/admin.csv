@@ -1,0 +1,7 @@
+admin_id,full_name,username,password_hash,status
+1,System Administrator,admin01,$2b$10$xOMf9xAqqvCqYmRzLA0yguNtQsAUSzNOe/bMHoSX74Oo95m6ggI4i,ACTIVE
+2,Ramon Mendoza,rmendoza,$2b$10$xOMf9xAqqvCqYmRzLA0yguNtQsAUSzNOe/bMHoSX74Oo95m6ggI4i,ACTIVE
+3,Liza Villanueva,lvillanueva,$2b$10$xOMf9xAqqvCqYmRzLA0yguNtQsAUSzNOe/bMHoSX74Oo95m6ggI4i,ACTIVE
+4,Paolo Dizon,pdizon,$2b$10$xOMf9xAqqvCqYmRzLA0yguNtQsAUSzNOe/bMHoSX74Oo95m6ggI4i,ACTIVE
+5,Hazel Navarro,hnavarro,$2b$10$xOMf9xAqqvCqYmRzLA0yguNtQsAUSzNOe/bMHoSX74Oo95m6ggI4i,ACTIVE
+6,Marvin Soriano,msoriano,$2b$10$xOMf9xAqqvCqYmRzLA0yguNtQsAUSzNOe/bMHoSX74Oo95m6ggI4i,INACTIVE

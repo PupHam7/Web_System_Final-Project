@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bus Link administrator sign in">
+    <title>BUS LINK | Admin Sign In</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/login.css">
+</head>
+<body class="login-page">
+    <header class="topbar login-topbar">
+        <a class="brand login-brand" href="./login.html" aria-label="Bus Link home">
+            <div class="brand-icon">▣</div>
+            <div>
+                <div class="brand-name">BUS LINK <span>PSU Ecosystem</span></div>
+                <small>Offline-First Smart Bus Management System</small>
+            </div>
+        </a>
+        <div class="system-status"><span class="online-dot"></span> Administrator Portal</div>
+    </header>
+
+    <main class="login-shell">
+        <section class="login-showcase">
+            <div class="showcase-content">
+                <p class="eyebrow">BUS LINK ADMINISTRATOR PORTAL</p>
+                <div class="showcase-icon">▣</div>
+                <h1>Manage your passenger network with confidence.</h1>
+                <p class="showcase-copy">A centralized workspace for maintaining passenger records, account details, and card information across the Bus Link system.</p>
+                <div class="showcase-points">
+                    <div><span class="point-icon">✓</span><span><strong>Passenger registry</strong><small>Keep passenger information organized.</small></span></div>
+                    <div><span class="point-icon">✓</span><span><strong>Secure administrator access</strong><small>Protected sign-in using your admin account.</small></span></div>
+                    <div><span class="point-icon">✓</span><span><strong>One connected workspace</strong><small>Manage records from a single dashboard.</small></span></div>
+                </div>
+            </div>
+            <div class="showcase-footer">BUS LINK <span>·</span> Passenger Management System</div>
+        </section>
+
+        <section class="login-panel-wrap">
+            <div class="login-panel panel">
+                <div class="login-heading">
+                    <p class="eyebrow">WELCOME BACK</p>
+                    <h2>Administrator Sign In</h2>
+                    <p class="subtext">Enter your administrator credentials to continue.</p>
+                </div>
+
+                <form id="loginForm" class="login-form" novalidate>
+                    <label class="form-field" for="username">Username
+                        <input class="control login-control" id="username" name="username" type="text" autocomplete="username" maxlength="80" placeholder="Enter your username" required>
+                    </label>
+                    <label class="form-field" for="password">Password
+                        <div class="password-wrap">
+                            <input class="control login-control" id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                            <button class="password-toggle" id="togglePassword" type="button" aria-label="Show password">Show</button>
+                        </div>
+                    </label>
+                    <p class="login-message" id="loginMessage" role="alert" aria-live="polite"></p>
+                    <button class="button button-primary login-submit" id="loginButton" type="submit">Sign In <span aria-hidden="true">→</span></button>
+                </form>
+
+                <div class="login-security"><span class="security-lock">▣</span> Secure administrator access <span class="muted">·</span> Session protected</div>
+            </div>
+            <p class="login-caption">Authorized personnel only. Please sign in with your Bus Link admin account.</p>
+        </section>
+    </main>
+    <script type="module" src="./js/login.js"></script>
+</body>
+</html>

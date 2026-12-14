@@ -1,0 +1,13 @@
+route_id,route_name,origin,destination,status
+1,Naga-Legazpi Express,Naga Central Terminal,Legazpi Grand Terminal,ACTIVE
+2,Naga-Iriga Local,Naga Central Terminal,Iriga City Terminal,ACTIVE
+3,Naga-Daet Line,Naga Central Terminal,Daet Terminal,ACTIVE
+4,Legazpi-Tabaco,Legazpi Grand Terminal,Tabaco City Terminal,ACTIVE
+5,Legazpi-Sorsogon,Legazpi Grand Terminal,Sorsogon City Terminal,ACTIVE
+6,Naga-Tigaon,Naga Central Terminal,Tigaon Poblacion,ACTIVE
+7,Naga-Lagonoy,Naga Central Terminal,Lagonoy Terminal,ACTIVE
+8,Iriga-Rinconada Loop,Iriga City Terminal,Baao Crossing,ACTIVE
+9,University Shuttle A,University Main Gate,Naga Central Terminal,ACTIVE
+10,University Shuttle B,University Main Gate,Naga Central Terminal,ACTIVE
+11,Legazpi City Loop,Legazpi Grand Terminal,University Annex,ACTIVE
+12,Pili-Sipocot Feeder,Pili Poblacion,Sipocot Poblacion,ACTIVE

@@ -1,0 +1,419 @@
+// ==========================================
+// PASSENGER MANAGEMENT PAGE
+// ==========================================
+
+import { createSearchInput } from "../components/Search.js";
+import { createStatusBadge } from "../components/StatusBadge.js";
+import { createActionButton } from "../components/ActionButton.js";
+import { showToast } from "../components/Toast.js";
+import { openModal, openDetailsModal, closeModal } from "../components/Modal.js";
+import { formatPeso } from "../utils/format.js";
+
+
+const API_BASE_URL = "http://localhost:5000/api";
+const TOKEN_KEY = "buslink_admin_token";
+
+let passengers = [];
+let searchTerm = "";
+let initialized = false;
+
+
+async function apiRequest(endpoint, options = {}) {
+    const token = localStorage.getItem(TOKEN_KEY);
+
+    if (!token) {
+        window.location.replace("./login.html");
+        throw new Error("Your session has expired. Please sign in again.");
+    }
+
+    const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+        ...options,
+        headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+            ...options.headers
+        }
+    });
+
+    const result = await response.json().catch(() => ({}));
+
+    if (response.status === 401) {
+        localStorage.removeItem(TOKEN_KEY);
+        localStorage.removeItem("buslink_admin");
+        window.location.replace("./login.html");
+        throw new Error("Your session has expired. Please sign in again.");
+    }
+
+    if (!response.ok) {
+        const message = result.errors?.join(" ") ||
+            result.error ||
+            result.message ||
+            "The request failed.";
+
+        throw new Error(message);
+    }
+
+    return result;
+}
+
+
+async function loadPassengers() {
+    const refreshButton = getElement("refreshBtn");
+
+    if (refreshButton) refreshButton.disabled = true;
+
+    try {
+        const limit = 200;
+        let offset = 0;
+        let allPassengers = [];
+        let totalCount = 0;
+
+        // Fetch records in pages of 200
+        do {
+            const result = await apiRequest(
+                `/passengers?limit=${limit}&offset=${offset}`
+            );
+
+            const pageData = Array.isArray(result.data)
+                ? result.data
+                : [];
+
+            allPassengers = allPassengers.concat(pageData);
+            totalCount = Number(result.count ?? allPassengers.length);
+
+            offset += pageData.length;
+
+            if (pageData.length === 0) break;
+
+        } while (offset < totalCount);
+
+        passengers = allPassengers;
+
+        renderPage();
+
+    } catch (error) {
+        console.error("Failed to load passengers:", error);
+        showToast(error.message || "Unable to load passenger records.");
+
+    } finally {
+        if (refreshButton) refreshButton.disabled = false;
+    }
+}
+
+
+
+const getElement = id => document.getElementById(id);
+
+function toggleStudentFields() {
+    const isStudent = getElement("passengerType")?.value === "STUDENT";
+
+    document.querySelectorAll(".student-field").forEach(field => {
+        field.classList.toggle("hidden", !isStudent);
+    });
+
+    const studentId = getElement("studentId");
+    const enrollmentStatus = getElement("enrollmentStatus");
+
+    if (studentId) studentId.required = isStudent;
+    if (enrollmentStatus) enrollmentStatus.required = isStudent;
+}
+
+function renderStats() {
+    if (getElement("totalCount")) {
+        getElement("totalCount").textContent = passengers.length;
+    }
+
+    if (getElement("activeCount")) {
+        getElement("activeCount").textContent =
+            passengers.filter(p => p.status === "ACTIVE").length;
+    }
+
+    if (getElement("studentCount")) {
+        getElement("studentCount").textContent =
+            passengers.filter(p => p.passenger_type === "STUDENT").length;
+    }
+
+    if (getElement("regularCount")) {
+        getElement("regularCount").textContent =
+            passengers.filter(p => p.passenger_type === "REGULAR").length;
+    }
+}
+
+function renderTable() {
+    const tableBody = getElement("passengerTableBody");
+    if (!tableBody) return;
+
+    const type = getElement("typeFilter")?.value || "ALL";
+    const status = getElement("statusFilter")?.value || "ALL";
+
+    const filtered = passengers.filter(passenger => {
+        const searchableText = [
+            passenger.full_name,
+            passenger.qr_code,
+            passenger.card_number,
+            passenger.student_id,
+            passenger.contact_no
+        ].join(" ").toLowerCase();
+
+        return searchableText.includes(searchTerm) &&
+            (type === "ALL" || passenger.passenger_type === type) &&
+            (status === "ALL" || passenger.status === status);
+    });
+
+    tableBody.replaceChildren();
+
+    const recentPassengers = filtered.slice(0, 10);
+
+    if (getElement("recordCount")) {
+        getElement("recordCount").textContent =
+            `Showing ${recentPassengers.length} record${recentPassengers.length === 1 ? "" : "s"}`;
+    }
+
+    if (getElement("tableSummary")) {
+        getElement("tableSummary").textContent =
+            `Showing ${recentPassengers.length} of ${filtered.length} matching records (latest 10)`;
+    }
+
+    getElement("emptyState")?.classList.toggle("hidden", recentPassengers.length !== 0);
+
+    recentPassengers.forEach(passenger => {
+        const row = document.createElement("tr");
+
+        const cardCell = document.createElement("td");
+        cardCell.textContent = passenger.card_number;
+        cardCell.className = "uid";
+        row.append(cardCell);
+
+        const typeCell = document.createElement("td");
+        const typeBadge = document.createElement("span");
+        typeBadge.className = `type-tag ${
+            passenger.passenger_type === "STUDENT" ? "type-student" : "type-regular"
+        }`;
+        typeBadge.textContent = passenger.passenger_type;
+        typeCell.append(typeBadge);
+        row.append(typeCell);
+
+        const nameCell = document.createElement("td");
+        nameCell.textContent = passenger.full_name;
+        row.append(nameCell);
+
+        const balanceCell = document.createElement("td");
+        balanceCell.textContent = formatPeso(passenger.balance);
+        balanceCell.className = "balance";
+        row.append(balanceCell);
+
+        const statusCell = document.createElement("td");
+        statusCell.append(createStatusBadge(passenger.status));
+        row.append(statusCell);
+
+        const actionsCell = document.createElement("td");
+        const actionGroup = document.createElement("div");
+        actionGroup.className = "action-group";
+
+        actionGroup.append(
+            createActionButton("View", viewPassenger, passenger.passenger_id),
+            createActionButton("Edit", editPassenger, passenger.passenger_id),
+            createActionButton("Delete", deletePassenger, passenger.passenger_id, "danger")
+        );
+
+        actionsCell.append(actionGroup);
+        row.append(actionsCell);
+
+        tableBody.append(row);
+    });
+}
+
+function renderPage() {
+    renderStats();
+    renderTable();
+}
+
+function addPassenger() {
+    getElement("passengerForm")?.reset();
+    if (getElement("editingId")) getElement("editingId").value = "";
+    if (getElement("balance")) getElement("balance").value = "0.00";
+
+    toggleStudentFields();
+    openModal("Add New Passenger");
+}
+
+function editPassenger(id) {
+    const passenger = passengers.find(item => item.passenger_id === id);
+    if (!passenger) return;
+
+    getElement("editingId").value = passenger.passenger_id;
+    getElement("fullName").value = passenger.full_name;
+    getElement("contactNo").value = passenger.contact_no;
+    getElement("passengerType").value = passenger.passenger_type;
+    getElement("qrCode").value = passenger.qr_code;
+    getElement("cardNumber").value = passenger.card_number;
+    getElement("studentId").value = passenger.student_id || "";
+    getElement("enrollmentStatus").value = passenger.enrollment_status || "";
+    getElement("balance").value = passenger.balance;
+    getElement("passengerStatus").value = passenger.status;
+
+    toggleStudentFields();
+    openModal("Edit Passenger");
+}
+
+function viewPassenger(id) {
+    const passenger = passengers.find(item => item.passenger_id === id);
+    if (!passenger) return;
+
+    openDetailsModal(passenger, formatPeso);
+}
+
+function deletePassenger(id) {
+    const passenger = passengers.find(item => item.passenger_id === id);
+    if (!passenger) return;
+
+    const confirmed = confirm(
+        `Delete passenger record for ${passenger.full_name}? This cannot be undone.`
+    );
+
+    if (!confirmed) return;
+
+    passengers = passengers.filter(item => item.passenger_id !== id);
+    renderPage();
+    showToast("Passenger deleted from demo data.");
+}
+
+async function savePassenger(event) {
+    event.preventDefault();
+
+    const formMessage = getElement("formMessage");
+    const submitButton = getElement("passengerForm")
+        ?.querySelector('[type="submit"]');
+
+    const type = getElement("passengerType").value;
+    const editingId = getElement("editingId").value;
+
+    // Editing will be connected to PATCH in the next step.
+    if (editingId) {
+        formMessage.textContent =
+            "Passenger editing will be connected in the next step.";
+        return;
+    }
+
+    const record = {
+        full_name: getElement("fullName").value.trim(),
+        contact_no: getElement("contactNo").value.trim(),
+        passenger_type: type,
+        qr_code: getElement("qrCode").value.trim(),
+        card_number: getElement("cardNumber").value.trim(),
+
+        student_id: type === "STUDENT"
+            ? getElement("studentId").value.trim()
+            : null,
+
+        enrollment_status: type === "STUDENT"
+            ? getElement("enrollmentStatus").value
+            : null,
+
+        balance: Number(getElement("balance").value),
+        status: getElement("passengerStatus").value
+    };
+
+    if (
+        !record.full_name ||
+        !record.contact_no ||
+        !record.qr_code ||
+        !record.card_number ||
+        !Number.isFinite(record.balance) ||
+        record.balance < 0
+    ) {
+        formMessage.textContent =
+            "Please complete all required fields and enter a non-negative balance.";
+        return;
+    }
+
+    if (
+        type === "STUDENT" &&
+        (!record.student_id || !record.enrollment_status)
+    ) {
+        formMessage.textContent =
+            "Student ID and enrollment status are required for student passengers.";
+        return;
+    }
+
+    // Prevent duplicate values among the records currently loaded.
+    const duplicate = passengers.some(passenger =>
+        passenger.qr_code === record.qr_code ||
+        passenger.card_number === record.card_number ||
+        (record.student_id &&
+            passenger.student_id === record.student_id)
+    );
+
+    if (duplicate) {
+        formMessage.textContent =
+            "QR code, card number, or student ID already exists.";
+        return;
+    }
+
+    if (submitButton) submitButton.disabled = true;
+    formMessage.textContent = "";
+
+    try {
+        await apiRequest("/passengers", {
+            method: "POST",
+            body: JSON.stringify(record)
+        });
+
+        closeModal();
+        await loadPassengers();
+
+        showToast("Passenger successfully added.");
+
+    } catch (error) {
+        console.error("Failed to add passenger:", error);
+
+        formMessage.textContent =
+            error.message || "Unable to save passenger.";
+
+    } finally {
+        if (submitButton) submitButton.disabled = false;
+    }
+}
+
+function attachEventListeners() {
+    createSearchInput({
+        container: getElement("searchMount"),
+        placeholder: "⌕ Search name, QR code, card number...",
+        onSearch: value => {
+            searchTerm = value;
+            renderTable();
+        }
+    });
+
+    getElement("typeFilter")?.addEventListener("change", renderTable);
+    getElement("statusFilter")?.addEventListener("change", renderTable);
+    getElement("passengerType")?.addEventListener("change", toggleStudentFields);
+
+    getElement("addPassengerBtn")?.addEventListener("click", addPassenger);
+    getElement("closeModalBtn")?.addEventListener("click", closeModal);
+    getElement("cancelBtn")?.addEventListener("click", closeModal);
+    getElement("refreshBtn")?.addEventListener("click", loadPassengers);
+
+    getElement("passengerForm")?.addEventListener("submit", savePassenger);
+
+    getElement("passengerModal")?.addEventListener("click", event => {
+        if (event.target === getElement("passengerModal")) closeModal();
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            const modal = getElement("passengerModal");
+            if (modal && !modal.classList.contains("hidden")) closeModal();
+        }
+    });
+}
+
+export function initializePassengerPage() {
+    if (initialized) return;
+
+    attachEventListeners();
+    toggleStudentFields();
+
+    initialized = true;
+    loadPassengers();
+}

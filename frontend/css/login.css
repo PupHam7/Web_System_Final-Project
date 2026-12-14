@@ -1,0 +1,39 @@
+/* BUS LINK ADMIN LOGIN - matches the passenger dashboard theme */
+.login-page { min-height: 100vh; background: radial-gradient(circle at 18% 20%, #172b4c 0, transparent 34%), var(--bg); }
+.login-topbar { position: relative; z-index: 1; }
+.login-brand { color: inherit; text-decoration: none; }
+.topbar-actions { display: flex; align-items: center; gap: 10px; }
+.login-shell { width: min(1120px, calc(100% - 48px)); min-height: calc(100vh - 65px); margin: 0 auto; padding: 54px 0; display: grid; grid-template-columns: 1fr 0.88fr; align-items: center; gap: clamp(35px, 7vw, 100px); }
+.login-showcase { min-height: 520px; display: flex; flex-direction: column; justify-content: space-between; padding: 34px 0; }
+.showcase-content { max-width: 510px; }
+.showcase-icon { width: 58px; height: 58px; margin: 28px 0 22px; display: grid; place-items: center; border-radius: 16px; background: linear-gradient(145deg, #3477ff, #2052c5); box-shadow: 0 12px 32px #1746aa55; font-size: 30px; }
+.showcase-content h1 { max-width: 500px; margin: 0; font-size: clamp(31px, 4vw, 47px); line-height: 1.12; letter-spacing: -1.2px; }
+.showcase-copy { max-width: 470px; color: #9eacc3; font-size: 14px; line-height: 1.8; margin: 19px 0 28px; }
+.showcase-points { display: grid; gap: 18px; }
+.showcase-points > div { display: flex; align-items: center; gap: 12px; }
+.point-icon { width: 27px; height: 27px; flex: 0 0 27px; display: grid; place-items: center; border-radius: 8px; color: #55dfb6; background: #0b3a34; font-weight: 800; }
+.showcase-points strong, .showcase-points small { display: block; }
+.showcase-points strong { font-size: 12px; }
+.showcase-points small { margin-top: 4px; color: #8292ad; font-size: 11px; }
+.showcase-footer { color: #7485a2; font-size: 10px; letter-spacing: .5px; }
+.showcase-footer span { color: #3477ff; padding: 0 5px; }
+.login-panel-wrap { width: 100%; max-width: 440px; justify-self: end; }
+.login-panel { padding: 34px; box-shadow: 0 24px 70px #00000035; }
+.login-heading h2 { margin: 0; font-size: 24px; letter-spacing: -.4px; }
+.login-heading .subtext { margin-top: 9px; line-height: 1.6; font-size: 12px; }
+.login-form { margin-top: 30px; display: grid; gap: 18px; }
+.login-form .form-field { display: grid; gap: 8px; color: #dce7fa; font-size: 11px; font-weight: 700; }
+.login-control { width: 100%; min-height: 44px; padding: 12px 13px; font-size: 12px; }
+.password-wrap { position: relative; }
+.password-wrap .login-control { padding-right: 65px; }
+.password-toggle { position: absolute; top: 50%; right: 12px; transform: translateY(-50%); border: 0; background: transparent; color: #83b3ff; font-size: 10px; font-weight: 700; cursor: pointer; }
+.login-submit { width: 100%; min-height: 45px; margin-top: 2px; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 12px; }
+.login-submit span { font-size: 17px; line-height: 10px; }
+.login-submit:disabled { opacity: .65; cursor: wait; transform: none; }
+.login-message { min-height: 16px; margin: -5px 0 -8px; color: #ff9aa8; font-size: 11px; line-height: 1.5; }
+.login-message.success { color: #45dfb2; }
+.login-security { margin-top: 24px; padding-top: 18px; border-top: 1px solid #1d2a40; display: flex; align-items: center; justify-content: center; gap: 7px; color: #8b9bb5; font-size: 10px; }
+.security-lock { color: #55dfb6; }
+.login-caption { margin: 15px 0 0; color: #7788a3; text-align: center; font-size: 10px; line-height: 1.6; }
+@media (max-width: 820px) { .login-shell { grid-template-columns: 1fr; max-width: 520px; padding: 38px 0; gap: 25px; } .login-showcase { min-height: auto; padding: 0; } .showcase-icon { margin: 18px 0; } .showcase-content h1 { font-size: 34px; } .showcase-copy { margin: 12px 0 18px; } .showcase-points { grid-template-columns: 1fr; gap: 12px; } .showcase-footer { display: none; } .login-panel-wrap { justify-self: stretch; max-width: none; } }
+@media (max-width: 520px) { .login-topbar { padding: 0 16px; } .login-topbar .system-status { font-size: 0; padding: 9px; } .login-topbar .online-dot { margin: 0; } .login-shell { width: calc(100% - 30px); padding: 28px 0; } .login-panel { padding: 25px 20px; } .showcase-content h1 { font-size: 29px; } .showcase-points { display: none; } }
