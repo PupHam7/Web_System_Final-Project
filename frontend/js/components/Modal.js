@@ -4,7 +4,7 @@ function setText(element, value) {
     if (element) element.textContent = value == null || value === "" ? "N/A" : String(value);
 }
 
-function addDetail(container, label, value) {
+function addDetail(container, label, value, valueClass = "") {
     const item = document.createElement("div");
     item.className = "detail-item";
 
@@ -13,7 +13,7 @@ function addDetail(container, label, value) {
     labelElement.textContent = label;
 
     const valueElement = document.createElement("span");
-    valueElement.className = "detail-value";
+    valueElement.className = `detail-value ${valueClass}`.trim();
     setText(valueElement, value);
 
     item.append(labelElement, valueElement);
@@ -85,8 +85,9 @@ export function openDetailsModal(passenger, formatPeso) {
         addDetail(grid, "Enrollment Status", passenger.enrollment_status);
     }
 
-    addDetail(grid, "QR Code", passenger.qr_code);
-    addDetail(grid, "Card Number", passenger.card_number);
+    // System-generated values use the same muted look as the disabled form fields.
+    addDetail(grid, "QR Code", passenger.qr_code, "is-generated");
+    addDetail(grid, "Card Number", passenger.card_number, "is-generated");
     addDetail(
         grid,
         "Balance",

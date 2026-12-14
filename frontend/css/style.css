@@ -250,6 +250,16 @@ body {
 }
 
 .search-control:focus,
+/* Shared muted look for system-generated values (form fields and details view) */
+.control:disabled,
+.detail-value.is-generated {
+    opacity: .6;
+}
+
+.control:disabled {
+    cursor: not-allowed;
+}
+
 .control:focus {
     border-color: #4c85ff;
     box-shadow: 0 0 0 2px #2864e833;
@@ -764,5 +774,3 @@ tbody tr:hover {
     .is-loading,
     .skeleton-bar {
         animation: none;
-    }
-}
