@@ -284,8 +284,12 @@ function viewPassenger(id) {
     openDetailsModal(passenger, formatPeso);
 }
 
-function deletePassenger(id) {
-    const passenger = passengers.find(item => item.passenger_id === id);
+
+async function deletePassenger(id) {
+    const passenger = passengers.find(
+        item => String(item.passenger_id) === String(id)
+    );
+
     if (!passenger) return;
 
     const confirmed = confirm(
@@ -294,9 +298,20 @@ function deletePassenger(id) {
 
     if (!confirmed) return;
 
-    passengers = passengers.filter(item => item.passenger_id !== id);
-    renderPage();
-    showToast("Passenger deleted from demo data.");
+    try {
+        await apiRequest(`/passengers/${id}`, {
+            method: "DELETE"
+        });
+
+        await loadPassengers();
+
+        showToast("Passenger successfully deleted.");
+
+    } catch (error) {
+        console.error("Failed to delete passenger:", error);
+
+        showToast(error.message || "Unable to delete passenger.");
+    }
 }
 
 async function savePassenger(event) {
