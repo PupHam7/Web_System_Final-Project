@@ -168,6 +168,10 @@ It is developed as part of an academic project to apply web development, databas
 
 Some features and integrations may still be subject to testing and improvement.
 
+## Documentation
+<img width="1366" height="687" alt="image" src="https://github.com/user-attachments/assets/fcb4cefa-7a06-4ca4-b15a-0c960e0cd8d3" />
+
+
 ## Authors
 
 Carl Francis A. Israel
