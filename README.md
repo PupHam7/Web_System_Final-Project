@@ -162,14 +162,10 @@ This project aims to provide a more organized and efficient way of managing pass
 
 It is developed as part of an academic project to apply web development, database management, and system integration concepts.
 
-## Project Status
-
-*Development Status:* In Progress
-
-Some features and integrations may still be subject to testing and improvement.
 
 ## Documentation
-<img width="1366" height="687" alt="image" src="https://github.com/user-attachments/assets/fcb4cefa-7a06-4ca4-b15a-0c960e0cd8d3" />
+<img width="890" height="484" alt="image" src="https://github.com/user-attachments/assets/0e0ae95a-e5ef-43f2-a5bf-af3e1a0085e5" />
+
 
 
 ## Authors
