@@ -1,6 +1,6 @@
 // Reusable search input component
 
-export function createSearchInput({ container, placeholder = "Search...", onSearch, delay = 0 }) {
+export function createSearchInput({ container, placeholder = "Search...", onSearch }) {
     if (!container) return null;
 
     const input = document.createElement("input");
@@ -9,14 +9,8 @@ export function createSearchInput({ container, placeholder = "Search...", onSear
     input.placeholder = placeholder;
     input.setAttribute("aria-label", placeholder);
 
-    let timer = null;
-
     input.addEventListener("input", () => {
-        clearTimeout(timer);
-        timer = setTimeout(
-            () => onSearch(input.value.trim().toLowerCase()),
-            delay
-        );
+        onSearch(input.value.trim().toLowerCase());
     });
 
     container.replaceChildren(input);
@@ -24,7 +18,6 @@ export function createSearchInput({ container, placeholder = "Search...", onSear
     return {
         getValue: () => input.value,
         clear: () => {
-            clearTimeout(timer);
             input.value = "";
             onSearch("");
         }

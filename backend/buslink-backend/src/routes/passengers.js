@@ -1,3 +1,4 @@
+
 const express = require('express');
 const supabase = require('../config/supabase');
 const authenticateAdmin = require('../middleware/authMiddleware');
@@ -7,11 +8,6 @@ const router = express.Router();
 
 // Protect all passenger endpoints
 router.use(authenticateAdmin);
-
-// Format rules (mirrors frontend/js/utils/validators.js)
-const FULL_NAME_PATTERN = /^\p{L}[\p{L}\s.'’-]*$/u;
-const CONTACT_NO_PATTERN = /^\d{11}$/;
-const STUDENT_ID_PATTERN = /^PSU-\d{4}-\d{4}$/;
 
 const allowedFields = [
   'full_name',
@@ -71,55 +67,20 @@ function getPagination(query) {
   return { limit, offset };
 }
 
-// Optional list filters: ?type=STUDENT&status=ACTIVE&search=juan
-function getListFilters(query) {
-  const errors = [];
-
-  const type = query.type === undefined ? null : String(query.type).toUpperCase();
-  const status = query.status === undefined ? null : String(query.status).toUpperCase();
-
-  if (type !== null && !['REGULAR', 'STUDENT'].includes(type)) {
-    errors.push('type must be REGULAR or STUDENT.');
-  }
-
-  if (status !== null && !['ACTIVE', 'INACTIVE', 'BLOCKED'].includes(status)) {
-    errors.push('status must be ACTIVE, INACTIVE, or BLOCKED.');
-  }
-
-  let search = typeof query.search === 'string' ? query.search.trim() : '';
-
-  if (search.length > 100) {
-    errors.push('search must not exceed 100 characters.');
-  }
-
-  // Remove characters that have special meaning in PostgREST filters and LIKE patterns.
-  search = search.replace(/[,()"\\%_*]/g, ' ').trim();
-
-  return { errors, type, status, search };
-}
-
 function validatePassenger(payload, existing = {}) {
   const passenger = { ...existing, ...payload };
   const errors = [];
-
-  // Format rules apply to new or changed values only, so records saved in an
-  // older format can still be updated without touching those fields.
-  const isNewValue = key => passenger[key] !== existing[key];
 
   if (typeof passenger.full_name !== 'string' || !passenger.full_name.trim()) {
     errors.push('full_name is required and must be a non-empty string.');
   } else if (passenger.full_name.trim().length > 120) {
     errors.push('full_name must not exceed 120 characters.');
-  } else if (isNewValue('full_name') && !FULL_NAME_PATTERN.test(passenger.full_name)) {
-    errors.push('full_name may only contain letters, spaces, apostrophes, periods, and hyphens.');
   }
 
   if (typeof passenger.contact_no !== 'string' || !passenger.contact_no.trim()) {
     errors.push('contact_no is required and must be a non-empty string.');
   } else if (passenger.contact_no.trim().length > 20) {
     errors.push('contact_no must not exceed 20 characters.');
-  } else if (isNewValue('contact_no') && !CONTACT_NO_PATTERN.test(passenger.contact_no)) {
-    errors.push('contact_no must be exactly 11 digits (numbers only).');
   }
 
   if (typeof passenger.qr_code !== 'string' || !passenger.qr_code.trim()) {
@@ -158,8 +119,6 @@ function validatePassenger(payload, existing = {}) {
       errors.push('student_id is required for student passengers.');
     } else if (passenger.student_id.trim().length > 20) {
       errors.push('student_id must not exceed 20 characters.');
-    } else if (isNewValue('student_id') && !STUDENT_ID_PATTERN.test(passenger.student_id)) {
-      errors.push('student_id must follow the format PSU-YYYY-NNNN.');
     }
 
     if (
@@ -194,16 +153,6 @@ function handleDatabaseError(error, res, operation) {
   console.error(`${operation}:`, error.message);
 
   if (error.code === '23505') {
-    const diagnostic = [error.constraint, error.details, error.message]
-      .filter(Boolean)
-      .join(' ');
-
-    if (/student/i.test(diagnostic)) {
-      return res.status(409).json({
-        error: 'This student ID is already registered to another passenger.'
-      });
-    }
-
     return res.status(409).json({
       error: 'A passenger with one of these unique values already exists.'
     });
@@ -226,40 +175,6 @@ function handleDatabaseError(error, res, operation) {
   });
 }
 
-// READ: Dashboard counts (must be declared before '/:id')
-router.get('/stats', async (_req, res) => {
-  try {
-    const countWhere = (column, value) => {
-      let query = supabase
-        .from('passenger')
-        .select('*', { count: 'exact', head: true });
-
-      if (column) query = query.eq(column, value);
-      return query;
-    };
-
-    const results = await Promise.all([
-      countWhere(),
-      countWhere('status', 'ACTIVE'),
-      countWhere('passenger_type', 'STUDENT'),
-      countWhere('passenger_type', 'REGULAR')
-    ]);
-
-    const failed = results.find(result => result.error);
-
-    if (failed) {
-      return handleDatabaseError(failed.error, res, 'Fetch passenger stats failed');
-    }
-
-    const [total, active, student, regular] = results.map(result => result.count ?? 0);
-
-    return res.status(200).json({ total, active, student, regular });
-  } catch (error) {
-    console.error('Passenger stats error:', error.message);
-    return res.status(500).json({ error: 'Internal server error.' });
-  }
-});
-
 // READ: List passengers
 router.get('/', async (req, res) => {
   try {
@@ -273,29 +188,9 @@ router.get('/', async (req, res) => {
 
     const { limit, offset } = pagination;
 
-    const filters = getListFilters(req.query);
-
-    if (filters.errors.length > 0) {
-      return res.status(400).json({ errors: filters.errors });
-    }
-
-    let listQuery = supabase
+    const { data, error, count } = await supabase
       .from('passenger')
-      .select('*', { count: 'exact' });
-
-    if (filters.type) listQuery = listQuery.eq('passenger_type', filters.type);
-    if (filters.status) listQuery = listQuery.eq('status', filters.status);
-
-    if (filters.search) {
-      const pattern = `"%${filters.search}%"`;
-      listQuery = listQuery.or(
-        ['full_name', 'qr_code', 'card_number', 'student_id', 'contact_no']
-          .map(column => `${column}.ilike.${pattern}`)
-          .join(',')
-      );
-    }
-
-    const { data, error, count } = await listQuery
+      .select('*', { count: 'exact' })
       .order('created_at', { ascending: false, nullsFirst: false })
       .order('passenger_id', { ascending: false })
       .range(offset, offset + limit - 1);
