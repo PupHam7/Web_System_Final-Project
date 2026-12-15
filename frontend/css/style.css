@@ -78,6 +78,17 @@ body {
     padding: 9px 13px;
 }
 
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.topbar-actions .button {
+    padding: 8px 13px;
+    font-size: 11px;
+}
+
 .online-dot {
     display: inline-block;
     width: 7px;

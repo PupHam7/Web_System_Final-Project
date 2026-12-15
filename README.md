@@ -167,6 +167,12 @@ It is developed as part of an academic project to apply web development, databas
 <img width="890" height="484" alt="image" src="https://github.com/user-attachments/assets/0e0ae95a-e5ef-43f2-a5bf-af3e1a0085e5" />
 
 
+## Notes
+Please use these credentials to Log In Sir.
+
+Username: admin
+Password: admin123
+
 
 ## Authors
 
