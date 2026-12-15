@@ -8,12 +8,24 @@ import { createActionButton } from "../components/ActionButton.js";
 import { showToast } from "../components/Toast.js";
 import { openModal, openDetailsModal, closeModal } from "../components/Modal.js";
 import { formatPeso } from "../utils/format.js";
+import {
+    sanitizeFullName,
+    sanitizeContactNo,
+    sanitizeStudentId,
+    validatePassengerFields
+} from "../utils/validators.js";
 
 
 const API_BASE_URL = "https://buslinkapi.vercel.app/api";
 const TOKEN_KEY = "buslink_admin_token";
 
-let passengers = [];
+const PAGE_SIZE = 10;
+const SEARCH_DELAY_MS = 300;
+
+let passengers = [];          // rows currently shown (one page)
+let totalMatching = 0;        // total rows matching the current search/filters
+let stats = { total: 0, active: 0, student: 0, regular: 0 };
+let pageRequestId = 0;        // ignores out-of-date responses
 let searchTerm = "";
 let initialized = false;
 let hasLoaded = false;
@@ -62,6 +74,44 @@ async function apiRequest(endpoint, options = {}) {
 }
 
 
+function buildPassengerQuery() {
+    const params = new URLSearchParams({ limit: PAGE_SIZE, offset: 0 });
+
+    const type = getElement("typeFilter")?.value || "ALL";
+    const status = getElement("statusFilter")?.value || "ALL";
+
+    if (searchTerm) params.set("search", searchTerm);
+    if (type !== "ALL") params.set("type", type);
+    if (status !== "ALL") params.set("status", status);
+
+    return `/passengers?${params}`;
+}
+
+function applyPassengerPage(result) {
+    passengers = Array.isArray(result.data) ? result.data : [];
+    totalMatching = Number(result.count ?? passengers.length);
+}
+
+// Search / filter changes only refresh the table (stats do not change).
+async function loadFilteredPassengers() {
+    const requestId = ++pageRequestId;
+
+    try {
+        const result = await apiRequest(buildPassengerQuery());
+
+        if (requestId !== pageRequestId) return;
+
+        applyPassengerPage(result);
+        renderTable();
+
+    } catch (error) {
+        if (requestId !== pageRequestId) return;
+
+        console.error("Failed to search passengers:", error);
+        showToast(error.message || "Unable to search passenger records.");
+    }
+}
+
 async function loadPassengers() {
     const refreshButton = getElement("refreshBtn");
 
@@ -69,35 +119,25 @@ async function loadPassengers() {
 
     setLoading(true);
 
+    const requestId = ++pageRequestId;
+
     try {
-        const limit = 200;
-        let offset = 0;
-        let allPassengers = [];
-        let totalCount = 0;
+        // Stats and the first page load in parallel.
+        const [statsResult, pageResult] = await Promise.all([
+            apiRequest("/passengers/stats"),
+            apiRequest(buildPassengerQuery())
+        ]);
 
-        // Fetch records in pages of 200
-        do {
-            const result = await apiRequest(
-                `/passengers?limit=${limit}&offset=${offset}`
-            );
-
-            const pageData = Array.isArray(result.data)
-                ? result.data
-                : [];
-
-            allPassengers = allPassengers.concat(pageData);
-            totalCount = Number(result.count ?? allPassengers.length);
-
-            offset += pageData.length;
-
-            if (pageData.length === 0) break;
-
-        } while (offset < totalCount);
-
-        passengers = allPassengers;
+        stats = statsResult;
         hasLoaded = true;
 
-        renderPage();
+        renderStats();
+
+        // If a newer search/filter started meanwhile, it owns the table.
+        if (requestId === pageRequestId) {
+            applyPassengerPage(pageResult);
+            renderTable();
+        }
 
     } catch (error) {
         console.error("Failed to load passengers:", error);
@@ -198,50 +238,26 @@ function renderLoadFailure() {
 }
 
 function renderStats() {
-    if (getElement("totalCount")) {
-        getElement("totalCount").textContent = passengers.length;
-    }
+    const values = {
+        totalCount: stats.total,
+        activeCount: stats.active,
+        studentCount: stats.student,
+        regularCount: stats.regular
+    };
 
-    if (getElement("activeCount")) {
-        getElement("activeCount").textContent =
-            passengers.filter(p => p.status === "ACTIVE").length;
-    }
-
-    if (getElement("studentCount")) {
-        getElement("studentCount").textContent =
-            passengers.filter(p => p.passenger_type === "STUDENT").length;
-    }
-
-    if (getElement("regularCount")) {
-        getElement("regularCount").textContent =
-            passengers.filter(p => p.passenger_type === "REGULAR").length;
-    }
+    Object.entries(values).forEach(([id, value]) => {
+        const element = getElement(id);
+        if (element) element.textContent = value;
+    });
 }
 
 function renderTable() {
     const tableBody = getElement("passengerTableBody");
     if (!tableBody) return;
 
-    const type = getElement("typeFilter")?.value || "ALL";
-    const status = getElement("statusFilter")?.value || "ALL";
-
-    const filtered = passengers.filter(passenger => {
-        const searchableText = [
-            passenger.full_name,
-            passenger.qr_code,
-            passenger.card_number,
-            passenger.student_id,
-            passenger.contact_no
-        ].join(" ").toLowerCase();
-
-        return searchableText.includes(searchTerm) &&
-            (type === "ALL" || passenger.passenger_type === type) &&
-            (status === "ALL" || passenger.status === status);
-    });
-
     tableBody.replaceChildren();
 
-    const recentPassengers = filtered.slice(0, 10);
+    const recentPassengers = passengers;
 
     if (getElement("recordCount")) {
         getElement("recordCount").textContent =
@@ -250,7 +266,7 @@ function renderTable() {
 
     if (getElement("tableSummary")) {
         getElement("tableSummary").textContent =
-            `Showing ${recentPassengers.length} of ${filtered.length} matching records (latest 10)`;
+            `Showing ${recentPassengers.length} of ${totalMatching} matching records (latest ${PAGE_SIZE})`;
     }
 
     getElement("emptyState")?.classList.toggle("hidden", recentPassengers.length !== 0);
@@ -440,6 +456,17 @@ async function savePassenger(event) {
         return;
     }
 
+    const original = editingId
+        ? passengers.find(item => String(item.passenger_id) === String(editingId))
+        : undefined;
+
+    const fieldError = validatePassengerFields(record, original);
+
+    if (fieldError) {
+        formMessage.textContent = fieldError;
+        return;
+    }
+
     if (submitButton) submitButton.disabled = true;
 
     formMessage.textContent = "";
@@ -470,16 +497,8 @@ async function savePassenger(event) {
         // ADD NEW PASSENGER (POST)
         // =====================================
 
-        // QR code and card number are generated by the backend.
-        const duplicate = record.student_id && passengers.some(passenger =>
-            passenger.student_id === record.student_id
-        );
-
-        if (duplicate) {
-            formMessage.textContent = "Student ID already exists.";
-            return;
-        }
-
+        // QR code and card number are generated by the backend,
+        // which also rejects duplicate student IDs.
         await apiRequest("/passengers", {
             method: "POST",
             body: JSON.stringify(record)
@@ -505,18 +524,33 @@ async function savePassenger(event) {
     }
 }
 
+// Strip characters that can never be valid while the user types or pastes.
+function restrictInput(id, sanitize) {
+    const input = getElement(id);
+
+    input?.addEventListener("input", () => {
+        const cleaned = sanitize(input.value);
+        if (cleaned !== input.value) input.value = cleaned;
+    });
+}
+
 function attachEventListeners() {
+    restrictInput("fullName", sanitizeFullName);
+    restrictInput("contactNo", sanitizeContactNo);
+    restrictInput("studentId", sanitizeStudentId);
+
     createSearchInput({
         container: getElement("searchMount"),
         placeholder: "⌕ Search name, QR code, card number...",
+        delay: SEARCH_DELAY_MS,
         onSearch: value => {
             searchTerm = value;
-            renderTable();
+            loadFilteredPassengers();
         }
     });
 
-    getElement("typeFilter")?.addEventListener("change", renderTable);
-    getElement("statusFilter")?.addEventListener("change", renderTable);
+    getElement("typeFilter")?.addEventListener("change", loadFilteredPassengers);
+    getElement("statusFilter")?.addEventListener("change", loadFilteredPassengers);
     getElement("passengerType")?.addEventListener("change", toggleStudentFields);
 
     getElement("addPassengerBtn")?.addEventListener("click", addPassenger);
